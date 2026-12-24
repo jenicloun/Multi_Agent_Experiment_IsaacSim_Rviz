@@ -1,10 +1,10 @@
-# 소스 패키지로 설치하고 이미지 준비하기
+# Installation and troubleshooting
 
-GitHub에서 내려받은 폴더에 `run.sh`와 `check.sh`가 있으면 [빠른 시작](README.md)으로 바로 실행할 수 있습니다. 이 문서는 별도 압축 파일을 받은 경우, Docker 이미지 준비와 문제 해결 방법을 다룹니다.
+If the folder you downloaded from GitHub contains `run.sh` and `check.sh`, start with the [quick start](README.md). This guide also covers the standalone source archive, Docker image builds, and offline setup.
 
-## 1. 소스와 실행 환경 확인
+## 1. Check the source files and host system
 
-`robot_packing_installer.tar.gz`를 별도로 받았다면 함께 제공된 `.sha256` 파일로 전송 중 손상 여부를 확인할 수 있습니다. 두 파일을 같은 폴더에 놓고 기존 `robot_packing` 폴더가 없는 곳에서 실행합니다.
+If you received `robot_packing_installer.tar.gz` separately, place it next to its `.sha256` checksum file. In a directory that does not already contain a `robot_packing` folder, run the following commands.
 
 ```bash
 sha256sum -c robot_packing_installer.tar.gz.sha256 &&
@@ -13,12 +13,14 @@ cd robot_packing &&
 bash check.sh
 ```
 
-이미 소스 폴더 안에 있다면 `bash check.sh`만 실행합니다. 이 검사는 네트워크나 GPU 없이 할 수 있습니다. Python 3이 있으면 동작 기록과 RViz 부품도 검사합니다. Docker 이미지와 실행 자료를 처음 준비할 때는 인터넷 연결이 필요합니다.
+If you already have the source folder, run `bash check.sh` from its root. This check works offline without a GPU. With Python 3 available, it also checks the motion data and RViz meshes. The first Docker build needs internet access to download any missing base images.
 
-- Linux x86_64에서 Docker Engine과 Bash를 사용합니다. 화면을 보려면 로컬 X11 또는 XWayland 세션과 `xauth`가 필요합니다.
-- Isaac Sim의 [시스템 요구 사항](https://docs.isaacsim.omniverse.nvidia.com/6.0.1/installation/requirements.html)에서 지원하는 운영체제와 GPU, 메모리, 저장 공간을 확인하세요. 이미지 저장과 압축 작업에는 추가 여유 공간을 확보하세요.
-- [NVIDIA의 컨테이너 설치 안내](https://docs.isaacsim.omniverse.nvidia.com/6.0.1/installation/install_container.html)에서 드라이버, NVIDIA Container Toolkit과 이용 조건을 확인하세요. `ACCEPT_EULA=Y`는 약관에 동의한 경우에만 사용합니다.
-- [ROS 2 Jazzy 데스크톱 이미지](https://github.com/osrf/docker_images/blob/master/ros/jazzy/ubuntu/noble/desktop/Dockerfile)를 기반으로 하는 RViz 전용 실행은 NVIDIA GPU가 없어도 됩니다.
+- **Desktop** — Use Linux x86_64 with Bash and Docker Engine. Opening a window requires a local X11 or XWayland session and `xauth`.
+- **Isaac Sim** — Check the [system requirements](https://docs.isaacsim.omniverse.nvidia.com/6.0.1/installation/requirements.html) for supported operating systems, GPUs, memory, and storage. Allow extra disk space for Docker images and compressed archives.
+- **NVIDIA runtime** — Follow [NVIDIA’s container installation guide](https://docs.isaacsim.omniverse.nvidia.com/6.0.1/installation/install_container.html) for the driver, NVIDIA Container Toolkit, and license terms. Set `ACCEPT_EULA=Y` only if you accept the terms.
+- **RViz** — The RViz image uses the [ROS 2 Jazzy desktop image](https://github.com/osrf/docker_images/blob/master/ros/jazzy/ubuntu/noble/desktop/Dockerfile) and can run without an NVIDIA GPU.
+
+To check Docker, available disk space, and the local display, run the following commands.
 
 ```bash
 docker info
@@ -28,51 +30,51 @@ command -v xauth
 echo "$DISPLAY"
 ```
 
-Isaac Sim을 사용한다면 `nvidia-smi`로 GPU 인식 여부도 확인합니다.
+For Isaac Sim, also run `nvidia-smi` to confirm that the system detects the GPU.
 
-## 2. 로컬에서 실행
+## 2. Choose how to run the simulation
 
-| 목적 | 소스에서 Docker로 실행 | 설치된 프로그램으로 실행 |
+| Task | Docker | Local installation |
 | --- | --- | --- |
-| 성공한 동작 재생 | `ACCEPT_EULA=Y bash run.sh playback` | `bash run_installed.sh playback` |
-| 물리 계산 다시 실행 | `ACCEPT_EULA=Y bash run.sh physics` | `bash run_installed.sh physics` |
-| 마지막 물리 결과 확인 | `ACCEPT_EULA=Y bash check.sh result` | `bash check.sh installed` |
-| RViz 독립 재생 | `bash run_rviz.sh playback` | `bash run_rviz.sh --installed playback` |
-| 진행 중인 물리 상태 표시 | `bash run_rviz.sh live` | `bash run_rviz.sh --installed live` |
+| Replay in Isaac Sim | `ACCEPT_EULA=Y bash run.sh playback` | `bash run_installed.sh playback` |
+| Run the physics simulation | `ACCEPT_EULA=Y bash run.sh physics` | `bash run_installed.sh physics` |
+| Check the latest physics result | `ACCEPT_EULA=Y bash check.sh result` | `bash check.sh installed` |
+| Replay in RViz | `bash run_rviz.sh playback` | `bash run_rviz.sh --installed playback` |
+| Follow the physics run in RViz | `bash run_rviz.sh live` | `bash run_rviz.sh --installed live` |
 
-소스 폴더의 Docker 실행 스크립트는 이미지가 없으면 최초 실행 시 빌드합니다. Docker Hub에서 복사한 실행 도구는 해당 저장소에서 이미지를 받습니다. 로컬에 같은 태그의 이전 이미지가 있으면 그 이미지를 사용합니다. 소스를 변경했다면 3단계의 명령으로 해당 이미지를 다시 빌드하세요.
+When you run from source, the launch scripts build any missing Docker images. A launcher copied from a shared image pulls missing images from the configured Docker Hub repository. Both methods reuse an existing local image with the same tag. If you change the source, rebuild the affected image using the commands in section 3.
 
-설치형은 `~/isaacsim`의 `python.sh`와 `VERSION`을 찾습니다. 위치가 다르면 `ISAAC_SIM_ROOT`를 지정하세요. RViz 설치형은 `/opt/ros/jazzy`를 사용합니다.
+The local Isaac Sim launcher looks for `python.sh` and `VERSION` in `~/isaacsim`. The local RViz launcher uses `/opt/ros/jazzy`. To use a different Isaac Sim directory, replace the example path below with your installation path.
 
 ```bash
 ISAAC_SIM_ROOT=/path/to/isaacsim bash run_installed.sh playback --speed 2
 ```
 
-실시간 표시는 두 프로그램이 같은 저장 공간을 읽어야 합니다. Docker로 실행한 Isaac Sim은 Docker RViz와, 설치형 Isaac Sim은 설치형 RViz와 연결합니다.
+Live viewing requires both programs to read the same state file. Pair Docker with Docker or use local installations for both applications.
 
-## 3. 배포자가 이미지 준비하기
+## 3. Build the Docker images
 
-두 이미지는 서로 다른 태그를 사용합니다. 두 태그를 같은 저장소에 두면 사용자가 처음 저장한 저장소 이름으로 두 프로그램을 모두 실행할 수 있습니다.
+The two applications use different image tags. Keeping both tags in the same Docker Hub repository lets users configure a single repository name for both launchers.
 
-Docker Hub의 짧은 설명란에는 다음 문장을 사용할 수 있습니다.
+Suggested Docker Hub description
 
-> Husky, Jackal, UR5e가 물체 6개를 분류하고 두 상자를 운반하는 과정을 Isaac Sim과 RViz에서 재현합니다.
+> Replay a six-item packing task in Isaac Sim and RViz as Husky, Jackal, and UR5e sort the items and deliver two boxes.
 
-| 용도 | 기본 이미지 | 로컬 이미지 이름 | 설치 설명서 |
+| Application | Base image | Local image tag | Build file |
 | --- | --- | --- | --- |
 | Isaac Sim | `nvcr.io/nvidia/isaac-sim:6.0.1` | `robot-packing:isaac-sim-6.0.1` | [Dockerfile](Dockerfile) |
 | RViz | `osrf/ros:jazzy-desktop` | `robot-packing:rviz-jazzy` | [rviz/Dockerfile](rviz/Dockerfile) |
 
-두 이미지에 `/workcell/application/launcher/` 폴더가 포함됩니다. [실행 도구용 안내서](docs/launcher.md), 실행 스크립트와 검사표만 호스트로 복사합니다. 로봇 모델과 동작 기록은 컨테이너 안에서 사용합니다.
+Both images include `/workcell/application/launcher/`. Copy the [launcher guide](docs/launcher.md), shell scripts, and checksum file to the host. The robot models and motion data stay in the image.
 
-이미지를 다시 빌드하려면 소스 폴더에서 필요한 명령만 실행합니다.
+To rebuild an image, run the corresponding command from the project root.
 
 ```bash
 ACCEPT_EULA=Y bash install.sh
 docker build --network=none -f rviz/Dockerfile -t robot-packing:rviz-jazzy .
 ```
 
-배포 전에 각 이미지를 실행해 동작과 완료 상태를 확인하세요.
+Before distributing the images, run the modes you plan to share and check that each one finishes.
 
 ```bash
 ACCEPT_EULA=Y bash run.sh playback --speed 8 --exit-when-finished
@@ -81,18 +83,18 @@ ACCEPT_EULA=Y bash check.sh result
 bash run_rviz.sh playback --speed 8 --exit-when-finished
 ```
 
-[모델별 고지문](licenses/README.md)과 [그리퍼 형상에 관한 NVIDIA 고지문](physics/models/robotiq_gripper/LICENSE.md)을 포함해 기본 이미지와 각 모델의 재배포 권한을 확인한 후 공유하세요. 빌드 및 실행 스크립트는 이미지를 외부 저장소에 업로드하지 않습니다.
+Review the redistribution terms for the base images and models, including the [model notices](licenses/README.md) and [NVIDIA’s gripper notice](physics/models/robotiq_gripper/LICENSE.md). The build and launch scripts do not upload images to any registry.
 
-## 4. Docker Hub 이미지를 별도로 공유받은 경우
+## 4. Use a shared Docker Hub image
 
-이미지를 제공한 사람이 Docker Hub 저장소 이름과 태그를 알려준 경우에만 이 단계를 사용하세요. `repository`를 해당 `계정명/저장소명`으로 바꾸고 필요한 태그를 고릅니다. 다음은 RViz 이미지에서 실행 도구를 가져오는 예입니다. Isaac Sim만 사용한다면 `tag=isaac-sim-6.0.1`로 바꾸세요.
+Use this section if someone provided a Docker Hub repository and image tag. Replace `account/repository` with that repository name. The example extracts the launcher from the RViz image. For Isaac Sim, set `tag=isaac-sim-6.0.1` instead.
 
-`robot-packing` 폴더가 없는 위치에서 아래 명령을 한 번 실행합니다. [이미지를 내려받은 뒤](https://docs.docker.com/reference/cli/docker/image/pull/) [시작하지 않은 임시 컨테이너](https://docs.docker.com/reference/cli/docker/container/create/)에서 [실행 도구를 복사](https://docs.docker.com/reference/cli/docker/container/cp/)합니다. 원래 개발 작업공간과 별도 소스 다운로드는 필요하지 않습니다.
+Start in a directory without an existing `robot-packing` folder. The commands [pull the image](https://docs.docker.com/reference/cli/docker/image/pull/), [create a temporary container](https://docs.docker.com/reference/cli/docker/container/create/) without starting it, and [copy out the launcher](https://docs.docker.com/reference/cli/docker/container/cp/). This method works without a separate source checkout.
 
 ```bash
 (
   set -eu
-  repository='계정명/저장소명'
+  repository='account/repository'
   tag=rviz-jazzy
   image="$repository:$tag"
   docker pull "$image"
@@ -106,42 +108,40 @@ bash run_rviz.sh playback --speed 8 --exit-when-finished
 )
 ```
 
-검사값이 일치한다는 메시지가 나오면 실행 폴더로 이동합니다. 다음부터는 이 폴더에서 원하는 명령만 실행하면 됩니다.
+Once the checksums match, enter the launcher folder.
 
 ```bash
 cd robot-packing
 ```
 
-다른 모드에 필요한 이미지가 없으면 실행 도구가 `repository.txt`에 저장한 저장소에서 해당 태그를 받습니다. 이미지 다운로드가 끝나면 외부 네트워크를 차단한 컨테이너에서 시뮬레이션을 실행합니다.
+Use the Docker commands in section 2 from this folder. If you switch modes and the required image is missing, the launcher pulls the corresponding tag from the repository saved in `repository.txt`. Once the images are available, the containers run with external networking disabled. The `--installed` option requires the full source package.
 
-실행 도구 폴더에서는 2단계의 Docker 명령을 사용합니다. `--installed` 옵션은 전체 소스가 있는 경우에만 사용할 수 있습니다.
+## 5. Transfer images to an offline computer
 
-## 5. 인터넷 연결 없이 옮기기
-
-설치한 이미지를 파일로 저장하려면 사용할 이미지를 선택합니다. 같은 이름의 파일이 있으면 저장을 중단합니다.
+Save one or both installed images. The script stops if a file with the same name already exists.
 
 ```bash
 bash save_image.sh simulation
 bash save_image.sh rviz
 ```
 
-출력된 압축 파일과 검사표, 소스 설치 자료를 함께 옮깁니다. 이미지 파일을 둔 폴더에서 다음 명령을 실행합니다. RViz만 옮긴 경우 `simulation`을 `rviz`로 바꾸세요.
+Transfer the resulting archives, their checksum files, and the source package to the offline computer. From the folder containing the image archive, verify the checksum and load the image. For RViz, replace `simulation` with `rviz` in both filenames.
 
 ```bash
 sha256sum -c robot_packing_simulation.tar.gz.sha256 &&
 docker image load -i robot_packing_simulation.tar.gz
 ```
 
-소스 폴더로 이동하고 2단계의 Docker 명령으로 실행합니다. 실행 중인 화면 인증 정보, 임시 폴더와 마지막 상태를 저장하는 Docker 볼륨은 내보내는 이미지에 포함되지 않습니다.
+Return to the source folder and use the Docker commands in section 2. The exported images exclude display credentials, temporary run directories, and the Docker volume that stores the latest simulation state.
 
-## 6. 자주 확인할 사항
+## 6. Troubleshooting
 
-| 증상 | 확인할 항목 |
+| Symptom | What to check |
 | --- | --- |
-| 이미지가 없거나 다운로드가 실패함 | `docker info`, 저장소 주소, 태그, 접근 권한, 네트워크와 여유 공간을 확인합니다. |
-| 창이 열리지 않음 | 로컬 그래픽 세션에서 `DISPLAY`, `XAUTHORITY`와 `xauth`를 확인합니다. Isaac Sim을 화면 없이 실행할 때는 `--headless`를 사용합니다. RViz는 화면이 필요합니다. |
-| 같은 이름의 컨테이너가 실행 중 | `docker ps`에서 실행 상태를 확인하고 기존 창을 먼저 닫습니다. |
-| 설치 자료의 검사값이 다름 | 빈 폴더에 다시 압축을 풀고 `bash check.sh`를 실행합니다. |
-| RViz가 이전 상태를 표시함 | Isaac Sim이 `physics` 모드에서 작업을 시작했는지와 두 실행 방식이 같은지 확인합니다. |
+| An image is missing or the download fails | Run `docker info` and check the repository name, tag, access permissions, network connection, and free disk space. |
+| The window does not open | Check `DISPLAY`, `XAUTHORITY`, and `xauth` in your local desktop session. Isaac Sim supports `--headless`. RViz requires a display. |
+| A container with the same name is already running | Run `docker ps` to identify the running container and close its window before starting another session. |
+| A checksum fails | Extract a fresh copy into an empty folder and run `bash check.sh`. |
+| RViz shows an earlier run | Confirm that Isaac Sim has started the task in `physics` mode and that both applications use the same installation method. |
 
-Docker는 `robot-packing-state` 볼륨에 최근 물리 상태와 그래픽 캐시를 보관합니다. 독립 설치형은 소스 폴더의 `.runtime`을 사용합니다. 상위 ROS 작업공간에 `.runtime/COLCON_IGNORE`가 있으면 `../.runtime/robot_packing`을 사용합니다.
+Docker stores the latest physics state and graphics cache in the `robot-packing-state` volume. Local installations use `.runtime` in the source folder by default. If the parent folder contains `.runtime/COLCON_IGNORE`, the launchers use `../.runtime/robot_packing` instead.

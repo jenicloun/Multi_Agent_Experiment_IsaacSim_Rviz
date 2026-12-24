@@ -35,7 +35,7 @@ def object_shapes(name, size):
     if min(length, width, height) <= 0:
         raise ValueError(f"Invalid external dimensions for {name}: {size}")
     if name == "little_box":
-        # The folded tuck top and two side seams are visible in photographs 7119/7121.
+        # Model the folded lid and the two side seams separately.
         body_height = height * .975
         flap = width * .055
         lid_height = height - body_height
@@ -47,7 +47,7 @@ def object_shapes(name, size):
                         (.47, .31, .17)) for s in (-1, 1)]
         return [body, lid, *edges]
     if name == "driver":
-        # Photograph 7045 shows the rounded butt, flared grip, thin shaft and socket.
+        # Build the rounded handle, flared grip, thin shaft, and socket in sections.
         # The hand grip occupies the negative X half. Sections meet without radial gaps.
         parts = []
         handle = (.035, .038, .04)

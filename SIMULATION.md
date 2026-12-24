@@ -1,72 +1,78 @@
-# 협동 포장 시뮬레이션의 설계와 실행 순서
+# How the robots pack and deliver the boxes
 
-목표는 세 로봇이 같은 복도와 작업대를 공유하면서 물체 여섯 개를 두 상자에 나누어 담고, 상자 두 개를 작업대 3에 놓은 뒤 팔을 복귀시키는 것입니다.
+Three robots share a corridor and three worktables. They sort six items into two boxes, place both boxes on Table 3, and retract their arms.
 
-## 로봇이 맡는 일
+## Robot roles
 
-| 로봇 | 맡은 일 | 이동 순서 |
+| Robot | Task | Route |
 | --- | --- | --- |
-| Husky와 Panda | 노란 테이프 두 개를 한 번에 하나씩 전달하고 1번 상자를 운반합니다. | 작업대 2 → 1 → 2 → 1 → 3 |
-| Jackal과 Piper 양팔 | 드라이버와 카메라 모형을 양팔로 동시에 인계합니다. 두 팔로 2번 상자를 운반합니다. | 작업대 3 → 1 → 3 |
-| UR5e와 Robotiq 그리퍼 | 작업대 1에서 처음 놓인 물체 두 개와 인계받은 물체 네 개를 분류합니다. | 작업대 1에 고정 |
+| Husky with a Panda arm | Bring two rolls of yellow tape to Table 1, one at a time, then deliver Box 1. | Table 2 → 1 → 2 → 1 → 3 |
+| Jackal with two Piper arms | Hand off the screwdriver and camera model simultaneously, then carry Box 2 with both arms. | Table 3 → 1 → 3 |
+| UR5e with a Robotiq gripper | Pack the two items already on Table 1 and the four items delivered by the mobile robots. | Fixed at Table 1 |
 
-1번 상자에는 작은 상자, 드라이버, 카메라 모형이 들어갑니다. 2번 상자에는 갈색 테이프와 노란 테이프 두 개가 들어갑니다. 코드의 `camera`는 분류할 카메라 모형입니다.
+**Box 1** holds a small box, the screwdriver, and the camera model. **Box 2** holds one roll of brown tape and two rolls of yellow tape. In the code, `camera` refers to the camera model being packed.
 
-## 단계별 흐름
+## How the simulation works
 
-### 1. 작업 공간과 초기 상태를 불러옵니다
+### 1. Load the workspace and initial poses
 
-목표는 매번 같은 장소에서 같은 자세로 시작하는 것입니다. `physics/workcell/map.json`은 복도 지도와 경계 자료를 묶습니다. `map` 좌표계의 기준점과 방향을 유지하고 길이는 미터 단위를 씁니다. `layout.yaml`에서 상판과 받침을 구성하고 `starting_positions.json`에서 물체와 로봇의 초기 자세를 불러옵니다.
+Each run starts with the same robot and object poses. The file `physics/workcell/map.json` identifies the corridor map and its boundaries. Coordinates use the `map` frame, with distances in meters. The simulator reads the tabletop and support dimensions from `layout.yaml` and the initial poses from `starting_positions.json` in the same directory.
 
-| 작업대 | 중심의 가로와 세로 위치 | 상판 높이 |
+| Table | Center (x, y) | Tabletop height |
 | --- | --- | --- |
-| 작업대 1 | 1.740 m, 0.504 m | 0.741 m |
-| 작업대 2 | 4.735 m, 0.509 m | 0.741 m |
-| 작업대 3 | 7.730 m, 0.627 m | 0.725 m |
+| Table 1 | 1.740 m, 0.504 m | 0.741 m |
+| Table 2 | 4.735 m, 0.509 m | 0.741 m |
+| Table 3 | 7.730 m, 0.627 m | 0.725 m |
 
-`bash check.sh`가 파일 검사값과 초기 위치, 로봇 부품 순서를 확인합니다.
+Run `bash check.sh` to check the file hashes. With Python 3 available, it also checks initial object positions and the order of the moving parts.
 
-### 2. 두 로봇의 이동 구간을 나눕니다
+### 2. Coordinate travel through the corridor
 
-두 로봇이 같은 공간을 동시에 차지하지 않도록 경로와 사용할 시간을 함께 관리합니다. 이를 다중 로봇 경로 계획(MAPF)이라고 합니다. `approved_routes.json`에 저장된 경로 모양을 쓰고, 현재 차체와 팔, 들고 있는 물체까지 고려해 통과할 공간을 확인합니다. 주행은 Husky 네 구간, Jackal 두 구간입니다. 구간이 겹치는 동안 예약을 갱신하기 때문에 주행 구간 수와 승인 횟수가 다릅니다.
+Multi-agent pathfinding (MAPF) coordinates where and when each mobile robot moves to prevent collisions in the corridor. The simulation uses the routes in `approved_routes.json`. It checks the space each robot needs as it moves, including its base, arms, and payload.
 
-`physics/packing/swept_execution.py`는 주행을 승인하고 `physics/planning/follower.py`는 바퀴를 제어합니다. 선택한 경로를 새로 최적화하지 않습니다. 시뮬레이션의 거리 센서와 바퀴 상태, 작업대 도착 여부는 실행 중에 다시 확인합니다.
+Husky travels four route segments and Jackal travels two. The planner updates reservations when segments overlap, so a single trip can involve more than one reservation.
 
-### 3. 팔과 그리퍼를 제어합니다
+The module `physics/packing/swept_execution.py` authorizes movement, and `physics/planning/follower.py` controls the wheels. The robots follow the saved routes while the simulation checks range sensor readings, wheel states, and arrival at each table.
 
-한 물리 단계는 1/60초입니다. 다른 PC에서 계산이 끝나는 속도가 달라도 같은 순서로 움직이도록 `physics/workcell/control_schedule.json`에 관절 목표와 발행 시각, 주행 승인 시각을 저장했습니다. `physics/planning/control_clock.py`가 시작 관절 상태와 명령 순서를 확인한 뒤 목표를 전달합니다. Panda 46회, Piper 왼팔과 오른팔 각 34회, UR5e 154회로 총 268회입니다. 주행 승인은 7회입니다.
+### 3. Control the arms and grippers
 
-`physics/packing/packing_task.py`가 인계할 자리가 비었는지, 분류 팔이 후퇴했는지, 상자가 준비되었는지 확인합니다. `grasp.py`는 시뮬레이터가 알려주는 물체 자세와 접촉을 이용합니다. 접촉을 확인한 뒤 물체와 그리퍼를 일시적으로 연결해 파지를 보조합니다. 운반 중에는 상자 안의 내용물도 고정합니다.
+The physics engine advances in steps of 1/60 second. The file `physics/workcell/control_schedule.json` specifies joint targets, command times, and the times when the robots may start moving. The controller in `physics/planning/control_clock.py` checks joint feedback and command order before sending each target.
 
-### 4. 인계와 분류, 상자 운반을 진행합니다
+The schedule contains 268 arm commands and 7 route reservations. The Panda arm receives 46 commands, the two Piper arms receive 34 each, and the UR5e receives 154.
 
-| 단계 | 확인할 동작 |
+The task controller in `physics/packing/packing_task.py` checks that the handoff area is clear, the sorting arm has withdrawn, and the boxes are ready. The grasping logic in `grasp.py` uses simulated object poses and contact data. Once the gripper makes contact, a temporary attachment helps hold the object. The simulation also secures items inside each box during transport.
+
+### 4. Hand off, sort, and deliver the items
+
+| Stage | What to watch for |
 | --- | --- |
-| 첫 분류 | UR5e가 작은 상자와 갈색 테이프를 각각 해당 상자에 놓습니다. |
-| Panda 인계 | Panda가 첫 노란 테이프를 건네면 UR5e가 2번 상자에 넣습니다. |
-| Piper 인계 | Piper 양팔이 드라이버와 카메라 모형을 동시에 놓습니다. |
-| 1번 상자 완성 | UR5e가 드라이버를 넣고 그 위에 카메라 모형을 놓습니다. |
-| 첫 운반 | Panda가 두 번째 노란 테이프를 인계한 뒤 1번 상자를 들어 옮깁니다. |
-| 2번 상자 완성 | UR5e가 마지막 테이프를 쌓고 Piper 양팔이 2번 상자를 들어 옮깁니다. |
-| 도착 | 두 이동 로봇이 작업대 3에 상자를 나란히 내려놓고 팔을 복귀시킵니다. |
+| Initial sorting | The UR5e places the small box in Box 1 and the brown tape in Box 2. |
+| Panda handoff | Panda delivers the first roll of yellow tape. The UR5e puts it in Box 2. |
+| Piper handoff | The two Piper arms release the screwdriver and camera model at the same time. |
+| Finish packing Box 1 | The UR5e places the screwdriver in Box 1 and stacks the camera model on top. |
+| First pickup | Panda hands off the second roll of yellow tape, then lifts Box 1 for delivery. |
+| Finish packing Box 2 | The UR5e stacks the last roll of tape. Both Piper arms lift Box 2. |
+| Delivery | The mobile robots place the boxes side by side on Table 3 and retract their arms. |
 
-### 5. 실제 계산 결과를 확인합니다
+### 5. Check the result
 
-`physics/planning/runtime.py`가 각 물체의 최종 위치, 두 팔의 동시 해제, 상자별 운반 주체, 그리퍼 해제 후 팔 복귀, 미해제 파지와 위험 접촉을 검사합니다. 성공한 경우에만 상태가 `DONE`으로 바뀝니다. 마지막 결과는 [실행 방식별 검사 명령](verification/README.md)으로 확인합니다.
+The module `physics/planning/runtime.py` checks the final location of each item, simultaneous release by the Piper arms, the carrier assigned to each box, and arm retraction after release. It also checks for unsafe contacts and any objects still attached to grippers. The run reaches `DONE` after these checks pass. See [Checking results](verification/README.md) for the command that matches your setup.
 
-## 재생과 물리 실행의 데이터 흐름
+## Playback and physics modes
 
-| 단계 | 성공 동작 재생 | 물리 재실행 |
+| Stage | Recorded playback | Physics simulation |
 | --- | --- | --- |
-| 입력 | `playback/workcell_scene.usdc`에 담긴 3차원 형상과 `robot_motion.bin`의 부품별 위치·회전 | `physics/models`의 로봇, `physics/workcell`의 지도·배치·경로·제어 입력 |
-| 시간 진행 | `task_timeline.json`에서 당시 화면에 표시된 시간을 찾습니다. | `physics/planning/simulation.py`에서 1초에 60번씩 운동과 접촉을 계산합니다. |
-| 화면 표시 | `playback/replay.py`가 부품 57개의 자세를 갱신합니다. | `physics/packing/live_state.py`가 계산된 최신 상태를 읽어 전달합니다. |
-| 최종 확인 | 3차원 장면의 자세와 마지막 분류 상태를 확인합니다. | 실제 시뮬레이션 작업 기록을 검사한 뒤 완료 여부를 표시합니다. |
+| Input | `playback/workcell_scene.usdc` provides the scene. `robot_motion.bin` stores positions and orientations. | `physics/models` provides the robots. `physics/workcell` provides the map, layout, routes, and control inputs. |
+| Timing | `task_timeline.json` maps playback time to the recorded samples. | `physics/planning/simulation.py` computes motion and contacts at 60 steps per simulated second. |
+| Display | `playback/replay.py` updates the poses of 57 parts and objects. | `physics/packing/live_state.py` shares the latest simulated state with RViz. |
+| Completion | The player checks the scene poses and final sorting state. | The task controller checks the events and results of the current run. |
 
-두 모드는 `desktop.py`의 Isaac Sim 창을 사용합니다. 기본 관찰 시점 하나로 복도와 작업대 세 개를 표시합니다. README의 GIF는 주요 구간을 발췌한 예시입니다.
+Both modes use the Isaac Sim window configured in `desktop.py`. The default view shows the corridor and all three tables. The GIFs in the README show selected parts of the task.
 
-## RViz와 실물 장비의 분리
+## What RViz displays
 
-RViz는 별도의 표시 프로그램입니다. 독립 재생에서는 같은 동작 자료를 읽습니다. 실시간 모드에서는 `current_state.json`에서 마지막 상태를 읽습니다. 파일은 한 번에 교체되며 RViz가 제어기로 보내는 명령은 없습니다. 화면에는 `/packing/parts`, `/packing/routes`, `/packing/walls`만 사용합니다. Docker 실행 시 외부 네트워크를 차단하고 ROS 2 Jazzy 통신은 같은 컴퓨터 안으로 제한합니다. 실물 로봇 드라이버와 실물용 설정은 포함하지 않습니다.
+In standalone playback, RViz reads the recorded motion. In live mode, it reads the latest `current_state.json`. The simulation replaces the file in a single operation so RViz always reads a complete update.
 
-[빠른 시작](README.md) · [파일별 역할](FILES.md) · [결과 확인](verification/README.md)
+The display publishes visualization markers on three ROS 2 topics, `/packing/parts`, `/packing/routes`, and `/packing/walls`. It sends no control commands. Docker disables external networking during the run, and ROS 2 Jazzy discovery is limited to the local machine. The package contains no drivers or connection settings for physical robots.
+
+[Quick start](README.md) · [File guide](FILES.md) · [Checking results](verification/README.md)
