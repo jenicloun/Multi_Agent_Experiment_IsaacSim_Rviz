@@ -1,0 +1,359 @@
+release: corridor-v1.0.0
+table_size:
+- 1.0
+- 0.6
+- 0.741
+split_top_table: table3
+split_top_size:
+- 1.2
+- 0.6
+- 0.725
+split_top_thickness: 0.036
+table_yaw_deg: 90
+tables:
+  table1:
+  - 1.74
+  - 0.504
+  table2:
+  - 4.735
+  - 0.509
+  table3:
+  - 7.73
+  - 0.627
+stand:
+- 1.19
+- 0.344
+- 0
+stand_size:
+- 0.48
+- 0.62
+- 0.706
+ur_plate_size:
+- 0.18
+- 0.18
+- 0.01
+ur_plate_center_from_min:
+- 0.235
+- 0.32
+start_docks:
+  husky_panda: husky_table2_start
+  jackal_piper: jackal_spawn
+start_xy_map_m:
+  husky_table2_start:
+  - 3.8624
+  - 0.525
+  jackal_spawn:
+  - 7.0474
+  - 0.612
+corridor_passages: corridor_passages.yaml
+exact_archive: reference_paths.json
+navigation_itinerary:
+- - husky_table2
+- - table3
+cbs_grid: occupancy_map
+forward_drive:
+  cell_grid: true
+  travel_axle_m:
+  - 0.25
+  - -0.127
+  carton_travel_axle_m:
+    husky_panda: 0.06
+  turn_tracking_m:
+  - 0.084
+  - 0.05
+  line_tracking_m: 0.032
+  pivot_center_xy_m:
+  - - 0.0
+    - 0.0
+  - - -0.037
+    - -0.024
+  pivot_axle_gains:
+    husky_panda:
+    - 1.0
+    - 1.0
+    jackal_piper:
+    - 0.45
+    - 2.7
+husky_shuttle_pivot_m: 0.245
+shuttle:
+  start_face:
+    standoff_m: 0.62
+  center_table: table1
+  source_table: table2
+  long_face_center_offset_m:
+    table1: 0.252
+    table2: 0.336
+  chassis_to_edge_m:
+    table1: 0.54
+    table2: 0.78
+  rim_grasp_tilt_deg: 30
+mobile_model_set: piper_rear_deck
+piper_work_yaw_deg: 180
+piper_wait_joints:
+  2: 0.94
+  3: -1.4
+  5: -1.0
+jackal_turn_axle_m: -0.126
+jackal_table2_passage:
+  table: table2
+  minimum_gap_m: 0.2
+  planning_tracking_m: 0.09
+  preferred_gap_m: 0.4
+  gate_extension_m: 0.1
+short_face_standoff_m:
+  jackal_direct: 0.466
+  pickup_box2: 0.466
+  jackal_predock: 1.01
+  jackal_wait: 0.86
+  jackal_clearance: 1.01
+docks:
+  jackal_spawn:
+  - 7.0474
+  - 0.612
+  - 0
+  jackal_fast_wait:
+  - 0.9394
+  - 1.71
+  - 270
+  husky_clearance:
+  - 3.0286
+  - 0.8282
+  - 180
+  pickup_box1:
+  - 1.2094
+  - 1.4
+  - 270
+  husky_pickup_box2:
+  - 2.0434
+  - 0.525
+  - 180
+  husky_park:
+  - 2.4394
+  - 0.81
+  - 180
+table3_dock_offsets:
+  table3:
+  - -0.676802
+  - -0.022168
+  - 12
+  jackal_final:
+  - -0.136
+  - 1.009
+  - 270
+  husky_final:
+  - -0.96
+  - 0.169
+  - 0
+  husky_finished:
+  - -1.1446
+  - 0.169
+  - 0
+  jackal_finished:
+  - -0.153
+  - 1.438
+  - 270
+initial:
+  little_box:
+  - table1
+  - -0.29
+  - 0.12
+  tape_1:
+  - table1
+  - -0.08
+  - 0.13
+  camera:
+  - table3
+  - -0.175
+  - 0.08
+  tape_2_a:
+  - table2
+  - 0.012
+  - 0.185
+  tape_2_b:
+  - table2
+  - 0.145
+  - 0.205
+  driver:
+  - table3
+  - 0.125
+  - 0.105
+handoff:
+  panda_piper_slot: driver
+  dispatch_extra:
+    tape_2_a:
+    - -0.28
+    - -0.2
+  paired_release_yaw_deg: 105
+  paired_clearance_lift_m: 0.055
+  paired_clearance_orientation_fraction: 1.0
+  paired_at_table1: true
+  measured_pickup_yaw:
+  - camera
+  jackal_batches:
+  - - driver
+    - camera
+  jackal_slots:
+    driver:
+    - 0.412
+    - -0.207
+    camera:
+    - 0.441
+    - -0.06
+final_slots:
+  husky_panda:
+    xy:
+    - 0.0
+    - 0.165
+    yaw_deg: 270
+  jackal_piper:
+    xy:
+    - 0.38
+    - -0.02
+    yaw_deg: 0
+cartons:
+  box1:
+    label: OBJECTS
+    carrier: husky_panda
+    stacked_on:
+      camera: driver
+    panda_tilt_deg: 30
+    yaw: 0
+    handle_oblique_deg: 55
+    start:
+    - 0.0
+    - -0.124
+    slots:
+      little_box:
+      - -0.056
+      - -0.012
+      driver:
+      - 0.056
+      - 0.012
+      camera:
+      - 0.056
+      - 0.012
+    slot_landings:
+      little_box:
+        yaw_deg: 90.0
+        offset_xy:
+        - 0.0
+        - 0.0
+      driver:
+        yaw_deg: 47.1
+        offset_xy:
+        - -0.0039933
+        - -0.0043204
+      camera:
+        yaw_deg: 47.1
+        offset_xy:
+        - -0.0121619
+        - -0.0131109
+  box2:
+    label: TAPE
+    carrier: jackal_piper
+    stacked_on:
+      tape_2_a: tape_2_b
+    yaw: -90
+    handle_oblique_deg: 55
+    start:
+    - 0.338
+    - 0.174
+    slots:
+      tape_1:
+      - -0.055
+      - -0.012
+      tape_2_a:
+      - 0.053
+      - 0.012
+      tape_2_b:
+      - 0.053
+      - 0.012
+objects:
+  little_box:
+    source: little_box
+    size:
+    - 0.088
+    - 0.069
+    - 0.068
+    mass: 0.014
+  driver:
+    source: driver
+    size:
+    - 0.175
+    - 0.025
+    - 0.025
+    mass: 0.085
+  camera:
+    source: camera
+    size:
+    - 0.084
+    - 0.059
+    - 0.023
+    mass: 0.065
+  tape_1:
+    source: tape_1
+    size:
+    - 0.108
+    - 0.108
+    - 0.048
+    bore: 0.074
+    mass: 0.08
+  tape_2:
+    source: tape_2
+    size:
+    - 0.092
+    - 0.092
+    - 0.04
+    bore: 0.07
+    mass: 0.055
+carton_size:
+- 0.24
+- 0.16
+- 0.13
+carton_wall: 0.0025
+handle_size:
+- 0.078
+- 0.03
+handle_center_y: 0.0
+lifting_tab:
+  grip_z: 0.093
+  opening_depth: 0.009
+  opening_width: 0.064
+  rail: 0.003
+  thickness: 0.0025
+  folded_drop: 0.021
+  inset: true
+handle_oblique_deg: 78
+carton_mass: 0.14
+ready_joint_targets:
+- fer_finger_joint1: 0.035
+  fer_finger_joint2: 0.035
+  fer_joint1: 0
+  fer_joint2: -0.785398
+  fer_joint3: 0
+  fer_joint4: -2.356194
+  fer_joint5: 0
+  fer_joint6: 1.570796
+  fer_joint7: 0.785398
+- left_gripper_joint1: 0.04
+  left_gripper_joint2: -0.04
+  left_joint1: 0.12
+  left_joint2: 1.45
+  left_joint3: -1.4
+  left_joint4: 0
+  left_joint5: 0.4
+  left_joint6: 0
+  right_gripper_joint1: 0.04
+  right_gripper_joint2: -0.04
+  right_joint1: -0.12
+  right_joint2: 1.45
+  right_joint3: -1.4
+  right_joint4: 0
+  right_joint5: 0.4
+  right_joint6: 0
+- shoulder_pan_joint: 0.0
+  shoulder_lift_joint: -1.75
+  elbow_joint: 1.9
+  wrist_1_joint: -1.72
+  wrist_2_joint: -1.57
+  wrist_3_joint: 0.0

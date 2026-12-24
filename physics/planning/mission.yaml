@@ -1,0 +1,13 @@
+# 위치 m, 방향은 도. 목표는 계획 격자와 90도 방향에 정렬한다.
+grid_m: 1.0
+slot_s: 25.0
+tracking_margin_m: 0.28
+turn_pivot_m: {husky_panda: 0.16, jackal_piper: 0.13}
+goal_tolerance_m: 0.065
+yaw_tolerance_rad: 0.14
+sensor_timeout_s: 0.45
+observation_ttl_s: 6.0
+dynamic_cell_m: 0.15
+horizon: 36
+max_cbs_nodes: 800
+max_astar_states: 45000

@@ -1,0 +1,4876 @@
+{
+  "frequency": 60,
+  "arms": {
+    "left_tcp_link": [
+      {
+        "step": 103,
+        "joints": {
+          "left_gripper_joint1": 0.0375,
+          "left_gripper_joint2": -0.0375
+        },
+        "start": {
+          "left_gripper_joint1": 0.04000016301870346,
+          "left_gripper_joint2": -0.040001776069402695
+        }
+      },
+      {
+        "step": 124,
+        "joints": {
+          "left_joint1": 0.2756470710369425,
+          "left_joint2": 2.0503924900065638,
+          "left_joint3": -1.7681981153907493,
+          "left_joint4": -0.989065163330615,
+          "left_joint5": 1.186497848362142,
+          "left_joint6": 1.5424989164662632
+        },
+        "start": {
+          "left_joint1": 0.12006068974733353,
+          "left_joint2": 1.4526654481887817,
+          "left_joint3": -1.3962087631225586,
+          "left_joint4": -0.0002888331364374608,
+          "left_joint5": 0.400557279586792,
+          "left_joint6": 5.06204814882949e-05
+        }
+      },
+      {
+        "step": 234,
+        "joints": {
+          "left_joint1": 0.27561844120699286,
+          "left_joint2": 2.0857506822353065,
+          "left_joint3": -1.6333769986610316,
+          "left_joint4": -1.0557268614387108,
+          "left_joint5": 1.0975579171793832,
+          "left_joint6": 1.7023455658359328
+        },
+        "start": {
+          "left_joint1": 0.2747340500354767,
+          "left_joint2": 2.050640344619751,
+          "left_joint3": -1.7628371715545654,
+          "left_joint4": -0.9825584292411804,
+          "left_joint5": 1.181732416152954,
+          "left_joint6": 1.532651662826538
+        }
+      },
+      {
+        "step": 261,
+        "joints": {
+          "left_joint1": 0.2752371831352146,
+          "left_joint2": 2.1323764557023983,
+          "left_joint3": -1.5632457420515558,
+          "left_joint4": -1.1119921053648483,
+          "left_joint5": 1.042725096405542,
+          "left_joint6": 1.819339727206102
+        },
+        "start": {
+          "left_joint1": 0.2756980061531067,
+          "left_joint2": 2.089076042175293,
+          "left_joint3": -1.633684754371643,
+          "left_joint4": -1.0537123680114746,
+          "left_joint5": 1.0999627113342285,
+          "left_joint6": 1.698264479637146
+        }
+      },
+      {
+        "step": 287,
+        "joints": {
+          "left_gripper_joint1": 0.003,
+          "left_gripper_joint2": -0.003
+        },
+        "start": {
+          "left_gripper_joint1": 0.03749796003103256,
+          "left_gripper_joint2": -0.03749702498316765
+        }
+      },
+      {
+        "step": 359,
+        "joints": {
+          "left_joint1": 0.27466534946675847,
+          "left_joint2": 2.0392866788258783,
+          "left_joint3": -1.8273754227425931,
+          "left_joint4": -0.9670687239327845,
+          "left_joint5": 1.2217303999993196,
+          "left_joint6": 1.479530731325109
+        },
+        "start": {
+          "left_joint1": 0.275307297706604,
+          "left_joint2": 2.1367976665496826,
+          "left_joint3": -1.5613170862197876,
+          "left_joint4": -1.1104156970977783,
+          "left_joint5": 1.0465633869171143,
+          "left_joint6": 1.817710041999817
+        }
+      },
+      {
+        "step": 384,
+        "joints": {
+          "left_joint1": -0.102,
+          "left_joint2": 0.73,
+          "left_joint3": -0.86,
+          "left_joint4": 0,
+          "left_joint5": 1.19,
+          "left_joint6": 0
+        },
+        "start": {
+          "left_joint1": 0.27495530247688293,
+          "left_joint2": 2.0524394512176514,
+          "left_joint3": -1.7990031242370605,
+          "left_joint4": -0.9806239008903503,
+          "left_joint5": 1.2091578245162964,
+          "left_joint6": 1.5113096237182617
+        }
+      },
+      {
+        "step": 7218,
+        "joints": {
+          "left_joint1": 0.28605696212405846,
+          "left_joint2": 1.1217801633627418,
+          "left_joint3": -1.1509459513653075,
+          "left_joint4": 0.0012565934023512884,
+          "left_joint5": 0.7333378715968056,
+          "left_joint6": 0.013328450933780201
+        },
+        "start": {
+          "left_joint1": -0.1020711213350296,
+          "left_joint2": 0.7303420305252075,
+          "left_joint3": -0.8578505516052246,
+          "left_joint4": -0.0036087012849748135,
+          "left_joint5": 1.190457820892334,
+          "left_joint6": 0.0003039504517801106
+        }
+      },
+      {
+        "step": 7288,
+        "joints": {
+          "left_joint1": 0.11170307474526402,
+          "left_joint2": 1.7468800404300664,
+          "left_joint3": -1.5556465188196704,
+          "left_joint4": 0.2815842452822363,
+          "left_joint5": 0.5377625755267642,
+          "left_joint6": -0.3308031992686594
+        },
+        "start": {
+          "left_joint1": 0.2820793092250824,
+          "left_joint2": 1.119585394859314,
+          "left_joint3": -1.1450062990188599,
+          "left_joint4": -0.0029584509320557117,
+          "left_joint5": 0.7386932969093323,
+          "left_joint6": 0.015029966831207275
+        }
+      },
+      {
+        "step": 7335,
+        "joints": {
+          "left_joint1": 0.11162657217755564,
+          "left_joint2": 1.7795632328034154,
+          "left_joint3": -1.3389457608618152,
+          "left_joint4": 0.493370910784233,
+          "left_joint5": 0.3053886663618426,
+          "left_joint6": -0.5612059789603387
+        },
+        "start": {
+          "left_joint1": 0.11527319252490997,
+          "left_joint2": 1.7364031076431274,
+          "left_joint3": -1.5418447256088257,
+          "left_joint4": 0.27100908756256104,
+          "left_joint5": 0.5417556166648865,
+          "left_joint6": -0.3198508024215698
+        }
+      },
+      {
+        "step": 7360,
+        "joints": {
+          "left_joint1": 0.11163433818902234,
+          "left_joint2": 1.8188224027069384,
+          "left_joint3": -1.2477053449111546,
+          "left_joint4": 0.7993067915402865,
+          "left_joint5": 0.19995587097608403,
+          "left_joint6": -0.8765738043945563
+        },
+        "start": {
+          "left_joint1": 0.11156541109085083,
+          "left_joint2": 1.7801657915115356,
+          "left_joint3": -1.350199580192566,
+          "left_joint4": 0.47310543060302734,
+          "left_joint5": 0.32193538546562195,
+          "left_joint6": -0.5393283367156982
+        }
+      },
+      {
+        "step": 7386,
+        "joints": {
+          "left_joint1": 0.11153334747954347,
+          "left_joint2": 1.8456305423893642,
+          "left_joint3": -1.2086876868626848,
+          "left_joint4": 1.093277882836246,
+          "left_joint5": 0.1611113459322436,
+          "left_joint6": -1.1753252199171773
+        },
+        "start": {
+          "left_joint1": 0.11138856410980225,
+          "left_joint2": 1.8195979595184326,
+          "left_joint3": -1.2514638900756836,
+          "left_joint4": 0.7733931541442871,
+          "left_joint5": 0.20581023395061493,
+          "left_joint6": -0.8494040369987488
+        }
+      },
+      {
+        "step": 7412,
+        "joints": {
+          "left_joint1": 0.11148531967271692,
+          "left_joint2": 1.8655002454597358,
+          "left_joint3": -1.1849847007986911,
+          "left_joint4": 1.3588600878510113,
+          "left_joint5": 0.14629168552459737,
+          "left_joint6": -1.444057476806431
+        },
+        "start": {
+          "left_joint1": 0.11146827787160873,
+          "left_joint2": 1.8474600315093994,
+          "left_joint3": -1.2083299160003662,
+          "left_joint4": 1.0718979835510254,
+          "left_joint5": 0.16003091633319855,
+          "left_joint6": -1.153648853302002
+        }
+      },
+      {
+        "step": 7439,
+        "joints": {
+          "left_gripper_joint1": 0.0375,
+          "left_gripper_joint2": -0.0375
+        },
+        "start": {
+          "left_gripper_joint1": 0.012319034896790981,
+          "left_gripper_joint2": -0.012466522864997387
+        }
+      },
+      {
+        "step": 7485,
+        "joints": {
+          "left_joint1": 0.1115608717915443,
+          "left_joint2": 1.8136633475818436,
+          "left_joint3": -1.2640677909645206,
+          "left_joint4": 0.684403470794541,
+          "left_joint5": 0.2221543944488062,
+          "left_joint6": -0.7599303232477969
+        },
+        "start": {
+          "left_joint1": 0.1114652156829834,
+          "left_joint2": 1.8658769130706787,
+          "left_joint3": -1.1881356239318848,
+          "left_joint4": 1.2606301307678223,
+          "left_joint5": 0.14687664806842804,
+          "left_joint6": -1.3452037572860718
+        }
+      },
+      {
+        "step": 7527,
+        "joints": {
+          "left_joint1": 0.11162657217755564,
+          "left_joint2": 1.7795632328034154,
+          "left_joint3": -1.3389457608618152,
+          "left_joint4": 0.493370910784233,
+          "left_joint5": 0.3053886663618426,
+          "left_joint6": -0.5612059789603387
+        },
+        "start": {
+          "left_joint1": 0.11144860833883286,
+          "left_joint2": 1.8190925121307373,
+          "left_joint3": -1.2580605745315552,
+          "left_joint4": 0.7099489569664001,
+          "left_joint5": 0.21905860304832458,
+          "left_joint6": -0.7854825854301453
+        }
+      },
+      {
+        "step": 7547,
+        "joints": {
+          "left_joint1": 0.11170307474526402,
+          "left_joint2": 1.7468800404300664,
+          "left_joint3": -1.5556465188196704,
+          "left_joint4": 0.2815842452822363,
+          "left_joint5": 0.5377625755267642,
+          "left_joint6": -0.3308031992686594
+        },
+        "start": {
+          "left_joint1": 0.11150448024272919,
+          "left_joint2": 1.7883890867233276,
+          "left_joint3": -1.3242874145507812,
+          "left_joint4": 0.5252096056938171,
+          "left_joint5": 0.2931461036205292,
+          "left_joint6": -0.5936682224273682
+        }
+      },
+      {
+        "step": 7574,
+        "joints": {
+          "left_joint1": 0.2843754095220781,
+          "left_joint2": 1.1247384380474728,
+          "left_joint3": -1.152899319289355,
+          "left_joint4": 0.003312010326147857,
+          "left_joint5": 0.7322870655878856,
+          "left_joint6": 0.010827366818815123
+        },
+        "start": {
+          "left_joint1": 0.11163268238306046,
+          "left_joint2": 1.7525455951690674,
+          "left_joint3": -1.538088321685791,
+          "left_joint4": 0.29709741473197937,
+          "left_joint5": 0.5228939652442932,
+          "left_joint6": -0.34716707468032837
+        }
+      },
+      {
+        "step": 7631,
+        "joints": {
+          "left_joint1": 0.12,
+          "left_joint2": 1.45,
+          "left_joint3": -1.4,
+          "left_joint4": 0,
+          "left_joint5": 0.4,
+          "left_joint6": 0
+        },
+        "start": {
+          "left_joint1": 0.28401824831962585,
+          "left_joint2": 1.1273869276046753,
+          "left_joint3": -1.150718331336975,
+          "left_joint4": 0.0038870014250278473,
+          "left_joint5": 0.7323901653289795,
+          "left_joint6": 0.010036126710474491
+        }
+      },
+      {
+        "step": 7698,
+        "joints": {
+          "left_joint1": 0.12,
+          "left_joint2": 0.94,
+          "left_joint3": -1.4,
+          "left_joint4": 0,
+          "left_joint5": -1.0,
+          "left_joint6": 0
+        },
+        "start": {
+          "left_joint1": 0.12345249950885773,
+          "left_joint2": 1.4459519386291504,
+          "left_joint3": -1.3910850286483765,
+          "left_joint4": -0.0002008199953706935,
+          "left_joint5": 0.40750792622566223,
+          "left_joint6": 0.0002612180542200804
+        }
+      },
+      {
+        "step": 12467,
+        "joints": {
+          "left_gripper_joint1": 0.016,
+          "left_gripper_joint2": -0.016
+        },
+        "start": {
+          "left_gripper_joint1": 0.037499770522117615,
+          "left_gripper_joint2": -0.03750016167759895
+        }
+      },
+      {
+        "step": 12515,
+        "joints": {
+          "left_joint1": -0.4247729532007972,
+          "left_joint2": 1.997490271471198,
+          "left_joint3": -2.154416564906167,
+          "left_joint4": 0.30354451212196387,
+          "left_joint5": 0.8818055158578281,
+          "left_joint6": -0.6118474591520755
+        },
+        "start": {
+          "left_joint1": 0.11994652450084686,
+          "left_joint2": 0.940296471118927,
+          "left_joint3": -1.3989492654800415,
+          "left_joint4": -9.659608622314408e-05,
+          "left_joint5": -0.9999122619628906,
+          "left_joint6": 4.906094909529202e-05
+        }
+      },
+      {
+        "step": 12662,
+        "joints": {
+          "left_joint1": -0.4255888525616849,
+          "left_joint2": 1.9433949802664692,
+          "left_joint3": -1.8645209596892032,
+          "left_joint4": 0.38699933221973165,
+          "left_joint5": 0.6598859220200354,
+          "left_joint6": -0.7272814064639807
+        },
+        "start": {
+          "left_joint1": -0.42351916432380676,
+          "left_joint2": 1.9993270635604858,
+          "left_joint3": -2.1483378410339355,
+          "left_joint4": 0.3030640780925751,
+          "left_joint5": 0.877041757106781,
+          "left_joint6": -0.6102909445762634
+        }
+      },
+      {
+        "step": 12686,
+        "joints": {
+          "left_joint1": -0.4257122275860415,
+          "left_joint2": 1.9394735703860093,
+          "left_joint3": -1.7192253164489542,
+          "left_joint4": 0.4744309068039529,
+          "left_joint5": 0.5313136977630886,
+          "left_joint6": -0.8326581784498638
+        },
+        "start": {
+          "left_joint1": -0.4256824553012848,
+          "left_joint2": 1.9527772665023804,
+          "left_joint3": -1.8839162588119507,
+          "left_joint4": 0.3805871605873108,
+          "left_joint5": 0.6784200072288513,
+          "left_joint6": -0.7177943587303162
+        }
+      },
+      {
+        "step": 12712,
+        "joints": {
+          "left_gripper_joint1": 0.003,
+          "left_gripper_joint2": -0.003
+        },
+        "start": {
+          "left_gripper_joint1": 0.01600048504769802,
+          "left_gripper_joint2": -0.016000568866729736
+        }
+      },
+      {
+        "step": 12748,
+        "joints": {
+          "left_joint1": -0.4255673251177164,
+          "left_joint2": 2.040789630601818,
+          "left_joint3": -2.312929863339317,
+          "left_joint4": 0.2799458893846307,
+          "left_joint5": 0.9923579337770773,
+          "left_joint6": -0.5716507318320097
+        },
+        "start": {
+          "left_joint1": -0.4246341288089752,
+          "left_joint2": 1.9433064460754395,
+          "left_joint3": -1.714155673980713,
+          "left_joint4": 0.47480857372283936,
+          "left_joint5": 0.5304948687553406,
+          "left_joint6": -0.8318681716918945
+        }
+      },
+      {
+        "step": 12797,
+        "joints": {
+          "left_joint1": 0.09159856775805755,
+          "left_joint2": 0.9008602566913254,
+          "left_joint3": -1.0372740910340705,
+          "left_joint4": -0.2486254635295452,
+          "left_joint5": 0.8556307628100399,
+          "left_joint6": 0.04663670850424909
+        },
+        "start": {
+          "left_joint1": -0.425136536359787,
+          "left_joint2": 2.0428781509399414,
+          "left_joint3": -2.2955691814422607,
+          "left_joint4": 0.28400593996047974,
+          "left_joint5": 0.9833781719207764,
+          "left_joint6": -0.57658451795578
+        }
+      },
+      {
+        "step": 19682,
+        "joints": {
+          "left_joint1": 0.14193705266798867,
+          "left_joint2": 1.3947383657647006,
+          "left_joint3": -1.3103168941456,
+          "left_joint4": -0.39057536964609274,
+          "left_joint5": 0.6630616245479912,
+          "left_joint6": 0.23028341601861457
+        },
+        "start": {
+          "left_joint1": 0.09206660836935043,
+          "left_joint2": 0.9023230671882629,
+          "left_joint3": -1.03426992893219,
+          "left_joint4": -0.2493962198495865,
+          "left_joint5": 0.8567519187927246,
+          "left_joint6": 0.047385431826114655
+        }
+      },
+      {
+        "step": 19719,
+        "joints": {
+          "left_joint1": 0.14188074386855296,
+          "left_joint2": 1.3969465328942547,
+          "left_joint3": -1.1134452089411218,
+          "left_joint4": -0.5276409392738654,
+          "left_joint5": 0.4840266512294317,
+          "left_joint6": 0.39270086234980844
+        },
+        "start": {
+          "left_joint1": 0.14033201336860657,
+          "left_joint2": 1.3788678646087646,
+          "left_joint3": -1.2956770658493042,
+          "left_joint4": -0.38624075055122375,
+          "left_joint5": 0.6719201803207397,
+          "left_joint6": 0.22367066144943237
+        }
+      },
+      {
+        "step": 19741,
+        "joints": {
+          "left_joint1": 0.14225345410918774,
+          "left_joint2": 1.4177675702168713,
+          "left_joint3": -0.9920995013839983,
+          "left_joint4": -0.7105576643152955,
+          "left_joint5": 0.36791276459772926,
+          "left_joint6": 0.59322089674107
+        },
+        "start": {
+          "left_joint1": 0.14347274601459503,
+          "left_joint2": 1.3989834785461426,
+          "left_joint3": -1.125969409942627,
+          "left_joint4": -0.5153820514678955,
+          "left_joint5": 0.5020719170570374,
+          "left_joint6": 0.3785751760005951
+        }
+      },
+      {
+        "step": 19771,
+        "joints": {
+          "left_gripper_joint1": 0.014,
+          "left_gripper_joint2": -0.014
+        },
+        "start": {
+          "left_gripper_joint1": 0.006782371550798416,
+          "left_gripper_joint2": -0.006945843808352947
+        }
+      },
+      {
+        "step": 19791,
+        "joints": {
+          "left_joint1": 0.14193705266798867,
+          "left_joint2": 1.3947383657647006,
+          "left_joint3": -1.3103168941456,
+          "left_joint4": -0.39057536964609274,
+          "left_joint5": 0.6630616245479912,
+          "left_joint6": 0.23028341601861457
+        },
+        "start": {
+          "left_joint1": 0.14247485995292664,
+          "left_joint2": 1.42000412940979,
+          "left_joint3": -0.9893568158149719,
+          "left_joint4": -0.7112318277359009,
+          "left_joint5": 0.3682898283004761,
+          "left_joint6": 0.5931203961372375
+        }
+      },
+      {
+        "step": 19817,
+        "joints": {
+          "left_gripper_joint1": 0.0375,
+          "left_gripper_joint2": -0.0375
+        },
+        "start": {
+          "left_gripper_joint1": 0.013997401110827923,
+          "left_gripper_joint2": -0.013996963389217854
+        }
+      },
+      {
+        "step": 19903,
+        "joints": {
+          "left_joint1": 0.12,
+          "left_joint2": 1.45,
+          "left_joint3": -1.4,
+          "left_joint4": 0,
+          "left_joint5": 0.4,
+          "left_joint6": 0
+        },
+        "start": {
+          "left_joint1": 0.1420251429080963,
+          "left_joint2": 1.3971444368362427,
+          "left_joint3": -1.3071985244750977,
+          "left_joint4": -0.3908711075782776,
+          "left_joint5": 0.663542628288269,
+          "left_joint6": 0.23021169006824493
+        }
+      }
+    ],
+    "right_tcp_link": [
+      {
+        "step": 103,
+        "joints": {
+          "right_gripper_joint1": 0.0425,
+          "right_gripper_joint2": -0.0425
+        },
+        "start": {
+          "right_gripper_joint1": 0.03999936953186989,
+          "right_gripper_joint2": -0.04000135511159897
+        }
+      },
+      {
+        "step": 124,
+        "joints": {
+          "right_joint1": 0.22247937539582485,
+          "right_joint2": 2.1621043981246952,
+          "right_joint3": -1.967921156749783,
+          "right_joint4": -0.9545374447878433,
+          "right_joint5": 1.1922803330052911,
+          "right_joint6": 1.4324514256153178
+        },
+        "start": {
+          "right_joint1": -0.12002013623714447,
+          "right_joint2": 1.4530067443847656,
+          "right_joint3": -1.3962619304656982,
+          "right_joint4": -0.00016419337771367282,
+          "right_joint5": 0.4003455936908722,
+          "right_joint6": -2.443252469674917e-06
+        }
+      },
+      {
+        "step": 227,
+        "joints": {
+          "right_joint1": 0.22250803498436475,
+          "right_joint2": 2.1836510688760034,
+          "right_joint3": -1.8142197327899547,
+          "right_joint4": -1.0214044177317285,
+          "right_joint5": 1.0955978336908878,
+          "right_joint6": 1.5934224055357453
+        },
+        "start": {
+          "right_joint1": 0.22042454779148102,
+          "right_joint2": 2.1631104946136475,
+          "right_joint3": -1.9616515636444092,
+          "right_joint4": -0.9484781622886658,
+          "right_joint5": 1.187429666519165,
+          "right_joint6": 1.4235888719558716
+        }
+      },
+      {
+        "step": 254,
+        "joints": {
+          "right_joint1": 0.22212314151654003,
+          "right_joint2": 2.2219895037625177,
+          "right_joint3": -1.7382016778369895,
+          "right_joint4": -1.0757854541889407,
+          "right_joint5": 1.038402869108928,
+          "right_joint6": 1.7059084262945452
+        },
+        "start": {
+          "right_joint1": 0.2225823849439621,
+          "right_joint2": 2.188636064529419,
+          "right_joint3": -1.815220594406128,
+          "right_joint4": -1.0193042755126953,
+          "right_joint5": 1.097908616065979,
+          "right_joint6": 1.5891106128692627
+        }
+      },
+      {
+        "step": 280,
+        "joints": {
+          "right_gripper_joint1": 0.003,
+          "right_gripper_joint2": -0.003
+        },
+        "start": {
+          "right_gripper_joint1": 0.04249826446175575,
+          "right_gripper_joint2": -0.04249701276421547
+        }
+      },
+      {
+        "step": 360,
+        "joints": {
+          "right_joint1": 0.22053947709887314,
+          "right_joint2": 2.1507534906280146,
+          "right_joint3": -2.022363986948136,
+          "right_joint4": -0.9351598097148591,
+          "right_joint5": 1.2217303999999998,
+          "right_joint6": 1.3744820186047786
+        },
+        "start": {
+          "right_joint1": 0.22077663242816925,
+          "right_joint2": 2.2196531295776367,
+          "right_joint3": -1.7440897226333618,
+          "right_joint4": -1.073286771774292,
+          "right_joint5": 1.0429434776306152,
+          "right_joint6": 1.7047854661941528
+        }
+      },
+      {
+        "step": 384,
+        "joints": {
+          "right_joint1": 0.102,
+          "right_joint2": 0.73,
+          "right_joint3": -0.86,
+          "right_joint4": 0,
+          "right_joint5": 1.19,
+          "right_joint6": 0
+        },
+        "start": {
+          "right_joint1": 0.22068515419960022,
+          "right_joint2": 2.163315773010254,
+          "right_joint3": -1.9887924194335938,
+          "right_joint4": -0.9506756067276001,
+          "right_joint5": 1.2055106163024902,
+          "right_joint6": 1.4105314016342163
+        }
+      },
+      {
+        "step": 7218,
+        "joints": {
+          "right_joint1": 0.005062823325834739,
+          "right_joint2": 1.251655622377961,
+          "right_joint3": -1.2362426145940024,
+          "right_joint4": 0.8070853118565086,
+          "right_joint5": 0.9988411510451946,
+          "right_joint6": -0.9466049407470803
+        },
+        "start": {
+          "right_joint1": 0.10189185291528702,
+          "right_joint2": 0.7302790880203247,
+          "right_joint3": -0.8578128218650818,
+          "right_joint4": -0.003543514758348465,
+          "right_joint5": 1.190358281135559,
+          "right_joint6": 0.0003773837524931878
+        }
+      },
+      {
+        "step": 7288,
+        "joints": {
+          "right_joint1": 0.19919837996083337,
+          "right_joint2": 1.790717149954106,
+          "right_joint3": -1.6080418352757713,
+          "right_joint4": 0.7963973581606185,
+          "right_joint5": 0.7432161453008718,
+          "right_joint6": -0.9265982513626305
+        },
+        "start": {
+          "right_joint1": 0.005889987573027611,
+          "right_joint2": 1.2487084865570068,
+          "right_joint3": -1.229732871055603,
+          "right_joint4": 0.7965874671936035,
+          "right_joint5": 0.99785977602005,
+          "right_joint6": -0.9367939829826355
+        }
+      },
+      {
+        "step": 7335,
+        "joints": {
+          "right_joint1": 0.1991284689025698,
+          "right_joint2": 1.821718222903814,
+          "right_joint3": -1.3906684455406744,
+          "right_joint4": 1.0497353412480313,
+          "right_joint5": 0.5917024956735536,
+          "right_joint6": -1.2472082034746887
+        },
+        "start": {
+          "right_joint1": 0.1948079615831375,
+          "right_joint2": 1.7828760147094727,
+          "right_joint3": -1.5958495140075684,
+          "right_joint4": 0.7941030859947205,
+          "right_joint5": 0.7461361885070801,
+          "right_joint6": -0.9258095026016235
+        }
+      },
+      {
+        "step": 7360,
+        "joints": {
+          "right_joint1": 0.19923044387109304,
+          "right_joint2": 1.8600351129659431,
+          "right_joint3": -1.3003745132134226,
+          "right_joint4": 1.2348492714903845,
+          "right_joint5": 0.5378768019815887,
+          "right_joint6": -1.4659943925458994
+        },
+        "start": {
+          "right_joint1": 0.1988239884376526,
+          "right_joint2": 1.8233236074447632,
+          "right_joint3": -1.4033453464508057,
+          "right_joint4": 1.0281260013580322,
+          "right_joint5": 0.6002201437950134,
+          "right_joint6": -1.2215487957000732
+        }
+      },
+      {
+        "step": 7386,
+        "joints": {
+          "right_joint1": 0.19911096753659066,
+          "right_joint2": 1.8861056586673843,
+          "right_joint3": -1.2618510034489772,
+          "right_joint4": 1.3410470980608649,
+          "right_joint5": 0.5199297209580284,
+          "right_joint6": -1.589008769111496
+        },
+        "start": {
+          "right_joint1": 0.1992606520652771,
+          "right_joint2": 1.8616236448287964,
+          "right_joint3": -1.3052570819854736,
+          "right_joint4": 1.2183983325958252,
+          "right_joint5": 0.5386545658111572,
+          "right_joint6": -1.447937250137329
+        }
+      },
+      {
+        "step": 7412,
+        "joints": {
+          "right_joint1": 0.1990652875922593,
+          "right_joint2": 1.9054294035874657,
+          "right_joint3": -1.2385928670540716,
+          "right_joint4": 1.4147923822262303,
+          "right_joint5": 0.5117921338749319,
+          "right_joint6": -1.6738055706222823
+        },
+        "start": {
+          "right_joint1": 0.19920161366462708,
+          "right_joint2": 1.8886935710906982,
+          "right_joint3": -1.2621431350708008,
+          "right_joint4": 1.332599401473999,
+          "right_joint5": 0.5171476602554321,
+          "right_joint6": -1.580683946609497
+        }
+      },
+      {
+        "step": 7439,
+        "joints": {
+          "right_gripper_joint1": 0.0425,
+          "right_gripper_joint2": -0.0425
+        },
+        "start": {
+          "right_gripper_joint1": 0.02516726776957512,
+          "right_gripper_joint2": -0.025176994502544403
+        }
+      },
+      {
+        "step": 7485,
+        "joints": {
+          "right_joint1": 0.19922293258053833,
+          "right_joint2": 1.854171481357387,
+          "right_joint3": -1.3222203627113012,
+          "right_joint4": 1.1650156136858254,
+          "right_joint5": 0.5484795319397421,
+          "right_joint6": -1.387453049883086
+        },
+        "start": {
+          "right_joint1": 0.1992441713809967,
+          "right_joint2": 1.9043326377868652,
+          "right_joint3": -1.2466037273406982,
+          "right_joint4": 1.3706566095352173,
+          "right_joint5": 0.5106884837150574,
+          "right_joint6": -1.6254032850265503
+        }
+      },
+      {
+        "step": 7527,
+        "joints": {
+          "right_joint1": 0.1991284689025698,
+          "right_joint2": 1.821718222903814,
+          "right_joint3": -1.3906684455406744,
+          "right_joint4": 1.0497353412480313,
+          "right_joint5": 0.5917024956735536,
+          "right_joint6": -1.2472082034746887
+        },
+        "start": {
+          "right_joint1": 0.19924099743366241,
+          "right_joint2": 1.8601711988449097,
+          "right_joint3": -1.3166375160217285,
+          "right_joint4": 1.1738462448120117,
+          "right_joint5": 0.5468475818634033,
+          "right_joint6": -1.3978526592254639
+        }
+      },
+      {
+        "step": 7547,
+        "joints": {
+          "right_joint1": 0.19919837996083337,
+          "right_joint2": 1.790717149954106,
+          "right_joint3": -1.6080418352757713,
+          "right_joint4": 0.7963973581606185,
+          "right_joint5": 0.7432161453008718,
+          "right_joint6": -0.9265982513626305
+        },
+        "start": {
+          "right_joint1": 0.19916321337223053,
+          "right_joint2": 1.8310259580612183,
+          "right_joint3": -1.3776098489761353,
+          "right_joint4": 1.0676355361938477,
+          "right_joint5": 0.5852567553520203,
+          "right_joint6": -1.269040822982788
+        }
+      },
+      {
+        "step": 7574,
+        "joints": {
+          "right_joint1": 0.005002540302277677,
+          "right_joint2": 1.2549772790438272,
+          "right_joint3": -1.238873388643488,
+          "right_joint4": 0.8074470139564881,
+          "right_joint5": 0.9984056282405198,
+          "right_joint6": -0.9472504930126218
+        },
+        "start": {
+          "right_joint1": 0.19922493398189545,
+          "right_joint2": 1.7968937158584595,
+          "right_joint3": -1.5911586284637451,
+          "right_joint4": 0.8134293556213379,
+          "right_joint5": 0.733496904373169,
+          "right_joint6": -0.9479601383209229
+        }
+      },
+      {
+        "step": 7631,
+        "joints": {
+          "right_joint1": -0.12,
+          "right_joint2": 1.45,
+          "right_joint3": -1.4,
+          "right_joint4": 0,
+          "right_joint5": 0.4,
+          "right_joint6": 0
+        },
+        "start": {
+          "right_joint1": 0.005314399488270283,
+          "right_joint2": 1.2579655647277832,
+          "right_joint3": -1.2369149923324585,
+          "right_joint4": 0.8073297739028931,
+          "right_joint5": 0.9980613589286804,
+          "right_joint6": -0.9472533464431763
+        }
+      },
+      {
+        "step": 7698,
+        "joints": {
+          "right_joint1": -0.12,
+          "right_joint2": 0.94,
+          "right_joint3": -1.4,
+          "right_joint4": 0,
+          "right_joint5": -1.0,
+          "right_joint6": 0
+        },
+        "start": {
+          "right_joint1": -0.11751126497983932,
+          "right_joint2": 1.4489831924438477,
+          "right_joint3": -1.3930293321609497,
+          "right_joint4": 0.01681537926197052,
+          "right_joint5": 0.41283664107322693,
+          "right_joint6": -0.01980818435549736
+        }
+      },
+      {
+        "step": 12467,
+        "joints": {
+          "right_gripper_joint1": 0.016,
+          "right_gripper_joint2": -0.016
+        },
+        "start": {
+          "right_gripper_joint1": 0.042499739676713943,
+          "right_gripper_joint2": -0.04250006005167961
+        }
+      },
+      {
+        "step": 12515,
+        "joints": {
+          "right_joint1": -0.4690838245210169,
+          "right_joint2": 2.048057666453097,
+          "right_joint3": -2.238702263324232,
+          "right_joint4": 0.5831554748588837,
+          "right_joint5": 1.0519980640106548,
+          "right_joint6": -0.4402239257600039
+        },
+        "start": {
+          "right_joint1": -0.12006717920303345,
+          "right_joint2": 0.9402562379837036,
+          "right_joint3": -1.398852825164795,
+          "right_joint4": -2.7954547476838343e-06,
+          "right_joint5": -1.0000044107437134,
+          "right_joint6": 2.5178137548209634e-06
+        }
+      },
+      {
+        "step": 12662,
+        "joints": {
+          "right_joint1": -0.4700112004780568,
+          "right_joint2": 1.9828148415585884,
+          "right_joint3": -1.9264928625822457,
+          "right_joint4": 0.6887348911266853,
+          "right_joint5": 0.8532168629044059,
+          "right_joint6": -0.6209149797969746
+        },
+        "start": {
+          "right_joint1": -0.4682227373123169,
+          "right_joint2": 2.0504801273345947,
+          "right_joint3": -2.2329823970794678,
+          "right_joint4": 0.5817205905914307,
+          "right_joint5": 1.0463345050811768,
+          "right_joint6": -0.43894657492637634
+        }
+      },
+      {
+        "step": 12686,
+        "joints": {
+          "right_joint1": -0.47011909626532694,
+          "right_joint2": 1.975650463031637,
+          "right_joint3": -1.7757688996867644,
+          "right_joint4": 0.7825805338947388,
+          "right_joint5": 0.7466566838360827,
+          "right_joint6": -0.755316409379123
+        },
+        "start": {
+          "right_joint1": -0.4699867069721222,
+          "right_joint2": 1.9938660860061646,
+          "right_joint3": -1.9484153985977173,
+          "right_joint4": 0.6801950931549072,
+          "right_joint5": 0.8694384098052979,
+          "right_joint6": -0.6058610677719116
+        }
+      },
+      {
+        "step": 12712,
+        "joints": {
+          "right_gripper_joint1": 0.003,
+          "right_gripper_joint2": -0.003
+        },
+        "start": {
+          "right_gripper_joint1": 0.01599964126944542,
+          "right_gripper_joint2": -0.015997912734746933
+        }
+      },
+      {
+        "step": 12748,
+        "joints": {
+          "right_joint1": -0.46984845344860116,
+          "right_joint2": 2.1048164965616074,
+          "right_joint3": -2.425346957899548,
+          "right_joint4": 0.5488272003743585,
+          "right_joint5": 1.1620551684778666,
+          "right_joint6": -0.3630796565710415
+        },
+        "start": {
+          "right_joint1": -0.4715767800807953,
+          "right_joint2": 1.9810106754302979,
+          "right_joint3": -1.7731554508209229,
+          "right_joint4": 0.7803097367286682,
+          "right_joint5": 0.7452712655067444,
+          "right_joint6": -0.7546963095664978
+        }
+      },
+      {
+        "step": 12797,
+        "joints": {
+          "right_joint1": -0.12689305628822523,
+          "right_joint2": 0.9070466298896155,
+          "right_joint3": -1.0387422965240636,
+          "right_joint4": 0.3007198215520418,
+          "right_joint5": 0.8631329063282552,
+          "right_joint6": -0.1008277608516063
+        },
+        "start": {
+          "right_joint1": -0.4714258015155792,
+          "right_joint2": 2.1088056564331055,
+          "right_joint3": -2.40940523147583,
+          "right_joint4": 0.5509148836135864,
+          "right_joint5": 1.1525758504867554,
+          "right_joint6": -0.37094739079475403
+        }
+      },
+      {
+        "step": 19682,
+        "joints": {
+          "right_joint1": 0.05519004643678472,
+          "right_joint2": 1.3828802734977155,
+          "right_joint3": -1.2992684106222505,
+          "right_joint4": 0.12097123739346409,
+          "right_joint5": 0.6107557151982514,
+          "right_joint6": 0.10956056772699024
+        },
+        "start": {
+          "right_joint1": -0.12707094848155975,
+          "right_joint2": 0.907935619354248,
+          "right_joint3": -1.0353401899337769,
+          "right_joint4": 0.2997191250324249,
+          "right_joint5": 0.8636910915374756,
+          "right_joint6": -0.10009969025850296
+        }
+      },
+      {
+        "step": 19719,
+        "joints": {
+          "right_joint1": 0.05512520006656926,
+          "right_joint2": 1.384692110304937,
+          "right_joint3": -1.1020030119111959,
+          "right_joint4": 0.17313963757296255,
+          "right_joint5": 0.41374943286519583,
+          "right_joint6": 0.050003143643358866
+        },
+        "start": {
+          "right_joint1": 0.048657264560461044,
+          "right_joint2": 1.3665242195129395,
+          "right_joint3": -1.2852710485458374,
+          "right_joint4": 0.12808752059936523,
+          "right_joint5": 0.6220698356628418,
+          "right_joint6": 0.10205128788948059
+        }
+      },
+      {
+        "step": 19741,
+        "joints": {
+          "right_joint1": 0.05521414099626968,
+          "right_joint2": 1.4057533783050247,
+          "right_joint3": -0.980659505265184,
+          "right_joint4": 0.25810485888679646,
+          "right_joint5": 0.2744919317783729,
+          "right_joint6": -0.04000829236258468
+        },
+        "start": {
+          "right_joint1": 0.0534682534635067,
+          "right_joint2": 1.3858739137649536,
+          "right_joint3": -1.1143827438354492,
+          "right_joint4": 0.16916140913963318,
+          "right_joint5": 0.43317580223083496,
+          "right_joint6": 0.05560539290308952
+        }
+      },
+      {
+        "step": 19771,
+        "joints": {
+          "right_gripper_joint1": 0.014,
+          "right_gripper_joint2": -0.014
+        },
+        "start": {
+          "right_gripper_joint1": 0.006254495587199926,
+          "right_gripper_joint2": -0.006381381303071976
+        }
+      },
+      {
+        "step": 19791,
+        "joints": {
+          "right_joint1": 0.05519004643678472,
+          "right_joint2": 1.3828802734977155,
+          "right_joint3": -1.2992684106222505,
+          "right_joint4": 0.12097123739346409,
+          "right_joint5": 0.6107557151982514,
+          "right_joint6": 0.10956056772699024
+        },
+        "start": {
+          "right_joint1": 0.05512271821498871,
+          "right_joint2": 1.4082452058792114,
+          "right_joint3": -0.9774494767189026,
+          "right_joint4": 0.25833478569984436,
+          "right_joint5": 0.27483129501342773,
+          "right_joint6": -0.039989322423934937
+        }
+      },
+      {
+        "step": 19817,
+        "joints": {
+          "right_gripper_joint1": 0.0375,
+          "right_gripper_joint2": -0.0375
+        },
+        "start": {
+          "right_gripper_joint1": 0.014001135714352131,
+          "right_gripper_joint2": -0.014001294039189816
+        }
+      },
+      {
+        "step": 19903,
+        "joints": {
+          "right_joint1": -0.12,
+          "right_joint2": 1.45,
+          "right_joint3": -1.4,
+          "right_joint4": 0,
+          "right_joint5": 0.4,
+          "right_joint6": 0
+        },
+        "start": {
+          "right_joint1": 0.05517279729247093,
+          "right_joint2": 1.3855654001235962,
+          "right_joint3": -1.296042799949646,
+          "right_joint4": 0.12092327326536179,
+          "right_joint5": 0.6110871434211731,
+          "right_joint6": 0.1095614954829216
+        }
+      }
+    ],
+    "tool0": [
+      {
+        "step": 103,
+        "joints": {
+          "rq_right_outer_joint": 0.02388892320401552
+        },
+        "start": {
+          "rq_right_outer_joint": 0.47207221388816833
+        }
+      },
+      {
+        "step": 142,
+        "joints": {
+          "shoulder_pan_joint": -0.540599622503402,
+          "shoulder_lift_joint": -1.5142565002891202,
+          "elbow_joint": 1.8342927680428556,
+          "wrist_1_joint": -1.6954110414331822,
+          "wrist_2_joint": -1.68683002918682,
+          "wrist_3_joint": -3.6708058386896223
+        },
+        "start": {
+          "shoulder_pan_joint": 0.00046916224528104067,
+          "shoulder_lift_joint": -1.745659351348877,
+          "elbow_joint": 1.9033057689666748,
+          "wrist_1_joint": -1.7189544439315796,
+          "wrist_2_joint": -1.570000171661377,
+          "wrist_3_joint": 7.807744623278268e-06
+        }
+      },
+      {
+        "step": 403,
+        "joints": {
+          "shoulder_pan_joint": -0.5405996224676826,
+          "shoulder_lift_joint": -1.4238199054384593,
+          "elbow_joint": 1.975272648572852,
+          "wrist_1_joint": -1.9268275168096045,
+          "wrist_2_joint": -1.6868300291799285,
+          "wrist_3_joint": -3.670805838654336
+        },
+        "start": {
+          "shoulder_pan_joint": -0.5395770072937012,
+          "shoulder_lift_joint": -1.50877046585083,
+          "elbow_joint": 1.8376421928405762,
+          "wrist_1_joint": -1.6960177421569824,
+          "wrist_2_joint": -1.6860246658325195,
+          "wrist_3_joint": -3.6675705909729004
+        }
+      },
+      {
+        "step": 430,
+        "joints": {
+          "shoulder_pan_joint": -0.5416225950296372,
+          "shoulder_lift_joint": -1.3894480947338432,
+          "elbow_joint": 2.0006852945719817,
+          "wrist_1_joint": -1.9867290412360272,
+          "wrist_2_joint": -1.687028611353994,
+          "wrist_3_joint": -3.6718161568405674
+        },
+        "start": {
+          "shoulder_pan_joint": -0.5399469137191772,
+          "shoulder_lift_joint": -1.4193974733352661,
+          "elbow_joint": 1.9755945205688477,
+          "wrist_1_joint": -1.9220625162124634,
+          "wrist_2_joint": -1.6861863136291504,
+          "wrist_3_joint": -3.670832395553589
+        }
+      },
+      {
+        "step": 457,
+        "joints": {
+          "shoulder_pan_joint": -0.541616092882281,
+          "shoulder_lift_joint": -1.375664217784812,
+          "elbow_joint": 2.0108934072960905,
+          "wrist_1_joint": -2.010720286167555,
+          "wrist_2_joint": -1.6870273495102341,
+          "wrist_3_joint": -3.6718097349781837
+        },
+        "start": {
+          "shoulder_pan_joint": -0.5409894585609436,
+          "shoulder_lift_joint": -1.3843103647232056,
+          "elbow_joint": 2.0031678676605225,
+          "wrist_1_joint": -1.9857761859893799,
+          "wrist_2_joint": -1.6863582134246826,
+          "wrist_3_joint": -3.6719002723693848
+        }
+      },
+      {
+        "step": 483,
+        "joints": {
+          "rq_right_outer_joint": 0.1528973518684209
+        },
+        "start": {
+          "rq_right_outer_joint": 0.021489547565579414
+        }
+      },
+      {
+        "step": 523,
+        "joints": {
+          "shoulder_pan_joint": -0.5405996224971923,
+          "shoulder_lift_joint": -1.5020231865063678,
+          "elbow_joint": 1.8617480594551703,
+          "wrist_1_joint": -1.7350996466277768,
+          "wrist_2_joint": -1.6868300291856282,
+          "wrist_3_joint": -3.670805838683502
+        },
+        "start": {
+          "shoulder_pan_joint": -0.5410163998603821,
+          "shoulder_lift_joint": -1.370052456855774,
+          "elbow_joint": 2.0137815475463867,
+          "wrist_1_joint": -2.0108954906463623,
+          "wrist_2_joint": -1.6866270303726196,
+          "wrist_3_joint": -3.6718711853027344
+        }
+      },
+      {
+        "step": 544,
+        "joints": {
+          "shoulder_pan_joint": 0.028341373979391547,
+          "shoulder_lift_joint": -1.0597787840574608,
+          "elbow_joint": 1.1936075931913726,
+          "wrist_1_joint": -1.69330501360368,
+          "wrist_2_joint": -1.8047267308909607,
+          "wrist_3_joint": -4.683941237012265
+        },
+        "start": {
+          "shoulder_pan_joint": -0.5401584506034851,
+          "shoulder_lift_joint": -1.4830163717269897,
+          "elbow_joint": 1.881151556968689,
+          "wrist_1_joint": -1.7661561965942383,
+          "wrist_2_joint": -1.6863585710525513,
+          "wrist_3_joint": -3.670994520187378
+        }
+      },
+      {
+        "step": 617,
+        "joints": {
+          "shoulder_pan_joint": 0.02834137398145491,
+          "shoulder_lift_joint": -1.0572755119400232,
+          "elbow_joint": 1.207791303170879,
+          "wrist_1_joint": -1.7099919957001333,
+          "wrist_2_joint": -1.8047267308909405,
+          "wrist_3_joint": -4.683941237010144
+        },
+        "start": {
+          "shoulder_pan_joint": 0.02270459197461605,
+          "shoulder_lift_joint": -1.0557223558425903,
+          "elbow_joint": 1.2055060863494873,
+          "wrist_1_joint": -1.6938871145248413,
+          "wrist_2_joint": -1.8025600910186768,
+          "wrist_3_joint": -4.67165994644165
+        }
+      },
+      {
+        "step": 639,
+        "joints": {
+          "shoulder_pan_joint": 0.028341373987613355,
+          "shoulder_lift_joint": -1.0486196968015877,
+          "elbow_joint": 1.2462022038492009,
+          "wrist_1_joint": -1.7570587115131497,
+          "wrist_2_joint": -1.8047267308916437,
+          "wrist_3_joint": -4.683941237003662
+        },
+        "start": {
+          "shoulder_pan_joint": 0.02858574688434601,
+          "shoulder_lift_joint": -1.0479689836502075,
+          "elbow_joint": 1.2112317085266113,
+          "wrist_1_joint": -1.7083690166473389,
+          "wrist_2_joint": -1.8038970232009888,
+          "wrist_3_joint": -4.682968616485596
+        }
+      },
+      {
+        "step": 660,
+        "joints": {
+          "shoulder_pan_joint": 0.028341373996155206,
+          "shoulder_lift_joint": -1.0360122596678014,
+          "elbow_joint": 1.2866836946814952,
+          "wrist_1_joint": -1.8101476394624194,
+          "wrist_2_joint": -1.804726730896845,
+          "wrist_3_joint": -4.683941236994046
+        },
+        "start": {
+          "shoulder_pan_joint": 0.02902199886739254,
+          "shoulder_lift_joint": -1.0391970872879028,
+          "elbow_joint": 1.246206521987915,
+          "wrist_1_joint": -1.7515666484832764,
+          "wrist_2_joint": -1.804080843925476,
+          "wrist_3_joint": -4.683867931365967
+        }
+      },
+      {
+        "step": 681,
+        "joints": {
+          "shoulder_pan_joint": 0.028341374006047738,
+          "shoulder_lift_joint": -1.0184976570445268,
+          "elbow_joint": 1.3279444341616518,
+          "wrist_1_joint": -1.8689229815457538,
+          "wrist_2_joint": -1.8047267309036674,
+          "wrist_3_joint": -4.683941236983392
+        },
+        "start": {
+          "shoulder_pan_joint": 0.029042044654488564,
+          "shoulder_lift_joint": -1.0269848108291626,
+          "elbow_joint": 1.2861073017120361,
+          "wrist_1_joint": -1.803601622581482,
+          "wrist_2_joint": -1.8041080236434937,
+          "wrist_3_joint": -4.683942794799805
+        }
+      },
+      {
+        "step": 702,
+        "joints": {
+          "shoulder_pan_joint": 0.028341374010766748,
+          "shoulder_lift_joint": -0.998536745228858,
+          "elbow_joint": 1.3633164295079758,
+          "wrist_1_joint": -1.924255888728151,
+          "wrist_2_joint": -1.8047267308955812,
+          "wrist_3_joint": -4.6839412369795985
+        },
+        "start": {
+          "shoulder_pan_joint": 0.029019340872764587,
+          "shoulder_lift_joint": -1.010040521621704,
+          "elbow_joint": 1.3272063732147217,
+          "wrist_1_joint": -1.8616563081741333,
+          "wrist_2_joint": -1.804114580154419,
+          "wrist_3_joint": -4.683964252471924
+        }
+      },
+      {
+        "step": 723,
+        "joints": {
+          "shoulder_pan_joint": 0.02834137401666312,
+          "shoulder_lift_joint": -0.9766205254370505,
+          "elbow_joint": 1.3934441539488094,
+          "wrist_1_joint": -1.9762998329687156,
+          "wrist_2_joint": -1.804726730891899,
+          "wrist_3_joint": -4.683941236973794
+        },
+        "start": {
+          "shoulder_pan_joint": 0.0289921835064888,
+          "shoulder_lift_joint": -0.9904757738113403,
+          "elbow_joint": 1.363130807876587,
+          "wrist_1_joint": -1.9172781705856323,
+          "wrist_2_joint": -1.8041131496429443,
+          "wrist_3_joint": -4.683979034423828
+        }
+      },
+      {
+        "step": 744,
+        "joints": {
+          "shoulder_pan_joint": 0.028341374020045444,
+          "shoulder_lift_joint": -0.9636630449828814,
+          "elbow_joint": 1.4082319192410637,
+          "wrist_1_joint": -2.004045078718254,
+          "wrist_2_joint": -1.8047267308905033,
+          "wrist_3_joint": -4.683941236970475
+        },
+        "start": {
+          "shoulder_pan_joint": 0.02896840311586857,
+          "shoulder_lift_joint": -0.9688873291015625,
+          "elbow_joint": 1.3938088417053223,
+          "wrist_1_joint": -1.9697017669677734,
+          "wrist_2_joint": -1.804111123085022,
+          "wrist_3_joint": -4.683988094329834
+        }
+      },
+      {
+        "step": 765,
+        "joints": {
+          "shoulder_pan_joint": 0.0283413740212231,
+          "shoulder_lift_joint": -0.9595262769234878,
+          "elbow_joint": 1.4125680861757035,
+          "wrist_1_joint": -2.012518013712015,
+          "wrist_2_joint": -1.8047267308904873,
+          "wrist_3_joint": -4.683941236969265
+        },
+        "start": {
+          "shoulder_pan_joint": 0.028946515172719955,
+          "shoulder_lift_joint": -0.9552451372146606,
+          "elbow_joint": 1.4101617336273193,
+          "wrist_1_joint": -2.0000765323638916,
+          "wrist_2_joint": -1.8040927648544312,
+          "wrist_3_joint": -4.683989524841309
+        }
+      },
+      {
+        "step": 779,
+        "joints": {
+          "rq_right_outer_joint": 0.02388892320401552
+        },
+        "start": {
+          "rq_right_outer_joint": 0.1580561101436615
+        }
+      },
+      {
+        "step": 805,
+        "joints": {
+          "shoulder_pan_joint": 0.03504234623171584,
+          "shoulder_lift_joint": -0.9531999610796899,
+          "elbow_joint": 1.3949332557888638,
+          "wrist_1_joint": -1.964761818431621,
+          "wrist_2_joint": -1.803363653042987,
+          "wrist_3_joint": -4.678936583083732
+        },
+        "start": {
+          "shoulder_pan_joint": 0.02982424758374691,
+          "shoulder_lift_joint": -0.9408023953437805,
+          "elbow_joint": 1.4157689809799194,
+          "wrist_1_joint": -1.999757170677185,
+          "wrist_2_joint": -1.803624153137207,
+          "wrist_3_joint": -4.684009075164795
+        }
+      },
+      {
+        "step": 826,
+        "joints": {
+          "shoulder_pan_joint": 0.040956327352723615,
+          "shoulder_lift_joint": -0.9782914255038323,
+          "elbow_joint": 1.3531336612238214,
+          "wrist_1_joint": -1.896472549222701,
+          "wrist_2_joint": -1.803077131963709,
+          "wrist_3_joint": -4.67286632240228
+        },
+        "start": {
+          "shoulder_pan_joint": 0.03506217524409294,
+          "shoulder_lift_joint": -0.9432864189147949,
+          "elbow_joint": 1.400403380393982,
+          "wrist_1_joint": -1.9680856466293335,
+          "wrist_2_joint": -1.8034420013427734,
+          "wrist_3_joint": -4.679467678070068
+        }
+      },
+      {
+        "step": 847,
+        "joints": {
+          "shoulder_pan_joint": 0.04095632734103497,
+          "shoulder_lift_joint": -1.0098068603637729,
+          "elbow_joint": 1.2964758982604614,
+          "wrist_1_joint": -1.808299351402163,
+          "wrist_2_joint": -1.8030771319642835,
+          "wrist_3_joint": -4.672866322414277
+        },
+        "start": {
+          "shoulder_pan_joint": 0.040908731520175934,
+          "shoulder_lift_joint": -0.966312825679779,
+          "elbow_joint": 1.361289620399475,
+          "wrist_1_joint": -1.9036918878555298,
+          "wrist_2_joint": -1.8032455444335938,
+          "wrist_3_joint": -4.67355489730835
+        }
+      },
+      {
+        "step": 868,
+        "joints": {
+          "shoulder_pan_joint": 0.040956327327883235,
+          "shoulder_lift_joint": -1.0357388132701224,
+          "elbow_joint": 1.2194315906181565,
+          "wrist_1_joint": -1.7053230908566455,
+          "wrist_2_joint": -1.8030771319649288,
+          "wrist_3_joint": -4.672866322427781
+        },
+        "start": {
+          "shoulder_pan_joint": 0.04150113835930824,
+          "shoulder_lift_joint": -0.9970418810844421,
+          "elbow_joint": 1.3064764738082886,
+          "wrist_1_joint": -1.818057656288147,
+          "wrist_2_joint": -1.8032276630401611,
+          "wrist_3_joint": -4.6729278564453125
+        }
+      },
+      {
+        "step": 922,
+        "joints": {
+          "shoulder_pan_joint": 0.0,
+          "shoulder_lift_joint": -1.75,
+          "elbow_joint": 1.9,
+          "wrist_1_joint": -1.72,
+          "wrist_2_joint": -1.57,
+          "wrist_3_joint": 0.0
+        },
+        "start": {
+          "shoulder_pan_joint": 0.0416065976023674,
+          "shoulder_lift_joint": -1.0265207290649414,
+          "elbow_joint": 1.2230428457260132,
+          "wrist_1_joint": -1.7049672603607178,
+          "wrist_2_joint": -1.803081750869751,
+          "wrist_3_joint": -4.6728434562683105
+        }
+      },
+      {
+        "step": 1252,
+        "joints": {
+          "rq_right_outer_joint": 0.5210088588994604
+        },
+        "start": {
+          "rq_right_outer_joint": 0.023064464330673218
+        }
+      },
+      {
+        "step": 1295,
+        "joints": {
+          "shoulder_pan_joint": -0.1363408340727784,
+          "shoulder_lift_joint": -1.5799221971134227,
+          "elbow_joint": 1.9828131830773021,
+          "wrist_1_joint": -1.9736873129639894,
+          "wrist_2_joint": -1.5707963265897573,
+          "wrist_3_joint": -3.2779334878676503
+        },
+        "start": {
+          "shoulder_pan_joint": 0.0004821657494176179,
+          "shoulder_lift_joint": -1.7457153797149658,
+          "elbow_joint": 1.902817726135254,
+          "wrist_1_joint": -1.7152318954467773,
+          "wrist_2_joint": -1.5700209140777588,
+          "wrist_3_joint": 6.49520952720195e-05
+        }
+      },
+      {
+        "step": 1528,
+        "joints": {
+          "shoulder_pan_joint": -0.13634083403411118,
+          "shoulder_lift_joint": -1.4653037728043319,
+          "elbow_joint": 2.1155424409858936,
+          "wrist_1_joint": -2.221034995180795,
+          "wrist_2_joint": -1.5707963265897456,
+          "wrist_3_joint": -3.277933487829042
+        },
+        "start": {
+          "shoulder_pan_joint": -0.13566246628761292,
+          "shoulder_lift_joint": -1.5749369859695435,
+          "elbow_joint": 1.9864461421966553,
+          "wrist_1_joint": -1.9783520698547363,
+          "wrist_2_joint": -1.5699273347854614,
+          "wrist_3_joint": -3.273905038833618
+        }
+      },
+      {
+        "step": 1555,
+        "joints": {
+          "shoulder_pan_joint": -0.13752583403901764,
+          "shoulder_lift_joint": -1.4247751185813766,
+          "elbow_joint": 2.141326899545743,
+          "wrist_1_joint": -2.2873481079510225,
+          "wrist_2_joint": -1.5707963265908067,
+          "wrist_3_joint": -3.2791184878358175
+        },
+        "start": {
+          "shoulder_pan_joint": -0.13570640981197357,
+          "shoulder_lift_joint": -1.4618362188339233,
+          "elbow_joint": 2.116337776184082,
+          "wrist_1_joint": -2.2203848361968994,
+          "wrist_2_joint": -1.5698033571243286,
+          "wrist_3_joint": -3.2778286933898926
+        }
+      },
+      {
+        "step": 1582,
+        "joints": {
+          "shoulder_pan_joint": -0.1375454313947273,
+          "shoulder_lift_joint": -1.4078479947406568,
+          "elbow_joint": 2.1507442523466103,
+          "wrist_1_joint": -2.3136925846059535,
+          "wrist_2_joint": -1.5707963265897926,
+          "wrist_3_joint": -3.2791380851896244
+        },
+        "start": {
+          "shoulder_pan_joint": -0.13688898086547852,
+          "shoulder_lift_joint": -1.4201526641845703,
+          "elbow_joint": 2.1440200805664062,
+          "wrist_1_joint": -2.2906460762023926,
+          "wrist_2_joint": -1.5697797536849976,
+          "wrist_3_joint": -3.27907657623291
+        }
+      },
+      {
+        "step": 1608,
+        "joints": {
+          "rq_right_outer_joint": 0.6926717672028517
+        },
+        "start": {
+          "rq_right_outer_joint": 0.5096706748008728
+        }
+      },
+      {
+        "step": 1648,
+        "joints": {
+          "shoulder_pan_joint": -0.13634083406618835,
+          "shoulder_lift_joint": -1.5639876338550727,
+          "elbow_joint": 2.008862892392044,
+          "wrist_1_joint": -2.0156715855376044,
+          "wrist_2_joint": -1.5707963265896645,
+          "wrist_3_joint": -3.2779334878610396
+        },
+        "start": {
+          "shoulder_pan_joint": -0.13698506355285645,
+          "shoulder_lift_joint": -1.40259850025177,
+          "elbow_joint": 2.153826951980591,
+          "wrist_1_joint": -2.3195888996124268,
+          "wrist_2_joint": -1.5695315599441528,
+          "wrist_3_joint": -3.279118776321411
+        }
+      },
+      {
+        "step": 1671,
+        "joints": {
+          "shoulder_pan_joint": 0.697856497332229,
+          "shoulder_lift_joint": -1.2896908412358634,
+          "elbow_joint": 1.5496740923900483,
+          "wrist_1_joint": -1.8290376235986887,
+          "wrist_2_joint": -1.5680613562277448,
+          "wrist_3_joint": -2.659227663998336
+        },
+        "start": {
+          "shoulder_pan_joint": -0.13595667481422424,
+          "shoulder_lift_joint": -1.5443977117538452,
+          "elbow_joint": 2.0258216857910156,
+          "wrist_1_joint": -2.0511300563812256,
+          "wrist_2_joint": -1.5694353580474854,
+          "wrist_3_joint": -3.2780239582061768
+        }
+      },
+      {
+        "step": 1731,
+        "joints": {
+          "shoulder_pan_joint": 0.6903784466390183,
+          "shoulder_lift_joint": -1.2753950688152051,
+          "elbow_joint": 1.5493109611681393,
+          "wrist_1_joint": -1.8429498614275979,
+          "wrist_2_joint": -1.5680744589952869,
+          "wrist_3_joint": -2.6667057310469877
+        },
+        "start": {
+          "shoulder_pan_joint": 0.6835697293281555,
+          "shoulder_lift_joint": -1.2872816324234009,
+          "elbow_joint": 1.5627305507659912,
+          "wrist_1_joint": -1.839255690574646,
+          "wrist_2_joint": -1.5719261169433594,
+          "wrist_3_joint": -2.670867919921875
+        }
+      },
+      {
+        "step": 1752,
+        "joints": {
+          "shoulder_pan_joint": 0.6903784466460412,
+          "shoulder_lift_joint": -1.2615662855108885,
+          "elbow_joint": 1.584169161872002,
+          "wrist_1_joint": -1.891636845432996,
+          "wrist_2_joint": -1.5680744589958895,
+          "wrist_3_joint": -2.6667057310404565
+        },
+        "start": {
+          "shoulder_pan_joint": 0.6904595494270325,
+          "shoulder_lift_joint": -1.2690458297729492,
+          "elbow_joint": 1.5547854900360107,
+          "wrist_1_joint": -1.848343849182129,
+          "wrist_2_joint": -1.572631597518921,
+          "wrist_3_joint": -2.6669297218322754
+        }
+      },
+      {
+        "step": 1773,
+        "joints": {
+          "shoulder_pan_joint": 0.6903784466554996,
+          "shoulder_lift_joint": -1.2429759464347991,
+          "elbow_joint": 1.6213081380569923,
+          "wrist_1_joint": -1.947366160670784,
+          "wrist_2_joint": -1.568074459001066,
+          "wrist_3_joint": -2.666705731034953
+        },
+        "start": {
+          "shoulder_pan_joint": 0.6911640763282776,
+          "shoulder_lift_joint": -1.2545627355575562,
+          "elbow_joint": 1.585180401802063,
+          "wrist_1_joint": -1.8928117752075195,
+          "wrist_2_joint": -1.5727150440216064,
+          "wrist_3_joint": -2.666515827178955
+        }
+      },
+      {
+        "step": 1794,
+        "joints": {
+          "shoulder_pan_joint": 0.69037844666542,
+          "shoulder_lift_joint": -1.218549622966749,
+          "elbow_joint": 1.6595408844723387,
+          "wrist_1_joint": -2.0100252305252586,
+          "wrist_2_joint": -1.5680744590056666,
+          "wrist_3_joint": -2.6667057310292486
+        },
+        "start": {
+          "shoulder_pan_joint": 0.6912270784378052,
+          "shoulder_lift_joint": -1.2363649606704712,
+          "elbow_joint": 1.6215693950653076,
+          "wrist_1_joint": -1.9473412036895752,
+          "wrist_2_joint": -1.5727208852767944,
+          "wrist_3_joint": -2.6664702892303467
+        }
+      },
+      {
+        "step": 1815,
+        "joints": {
+          "shoulder_pan_joint": 0.6903784466717384,
+          "shoulder_lift_joint": -1.1917113719211374,
+          "elbow_joint": 1.6925715589720165,
+          "wrist_1_joint": -2.069894156100967,
+          "wrist_2_joint": -1.5680744589988664,
+          "wrist_3_joint": -2.666705731017858
+        },
+        "start": {
+          "shoulder_pan_joint": 0.6912227869033813,
+          "shoulder_lift_joint": -1.212568759918213,
+          "elbow_joint": 1.6595404148101807,
+          "wrist_1_joint": -2.009124279022217,
+          "wrist_2_joint": -1.572716474533081,
+          "wrist_3_joint": -2.666466474533081
+        }
+      },
+      {
+        "step": 1836,
+        "joints": {
+          "shoulder_pan_joint": 0.6903784466792291,
+          "shoulder_lift_joint": -1.16292713618419,
+          "elbow_joint": 1.720838045939997,
+          "wrist_1_joint": -2.1269448788224383,
+          "wrist_2_joint": -1.5680744589959008,
+          "wrist_3_joint": -2.6667057310078675
+        },
+        "start": {
+          "shoulder_pan_joint": 0.6912099719047546,
+          "shoulder_lift_joint": -1.1860865354537964,
+          "elbow_joint": 1.692986011505127,
+          "wrist_1_joint": -2.0691773891448975,
+          "wrist_2_joint": -1.5727108716964722,
+          "wrist_3_joint": -2.6664669513702393
+        }
+      },
+      {
+        "step": 1857,
+        "joints": {
+          "shoulder_pan_joint": 0.6978564973801941,
+          "shoulder_lift_joint": -1.1548188709971976,
+          "elbow_joint": 1.7480569807931094,
+          "wrist_1_joint": -2.16229248223612,
+          "wrist_2_joint": -1.5680613562288026,
+          "wrist_3_joint": -2.659227663950987
+        },
+        "start": {
+          "shoulder_pan_joint": 0.6911978125572205,
+          "shoulder_lift_joint": -1.1575806140899658,
+          "elbow_joint": 1.7216821908950806,
+          "wrist_1_joint": -2.1265201568603516,
+          "wrist_2_joint": -1.5727041959762573,
+          "wrist_3_joint": -2.6664676666259766
+        }
+      },
+      {
+        "step": 1878,
+        "joints": {
+          "shoulder_pan_joint": 0.6978564973810437,
+          "shoulder_lift_joint": -1.1494340095830997,
+          "elbow_joint": 1.7521419791243262,
+          "wrist_1_joint": -2.1717623419858376,
+          "wrist_2_joint": -1.5680613562276609,
+          "wrist_3_joint": -2.6592276639495176
+        },
+        "start": {
+          "shoulder_pan_joint": 0.6979250311851501,
+          "shoulder_lift_joint": -1.1475619077682495,
+          "elbow_joint": 1.748915433883667,
+          "wrist_1_joint": -2.1641767024993896,
+          "wrist_2_joint": -1.5727298259735107,
+          "wrist_3_joint": -2.659780263900757
+        }
+      },
+      {
+        "step": 1899,
+        "joints": {
+          "shoulder_pan_joint": 0.6978564973824186,
+          "shoulder_lift_joint": -1.1439705478054767,
+          "elbow_joint": 1.7561323766794268,
+          "wrist_1_joint": -2.181216201318565,
+          "wrist_2_joint": -1.5680613562276586,
+          "wrist_3_joint": -2.6592276639481427
+        },
+        "start": {
+          "shoulder_pan_joint": 0.698585569858551,
+          "shoulder_lift_joint": -1.1418524980545044,
+          "elbow_joint": 1.7553296089172363,
+          "wrist_1_joint": -2.176628351211548,
+          "wrist_2_joint": -1.5727530717849731,
+          "wrist_3_joint": -2.6590709686279297
+        }
+      },
+      {
+        "step": 1913,
+        "joints": {
+          "rq_right_outer_joint": 0.5927413476397021
+        },
+        "start": {
+          "rq_right_outer_joint": 0.6717161536216736
+        }
+      },
+      {
+        "step": 1939,
+        "joints": {
+          "shoulder_pan_joint": 0.6996039099981521,
+          "shoulder_lift_joint": -1.150048538880926,
+          "elbow_joint": 1.7461756717515085,
+          "wrist_1_joint": -2.148398071223264,
+          "wrist_2_joint": -1.5778671300326514,
+          "wrist_3_joint": -2.6588609574589697
+        },
+        "start": {
+          "shoulder_pan_joint": 0.699692964553833,
+          "shoulder_lift_joint": -1.1298774480819702,
+          "elbow_joint": 1.760915994644165,
+          "wrist_1_joint": -2.1836931705474854,
+          "wrist_2_joint": -1.57786226272583,
+          "wrist_3_joint": -2.6588215827941895
+        }
+      },
+      {
+        "step": 1960,
+        "joints": {
+          "shoulder_pan_joint": 0.6996039099846721,
+          "shoulder_lift_joint": -1.1880521664003236,
+          "elbow_joint": 1.7128666527543066,
+          "wrist_1_joint": -2.07708542502366,
+          "wrist_2_joint": -1.5778671300259626,
+          "wrist_3_joint": -2.658860957497414
+        },
+        "start": {
+          "shoulder_pan_joint": 0.7002625465393066,
+          "shoulder_lift_joint": -1.1408902406692505,
+          "elbow_joint": 1.7509398460388184,
+          "wrist_1_joint": -2.155101776123047,
+          "wrist_2_joint": -1.5801093578338623,
+          "wrist_3_joint": -2.658751964569092
+        }
+      },
+      {
+        "step": 1981,
+        "joints": {
+          "shoulder_pan_joint": 0.6996039099741356,
+          "shoulder_lift_joint": -1.2315380871267694,
+          "elbow_joint": 1.6602576940057907,
+          "wrist_1_joint": -1.9809905452316636,
+          "wrist_2_joint": -1.5778671300330986,
+          "wrist_3_joint": -2.6588609574829696
+        },
+        "start": {
+          "shoulder_pan_joint": 0.7003166079521179,
+          "shoulder_lift_joint": -1.176348090171814,
+          "elbow_joint": 1.720069169998169,
+          "wrist_1_joint": -2.0886127948760986,
+          "wrist_2_joint": -1.5805288553237915,
+          "wrist_3_joint": -2.6587443351745605
+        }
+      },
+      {
+        "step": 2002,
+        "joints": {
+          "shoulder_pan_joint": 0.6996039099586973,
+          "shoulder_lift_joint": -1.2702959778230036,
+          "elbow_joint": 1.5898836814131596,
+          "wrist_1_joint": -1.8718586419429082,
+          "wrist_2_joint": -1.5778671300333849,
+          "wrist_3_joint": -2.658860957498406
+        },
+        "start": {
+          "shoulder_pan_joint": 0.7003213167190552,
+          "shoulder_lift_joint": -1.2191276550292969,
+          "elbow_joint": 1.6698105335235596,
+          "wrist_1_joint": -1.9956941604614258,
+          "wrist_2_joint": -1.5805844068527222,
+          "wrist_3_joint": -2.658742904663086
+        }
+      },
+      {
+        "step": 2055,
+        "joints": {
+          "shoulder_pan_joint": 0.0,
+          "shoulder_lift_joint": -1.75,
+          "elbow_joint": 1.9,
+          "wrist_1_joint": -1.72,
+          "wrist_2_joint": -1.57,
+          "wrist_3_joint": 0.0
+        },
+        "start": {
+          "shoulder_pan_joint": 0.7003126740455627,
+          "shoulder_lift_joint": -1.2628843784332275,
+          "elbow_joint": 1.5936373472213745,
+          "wrist_1_joint": -1.8751459121704102,
+          "wrist_2_joint": -1.5803135633468628,
+          "wrist_3_joint": -2.658747673034668
+        }
+      },
+      {
+        "step": 4431,
+        "joints": {
+          "rq_right_outer_joint": 0.574181687026198
+        },
+        "start": {
+          "rq_right_outer_joint": 0.5858397483825684
+        }
+      },
+      {
+        "step": 4458,
+        "joints": {
+          "shoulder_pan_joint": 0.47692975026643775,
+          "shoulder_lift_joint": -0.5800037036429355,
+          "elbow_joint": 0.5025950248235278,
+          "wrist_1_joint": -1.4933876481806099,
+          "wrist_2_joint": -1.5707963265897908,
+          "wrist_3_joint": -0.15623994871358118
+        },
+        "start": {
+          "shoulder_pan_joint": 0.000474290776764974,
+          "shoulder_lift_joint": -1.7456823587417603,
+          "elbow_joint": 1.903105616569519,
+          "wrist_1_joint": -1.7171826362609863,
+          "wrist_2_joint": -1.5700109004974365,
+          "wrist_3_joint": 3.816431853920221e-05
+        }
+      },
+      {
+        "step": 4559,
+        "joints": {
+          "shoulder_pan_joint": 0.48549286791264473,
+          "shoulder_lift_joint": -0.2740021426892241,
+          "elbow_joint": 0.11462964233594429,
+          "wrist_1_joint": -1.411423826646734,
+          "wrist_2_joint": -1.5707963265897917,
+          "wrist_3_joint": -0.14767683106737375
+        },
+        "start": {
+          "shoulder_pan_joint": 0.4754551649093628,
+          "shoulder_lift_joint": -0.574174165725708,
+          "elbow_joint": 0.5140766501426697,
+          "wrist_1_joint": -1.4917210340499878,
+          "wrist_2_joint": -1.5715932846069336,
+          "wrist_3_joint": -0.1552705615758896
+        }
+      },
+      {
+        "step": 4595,
+        "joints": {
+          "shoulder_pan_joint": 0.48486858386424897,
+          "shoulder_lift_joint": -0.2468665227122051,
+          "elbow_joint": 0.08813092151950318,
+          "wrist_1_joint": -1.4120607258073163,
+          "wrist_2_joint": -1.5707963265897906,
+          "wrist_3_joint": -0.14830111511576757
+        },
+        "start": {
+          "shoulder_pan_joint": 0.4860328435897827,
+          "shoulder_lift_joint": -0.26544108986854553,
+          "elbow_joint": 0.1233145073056221,
+          "wrist_1_joint": -1.409677505493164,
+          "wrist_2_joint": -1.5715919733047485,
+          "wrist_3_joint": -0.1476815938949585
+        }
+      },
+      {
+        "step": 4623,
+        "joints": {
+          "shoulder_pan_joint": 0.4850282244444976,
+          "shoulder_lift_joint": -0.2769536786677961,
+          "elbow_joint": 0.17533435341160816,
+          "wrist_1_joint": -1.4691770023506199,
+          "wrist_2_joint": -1.5707963265093117,
+          "wrist_3_joint": -0.1481414745355323
+        },
+        "start": {
+          "shoulder_pan_joint": 0.4854709804058075,
+          "shoulder_lift_joint": -0.23587442934513092,
+          "elbow_joint": 0.09215842932462692,
+          "wrist_1_joint": -1.409273624420166,
+          "wrist_2_joint": -1.571603536605835,
+          "wrist_3_joint": -0.14820219576358795
+        }
+      },
+      {
+        "step": 4649,
+        "joints": {
+          "rq_right_outer_joint": 0.7451672100608222
+        },
+        "start": {
+          "rq_right_outer_joint": 0.5674014091491699
+        }
+      },
+      {
+        "step": 4689,
+        "joints": {
+          "shoulder_pan_joint": 0.4854928679133274,
+          "shoulder_lift_joint": -0.282383442237528,
+          "elbow_joint": 0.1395820922192598,
+          "wrist_1_joint": -1.4279949769817415,
+          "wrist_2_joint": -1.570796326589792,
+          "wrist_3_joint": -0.14767683106668894
+        },
+        "start": {
+          "shoulder_pan_joint": 0.48563095927238464,
+          "shoulder_lift_joint": -0.265578955411911,
+          "elbow_joint": 0.17835733294487,
+          "wrist_1_joint": -1.4639256000518799,
+          "wrist_2_joint": -1.572326421737671,
+          "wrist_3_joint": -0.14796912670135498
+        }
+      },
+      {
+        "step": 4710,
+        "joints": {
+          "shoulder_pan_joint": 0.4784591786857273,
+          "shoulder_lift_joint": -0.5429898294431132,
+          "elbow_joint": 0.4698901357465634,
+          "wrist_1_joint": -1.4976966333034512,
+          "wrist_2_joint": -1.570796326589793,
+          "wrist_3_joint": -0.15471052029428928
+        },
+        "start": {
+          "shoulder_pan_joint": 0.4861023426055908,
+          "shoulder_lift_joint": -0.2696944773197174,
+          "elbow_joint": 0.14656375348567963,
+          "wrist_1_joint": -1.426824927330017,
+          "wrist_2_joint": -1.5724213123321533,
+          "wrist_3_joint": -0.1475358009338379
+        }
+      },
+      {
+        "step": 4734,
+        "joints": {
+          "shoulder_pan_joint": 0.643930230306147,
+          "shoulder_lift_joint": -1.250596119172162,
+          "elbow_joint": 1.5133821109606722,
+          "wrist_1_joint": -1.8130053440398195,
+          "wrist_2_joint": -1.5724875644613918,
+          "wrist_3_joint": -0.1566043690971876
+        },
+        "start": {
+          "shoulder_pan_joint": 0.4797496795654297,
+          "shoulder_lift_joint": -0.5068941712379456,
+          "elbow_joint": 0.4412979781627655,
+          "wrist_1_joint": -1.4858300685882568,
+          "wrist_2_joint": -1.5724409818649292,
+          "wrist_3_joint": -0.15383434295654297
+        }
+      },
+      {
+        "step": 4811,
+        "joints": {
+          "shoulder_pan_joint": 0.6439302303044954,
+          "shoulder_lift_joint": -1.246177093230075,
+          "elbow_joint": 1.5259138661038762,
+          "wrist_1_joint": -1.8299561251657752,
+          "wrist_2_joint": -1.5724875644530556,
+          "wrist_3_joint": -0.15660436909564185
+        },
+        "start": {
+          "shoulder_pan_joint": 0.6429852843284607,
+          "shoulder_lift_joint": -1.2345168590545654,
+          "elbow_joint": 1.5045162439346313,
+          "wrist_1_joint": -1.8057453632354736,
+          "wrist_2_joint": -1.5733368396759033,
+          "wrist_3_joint": -0.15647399425506592
+        }
+      },
+      {
+        "step": 4832,
+        "joints": {
+          "shoulder_pan_joint": 0.6439302303113799,
+          "shoulder_lift_joint": -1.232091443935634,
+          "elbow_joint": 1.5600668608158474,
+          "wrist_1_joint": -1.8781947691697465,
+          "wrist_2_joint": -1.5724875644534038,
+          "wrist_3_joint": -0.15660436908909545
+        },
+        "start": {
+          "shoulder_pan_joint": 0.6445402503013611,
+          "shoulder_lift_joint": -1.237229824066162,
+          "elbow_joint": 1.5268707275390625,
+          "wrist_1_joint": -1.8239153623580933,
+          "wrist_2_joint": -1.5734281539916992,
+          "wrist_3_joint": -0.15649248659610748
+        }
+      },
+      {
+        "step": 4853,
+        "joints": {
+          "shoulder_pan_joint": 0.6439302303193838,
+          "shoulder_lift_joint": -1.2132523462935736,
+          "elbow_joint": 1.5963620311857063,
+          "wrist_1_joint": -1.9333290371751237,
+          "wrist_2_joint": -1.5724875644543097,
+          "wrist_3_joint": -0.15660436908204173
+        },
+        "start": {
+          "shoulder_pan_joint": 0.6446900963783264,
+          "shoulder_lift_joint": -1.2247555255889893,
+          "elbow_joint": 1.5598357915878296,
+          "wrist_1_joint": -1.8689616918563843,
+          "wrist_2_joint": -1.5734390020370483,
+          "wrist_3_joint": -0.15649546682834625
+        }
+      },
+      {
+        "step": 4874,
+        "joints": {
+          "shoulder_pan_joint": 0.6434007294915928,
+          "shoulder_lift_joint": -1.2065043067219887,
+          "elbow_joint": 1.586831727086485,
+          "wrist_1_joint": -1.9305476708633265,
+          "wrist_2_joint": -1.5724984589715285,
+          "wrist_3_joint": -0.1571337585809097
+        },
+        "start": {
+          "shoulder_pan_joint": 0.6446925401687622,
+          "shoulder_lift_joint": -1.2065750360488892,
+          "elbow_joint": 1.5957728624343872,
+          "wrist_1_joint": -1.923031210899353,
+          "wrist_2_joint": -1.5734422206878662,
+          "wrist_3_joint": -0.15649715065956116
+        }
+      },
+      {
+        "step": 4895,
+        "joints": {
+          "shoulder_pan_joint": 0.643930230330608,
+          "shoulder_lift_joint": -1.1886151501589723,
+          "elbow_joint": 1.6336048964458472,
+          "wrist_1_joint": -1.9952090985429298,
+          "wrist_2_joint": -1.5724875644605993,
+          "wrist_3_joint": -0.156604369074977
+        },
+        "start": {
+          "shoulder_pan_joint": 0.6441884636878967,
+          "shoulder_lift_joint": -1.198935866355896,
+          "elbow_joint": 1.5908819437026978,
+          "wrist_1_joint": -1.9262990951538086,
+          "wrist_2_joint": -1.5734565258026123,
+          "wrist_3_joint": -0.15697069466114044
+        }
+      },
+      {
+        "step": 4916,
+        "joints": {
+          "shoulder_pan_joint": 0.6436157306392765,
+          "shoulder_lift_joint": -1.1822267319743178,
+          "elbow_joint": 1.6243355559371317,
+          "wrist_1_joint": -1.992328709053782,
+          "wrist_2_joint": -1.572494035364329,
+          "wrist_3_joint": -0.15691880263489277
+        },
+        "start": {
+          "shoulder_pan_joint": 0.6446346640586853,
+          "shoulder_lift_joint": -1.1818515062332153,
+          "elbow_joint": 1.6323301792144775,
+          "wrist_1_joint": -1.9844441413879395,
+          "wrist_2_joint": -1.573447823524475,
+          "wrist_3_joint": -0.15654897689819336
+        }
+      },
+      {
+        "step": 4937,
+        "joints": {
+          "shoulder_pan_joint": 0.6439302303370102,
+          "shoulder_lift_joint": -1.1616547730078783,
+          "elbow_joint": 1.6656546485618462,
+          "wrist_1_joint": -2.0542192278313394,
+          "wrist_2_joint": -1.5724875644552823,
+          "wrist_3_joint": -0.15660436906520753
+        },
+        "start": {
+          "shoulder_pan_joint": 0.6443639993667603,
+          "shoulder_lift_joint": -1.1746742725372314,
+          "elbow_joint": 1.628238320350647,
+          "wrist_1_joint": -1.9880595207214355,
+          "wrist_2_joint": -1.5734550952911377,
+          "wrist_3_joint": -0.15678556263446808
+        }
+      },
+      {
+        "step": 4958,
+        "joints": {
+          "shoulder_pan_joint": 0.6436606016090354,
+          "shoulder_lift_joint": -1.1272239924149956,
+          "elbow_joint": 1.6842877426175138,
+          "wrist_1_joint": -2.1072835591513415,
+          "wrist_2_joint": -1.5724931121429189,
+          "wrist_3_joint": -0.156873941099266
+        },
+        "start": {
+          "shoulder_pan_joint": 0.644638180732727,
+          "shoulder_lift_joint": -1.1552460193634033,
+          "elbow_joint": 1.6648800373077393,
+          "wrist_1_joint": -2.043769359588623,
+          "wrist_2_joint": -1.5734506845474243,
+          "wrist_3_joint": -0.15653078258037567
+        }
+      },
+      {
+        "step": 4979,
+        "joints": {
+          "shoulder_pan_joint": 0.6435866615011272,
+          "shoulder_lift_joint": -1.1080920087147204,
+          "elbow_joint": 1.693772313491802,
+          "wrist_1_joint": -2.1359002392172557,
+          "wrist_2_joint": -1.572494633460839,
+          "wrist_3_joint": -0.15694786566138078
+        },
+        "start": {
+          "shoulder_pan_joint": 0.6444011330604553,
+          "shoulder_lift_joint": -1.122397541999817,
+          "elbow_joint": 1.6853523254394531,
+          "wrist_1_joint": -2.097147226333618,
+          "wrist_2_joint": -1.5734597444534302,
+          "wrist_3_joint": -0.15674610435962677
+        }
+      },
+      {
+        "step": 5000,
+        "joints": {
+          "shoulder_pan_joint": 0.6435971060453138,
+          "shoulder_lift_joint": -1.1024273169446825,
+          "elbow_joint": 1.697066311706361,
+          "wrist_1_joint": -2.1448589114686856,
+          "wrist_2_joint": -1.5724944185648688,
+          "wrist_3_joint": -0.15693742331310775
+        },
+        "start": {
+          "shoulder_pan_joint": 0.6442994475364685,
+          "shoulder_lift_joint": -1.101999282836914,
+          "elbow_joint": 1.6958906650543213,
+          "wrist_1_joint": -2.1284196376800537,
+          "wrist_2_joint": -1.5734649896621704,
+          "wrist_3_joint": -0.15683594346046448
+        }
+      },
+      {
+        "step": 5016,
+        "joints": {
+          "rq_right_outer_joint": 0.6515814194324263
+        },
+        "start": {
+          "rq_right_outer_joint": 0.7303420901298523
+        }
+      },
+      {
+        "step": 5043,
+        "joints": {
+          "shoulder_pan_joint": 0.645380714782101,
+          "shoulder_lift_joint": -1.1080837570223294,
+          "elbow_joint": 1.6866399283900986,
+          "wrist_1_joint": -2.0877077783093037,
+          "wrist_2_joint": -1.5753092526258259,
+          "wrist_3_joint": -0.1566836353164896
+        },
+        "start": {
+          "shoulder_pan_joint": 0.645396888256073,
+          "shoulder_lift_joint": -1.088629126548767,
+          "elbow_joint": 1.7010998725891113,
+          "wrist_1_joint": -2.1220834255218506,
+          "wrist_2_joint": -1.5754011869430542,
+          "wrist_3_joint": -0.15662913024425507
+        }
+      },
+      {
+        "step": 5064,
+        "joints": {
+          "shoulder_pan_joint": 0.6453807147652816,
+          "shoulder_lift_joint": -1.1447918577579363,
+          "elbow_joint": 1.6539276612917089,
+          "wrist_1_joint": -2.0182874108156748,
+          "wrist_2_joint": -1.575309252614299,
+          "wrist_3_joint": -0.1566836353555755
+        },
+        "start": {
+          "shoulder_pan_joint": 0.6460361480712891,
+          "shoulder_lift_joint": -1.0989832878112793,
+          "elbow_joint": 1.6906733512878418,
+          "wrist_1_joint": -2.0853769779205322,
+          "wrist_2_joint": -1.5769647359848022,
+          "wrist_3_joint": -0.15649175643920898
+        }
+      },
+      {
+        "step": 5085,
+        "joints": {
+          "shoulder_pan_joint": 0.645380714758858,
+          "shoulder_lift_joint": -1.1868301325847221,
+          "elbow_joint": 1.6020392009625744,
+          "wrist_1_joint": -1.924360675319285,
+          "wrist_2_joint": -1.575309252627263,
+          "wrist_3_joint": -0.15668363533967636
+        },
+        "start": {
+          "shoulder_pan_joint": 0.6460956931114197,
+          "shoulder_lift_joint": -1.1331876516342163,
+          "elbow_joint": 1.660190224647522,
+          "wrist_1_joint": -2.0192747116088867,
+          "wrist_2_joint": -1.5771522521972656,
+          "wrist_3_joint": -0.1564682126045227
+        }
+      },
+      {
+        "step": 5106,
+        "joints": {
+          "shoulder_pan_joint": 0.6453807147439129,
+          "shoulder_lift_joint": -1.224290542556064,
+          "elbow_joint": 1.5322783045628048,
+          "wrist_1_joint": -1.8171393689482418,
+          "wrist_2_joint": -1.5753092526281838,
+          "wrist_3_joint": -0.15668363535459315
+        },
+        "start": {
+          "shoulder_pan_joint": 0.6461045742034912,
+          "shoulder_lift_joint": -1.174486517906189,
+          "elbow_joint": 1.6105259656906128,
+          "wrist_1_joint": -1.928269624710083,
+          "wrist_2_joint": -1.5771564245224,
+          "wrist_3_joint": -0.15646271407604218
+        }
+      },
+      {
+        "step": 5159,
+        "joints": {
+          "shoulder_pan_joint": 0.0,
+          "shoulder_lift_joint": -1.75,
+          "elbow_joint": 1.9,
+          "wrist_1_joint": -1.72,
+          "wrist_2_joint": -1.57,
+          "wrist_3_joint": 0.0
+        },
+        "start": {
+          "shoulder_pan_joint": 0.6461070775985718,
+          "shoulder_lift_joint": -1.2166613340377808,
+          "elbow_joint": 1.5350171327590942,
+          "wrist_1_joint": -1.8108537197113037,
+          "wrist_2_joint": -1.5769678354263306,
+          "wrist_3_joint": -0.1564788967370987
+        }
+      },
+      {
+        "step": 7798,
+        "joints": {
+          "rq_right_outer_joint": 0.4515025358543037
+        },
+        "start": {
+          "rq_right_outer_joint": 0.6375237703323364
+        }
+      },
+      {
+        "step": 7825,
+        "joints": {
+          "shoulder_pan_joint": 0.4779377387300774,
+          "shoulder_lift_joint": -0.5818205002770465,
+          "elbow_joint": 0.5796041224050347,
+          "wrist_1_joint": -1.700833363772888,
+          "wrist_2_joint": -1.619563664668664,
+          "wrist_3_joint": 0.21642941926950665
+        },
+        "start": {
+          "shoulder_pan_joint": 0.0004838920431211591,
+          "shoulder_lift_joint": -1.745724081993103,
+          "elbow_joint": 1.9027434587478638,
+          "wrist_1_joint": -1.7148425579071045,
+          "wrist_2_joint": -1.5700229406356812,
+          "wrist_3_joint": 6.840840796940029e-05
+        }
+      },
+      {
+        "step": 7920,
+        "joints": {
+          "shoulder_pan_joint": 0.4854511012486842,
+          "shoulder_lift_joint": -0.3042372025499285,
+          "elbow_joint": 0.25029164766546663,
+          "wrist_1_joint": -1.6487369879158302,
+          "wrist_2_joint": -1.6205530754756574,
+          "wrist_3_joint": 0.2238863973029888
+        },
+        "start": {
+          "shoulder_pan_joint": 0.4756964147090912,
+          "shoulder_lift_joint": -0.5775923132896423,
+          "elbow_joint": 0.5925605297088623,
+          "wrist_1_joint": -1.6955924034118652,
+          "wrist_2_joint": -1.617891788482666,
+          "wrist_3_joint": 0.21517279744148254
+        }
+      },
+      {
+        "step": 7952,
+        "joints": {
+          "shoulder_pan_joint": 0.48427604844268024,
+          "shoulder_lift_joint": -0.2679430732094955,
+          "elbow_joint": 0.20214491254175537,
+          "wrist_1_joint": -1.6369422986990558,
+          "wrist_2_joint": -1.6203985173226136,
+          "wrist_3_joint": 0.22272011465694314
+        },
+        "start": {
+          "shoulder_pan_joint": 0.4859016239643097,
+          "shoulder_lift_joint": -0.29562023282051086,
+          "elbow_joint": 0.25928887724876404,
+          "wrist_1_joint": -1.6440626382827759,
+          "wrist_2_joint": -1.6191928386688232,
+          "wrist_3_joint": 0.22403645515441895
+        }
+      },
+      {
+        "step": 7979,
+        "joints": {
+          "shoulder_pan_joint": 0.4844012009790064,
+          "shoulder_lift_joint": -0.28002852947033946,
+          "elbow_joint": 0.25188482859905337,
+          "wrist_1_joint": -1.6745905981744704,
+          "wrist_2_joint": -1.620414982259959,
+          "wrist_3_joint": 0.22284433226657002
+        },
+        "start": {
+          "shoulder_pan_joint": 0.48483288288116455,
+          "shoulder_lift_joint": -0.25684309005737305,
+          "elbow_joint": 0.20662842690944672,
+          "wrist_1_joint": -1.6317001581192017,
+          "wrist_2_joint": -1.6190669536590576,
+          "wrist_3_joint": 0.2230345457792282
+        }
+      },
+      {
+        "step": 8005,
+        "joints": {
+          "rq_right_outer_joint": 0.5675589590560746
+        },
+        "start": {
+          "rq_right_outer_joint": 0.43693962693214417
+        }
+      },
+      {
+        "step": 8025,
+        "joints": {
+          "rq_right_outer_joint": 0.6247825729390606
+        },
+        "start": {
+          "rq_right_outer_joint": 0.5542513728141785
+        }
+      },
+      {
+        "step": 8040,
+        "joints": {
+          "shoulder_pan_joint": 0.4854511012729782,
+          "shoulder_lift_joint": -0.3056163462337053,
+          "elbow_joint": 0.26075660661537237,
+          "wrist_1_joint": -1.6578228028641546,
+          "wrist_2_joint": -1.6205530755207345,
+          "wrist_3_joint": 0.22388639734306717
+        },
+        "start": {
+          "shoulder_pan_joint": 0.4848872423171997,
+          "shoulder_lift_joint": -0.26838231086730957,
+          "elbow_joint": 0.2554307281970978,
+          "wrist_1_joint": -1.6711721420288086,
+          "wrist_2_joint": -1.6196343898773193,
+          "wrist_3_joint": 0.22302232682704926
+        }
+      },
+      {
+        "step": 8061,
+        "joints": {
+          "shoulder_pan_joint": 0.4792797611261601,
+          "shoulder_lift_joint": -0.5443520922740688,
+          "elbow_joint": 0.5460336690809658,
+          "wrist_1_joint": -1.7046662734068943,
+          "wrist_2_joint": -1.6197405915210903,
+          "wrist_3_joint": 0.21776131711131502
+        },
+        "start": {
+          "shoulder_pan_joint": 0.4858832061290741,
+          "shoulder_lift_joint": -0.2904427945613861,
+          "elbow_joint": 0.26358380913734436,
+          "wrist_1_joint": -1.6558871269226074,
+          "wrist_2_joint": -1.619679570198059,
+          "wrist_3_joint": 0.22397366166114807
+        }
+      },
+      {
+        "step": 8082,
+        "joints": {
+          "shoulder_pan_joint": 0.050514833964789396,
+          "shoulder_lift_joint": -1.098005909722506,
+          "elbow_joint": 1.3651739203563575,
+          "wrist_1_joint": -1.9390903369030266,
+          "wrist_2_joint": -1.5019845637302434,
+          "wrist_3_joint": -0.7676127720402306
+        },
+        "start": {
+          "shoulder_pan_joint": 0.4805108606815338,
+          "shoulder_lift_joint": -0.5036153197288513,
+          "elbow_joint": 0.5147904753684998,
+          "wrist_1_joint": -1.6954636573791504,
+          "wrist_2_joint": -1.6189738512039185,
+          "wrist_3_joint": 0.218694806098938
+        }
+      },
+      {
+        "step": 8153,
+        "joints": {
+          "shoulder_pan_joint": 0.05029008303465441,
+          "shoulder_lift_joint": -1.0865998904248255,
+          "elbow_joint": 1.3663902055203263,
+          "wrist_1_joint": -1.9516972279761948,
+          "wrist_2_joint": -1.5019618760093334,
+          "wrist_3_joint": -0.7678369055282537
+        },
+        "start": {
+          "shoulder_pan_joint": 0.056564074009656906,
+          "shoulder_lift_joint": -1.0816588401794434,
+          "elbow_joint": 1.3572269678115845,
+          "wrist_1_joint": -1.931289792060852,
+          "wrist_2_joint": -1.5100351572036743,
+          "wrist_3_joint": -0.7545208930969238
+        }
+      },
+      {
+        "step": 8174,
+        "joints": {
+          "shoulder_pan_joint": 0.050290083040742554,
+          "shoulder_lift_joint": -1.0723191477271539,
+          "elbow_joint": 1.3978875377629367,
+          "wrist_1_joint": -1.997475302916087,
+          "wrist_2_joint": -1.5019618760099938,
+          "wrist_3_joint": -0.7678369055223291
+        },
+        "start": {
+          "shoulder_pan_joint": 0.05177239328622818,
+          "shoulder_lift_joint": -1.0773866176605225,
+          "elbow_joint": 1.368666648864746,
+          "wrist_1_joint": -1.9454265832901,
+          "wrist_2_joint": -1.5090062618255615,
+          "wrist_3_joint": -0.766348123550415
+        }
+      },
+      {
+        "step": 8195,
+        "joints": {
+          "shoulder_pan_joint": 0.05029008304771922,
+          "shoulder_lift_joint": -1.0534551510917352,
+          "elbow_joint": 1.4309030962160059,
+          "wrist_1_joint": -2.0493548580012813,
+          "wrist_2_joint": -1.5019618760108886,
+          "wrist_3_joint": -0.7678369055160753
+        },
+        "start": {
+          "shoulder_pan_joint": 0.05125296860933304,
+          "shoulder_lift_joint": -1.0639842748641968,
+          "elbow_joint": 1.3982101678848267,
+          "wrist_1_joint": -1.9884668588638306,
+          "wrist_2_joint": -1.5079265832901,
+          "wrist_3_joint": -0.7676188945770264
+        }
+      },
+      {
+        "step": 8216,
+        "joints": {
+          "shoulder_pan_joint": 0.0519397010884105,
+          "shoulder_lift_joint": -1.046715856167104,
+          "elbow_joint": 1.420289235653707,
+          "wrist_1_joint": -2.0455933037595266,
+          "wrist_2_joint": -1.5021284785779672,
+          "wrist_3_joint": -0.7661918356557234
+        },
+        "start": {
+          "shoulder_pan_joint": 0.051219940185546875,
+          "shoulder_lift_joint": -1.0457038879394531,
+          "elbow_joint": 1.4307796955108643,
+          "wrist_1_joint": -2.038856267929077,
+          "wrist_2_joint": -1.5087698698043823,
+          "wrist_3_joint": -0.7677451372146606
+        }
+      },
+      {
+        "step": 8237,
+        "joints": {
+          "shoulder_pan_joint": 0.05029008305583969,
+          "shoulder_lift_joint": -1.0290932805808295,
+          "elbow_joint": 1.464200322805606,
+          "wrist_1_joint": -2.107013955087037,
+          "wrist_2_joint": -1.5019618760133653,
+          "wrist_3_joint": -0.7678369055113006
+        },
+        "start": {
+          "shoulder_pan_joint": 0.05261188745498657,
+          "shoulder_lift_joint": -1.0380772352218628,
+          "elbow_joint": 1.4246625900268555,
+          "wrist_1_joint": -2.0417239665985107,
+          "wrist_2_joint": -1.5075653791427612,
+          "wrist_3_joint": -0.7663037180900574
+        }
+      },
+      {
+        "step": 8258,
+        "joints": {
+          "shoulder_pan_joint": 0.051940253939355224,
+          "shoulder_lift_joint": -1.022466107562793,
+          "elbow_joint": 1.4535029096239598,
+          "wrist_1_joint": -2.1030567641623117,
+          "wrist_2_joint": -1.5021285344440223,
+          "wrist_3_joint": -0.7661912843353763
+        },
+        "start": {
+          "shoulder_pan_joint": 0.051273975521326065,
+          "shoulder_lift_joint": -1.0212039947509766,
+          "elbow_joint": 1.4634279012680054,
+          "wrist_1_joint": -2.0969502925872803,
+          "wrist_2_joint": -1.507279872894287,
+          "wrist_3_joint": -0.7676252126693726
+        }
+      },
+      {
+        "step": 8279,
+        "joints": {
+          "shoulder_pan_joint": 0.0502945585949756,
+          "shoulder_lift_joint": -1.0028666340715524,
+          "elbow_joint": 1.4924742894530316,
+          "wrist_1_joint": -2.161514875237567,
+          "wrist_2_joint": -1.5019623277665373,
+          "wrist_3_joint": -0.7678324422581019
+        },
+        "start": {
+          "shoulder_pan_joint": 0.05259672924876213,
+          "shoulder_lift_joint": -1.0138709545135498,
+          "elbow_joint": 1.4577726125717163,
+          "wrist_1_joint": -2.099278450012207,
+          "wrist_2_joint": -1.507420539855957,
+          "wrist_3_joint": -0.7662941813468933
+        }
+      },
+      {
+        "step": 8300,
+        "joints": {
+          "shoulder_pan_joint": 0.05040220945224051,
+          "shoulder_lift_joint": -0.9778520217127509,
+          "elbow_joint": 1.5207392219146487,
+          "wrist_1_joint": -2.2148018033335357,
+          "wrist_2_joint": -1.5019731942986558,
+          "wrist_3_joint": -0.7677250870605656
+        },
+        "start": {
+          "shoulder_pan_joint": 0.0512557327747345,
+          "shoulder_lift_joint": -0.9952713847160339,
+          "elbow_joint": 1.4921557903289795,
+          "wrist_1_joint": -2.151813507080078,
+          "wrist_2_joint": -1.5072622299194336,
+          "wrist_3_joint": -0.7676228880882263
+        }
+      },
+      {
+        "step": 8321,
+        "joints": {
+          "shoulder_pan_joint": 0.05046071184270721,
+          "shoulder_lift_joint": -0.9632042160116194,
+          "elbow_joint": 1.5345822364612247,
+          "wrist_1_joint": -2.24329663549903,
+          "wrist_2_joint": -1.501979100000227,
+          "wrist_3_joint": -0.7676667454123968
+        },
+        "start": {
+          "shoulder_pan_joint": 0.05120374634861946,
+          "shoulder_lift_joint": -0.9709993004798889,
+          "elbow_joint": 1.521016001701355,
+          "wrist_1_joint": -2.2050631046295166,
+          "wrist_2_joint": -1.5072518587112427,
+          "wrist_3_joint": -0.7676701545715332
+        }
+      },
+      {
+        "step": 8351,
+        "joints": {
+          "rq_right_outer_joint": 0.5042330130080466
+        },
+        "start": {
+          "rq_right_outer_joint": 0.5840490460395813
+        }
+      },
+      {
+        "step": 8377,
+        "joints": {
+          "shoulder_pan_joint": 0.05078181671963808,
+          "shoulder_lift_joint": -0.9733549279038453,
+          "elbow_joint": 1.5250271720430912,
+          "wrist_1_joint": -2.2088284591483234,
+          "wrist_2_joint": -1.5067446085520022,
+          "wrist_3_joint": -0.7676306711742411
+        },
+        "start": {
+          "shoulder_pan_joint": 0.051162101328372955,
+          "shoulder_lift_joint": -0.9549993872642517,
+          "elbow_joint": 1.5376249551773071,
+          "wrist_1_joint": -2.2403347492218018,
+          "wrist_2_joint": -1.5067802667617798,
+          "wrist_3_joint": -0.7676215171813965
+        }
+      },
+      {
+        "step": 8398,
+        "joints": {
+          "shoulder_pan_joint": 0.050781816687677145,
+          "shoulder_lift_joint": -1.0084707875995567,
+          "elbow_joint": 1.4960284261946182,
+          "wrist_1_joint": -2.144713854203507,
+          "wrist_2_joint": -1.5067446084950873,
+          "wrist_3_joint": -0.7676306712060768
+        },
+        "start": {
+          "shoulder_pan_joint": 0.0515274852514267,
+          "shoulder_lift_joint": -0.9634625911712646,
+          "elbow_joint": 1.5292836427688599,
+          "wrist_1_joint": -2.209002733230591,
+          "wrist_2_joint": -1.5119060277938843,
+          "wrist_3_joint": -0.7675662636756897
+        }
+      },
+      {
+        "step": 8419,
+        "joints": {
+          "shoulder_pan_joint": 0.05078181669830048,
+          "shoulder_lift_joint": -1.0490685045831392,
+          "elbow_joint": 1.4488031810715312,
+          "wrist_1_joint": -2.0568908914957893,
+          "wrist_2_joint": -1.5067446085501888,
+          "wrist_3_joint": -0.7676306711955351
+        },
+        "start": {
+          "shoulder_pan_joint": 0.051566340029239655,
+          "shoulder_lift_joint": -0.99609375,
+          "elbow_joint": 1.5023490190505981,
+          "wrist_1_joint": -2.1483097076416016,
+          "wrist_2_joint": -1.5124914646148682,
+          "wrist_3_joint": -0.7675512433052063
+        }
+      },
+      {
+        "step": 8440,
+        "joints": {
+          "shoulder_pan_joint": 0.05078181668457441,
+          "shoulder_lift_joint": -1.0857000886213222,
+          "elbow_joint": 1.3836751457596412,
+          "wrist_1_joint": -1.9551312721448415,
+          "wrist_2_joint": -1.5067446085490046,
+          "wrist_3_joint": -0.7676306712092374
+        },
+        "start": {
+          "shoulder_pan_joint": 0.05158611014485359,
+          "shoulder_lift_joint": -1.035960078239441,
+          "elbow_joint": 1.4572445154190063,
+          "wrist_1_joint": -2.0632987022399902,
+          "wrist_2_joint": -1.5125759840011597,
+          "wrist_3_joint": -0.7675440311431885
+        }
+      },
+      {
+        "step": 8493,
+        "joints": {
+          "shoulder_pan_joint": 0.0,
+          "shoulder_lift_joint": -1.75,
+          "elbow_joint": 1.9,
+          "wrist_1_joint": -1.72,
+          "wrist_2_joint": -1.57,
+          "wrist_3_joint": 0.0
+        },
+        "start": {
+          "shoulder_pan_joint": 0.05159392207860947,
+          "shoulder_lift_joint": -1.0771716833114624,
+          "elbow_joint": 1.3869092464447021,
+          "wrist_1_joint": -1.9517731666564941,
+          "wrist_2_joint": -1.511940598487854,
+          "wrist_3_joint": -0.7675507068634033
+        }
+      },
+      {
+        "step": 8548,
+        "joints": {
+          "rq_right_outer_joint": 0.12171594853749548
+        },
+        "start": {
+          "rq_right_outer_joint": 0.492188960313797
+        }
+      },
+      {
+        "step": 8582,
+        "joints": {
+          "shoulder_pan_joint": 0.5943704077951458,
+          "shoulder_lift_joint": -0.6344567101285044,
+          "elbow_joint": 0.6498779306191144,
+          "wrist_1_joint": -1.586217872799201,
+          "wrist_2_joint": -1.570797032467372,
+          "wrist_3_joint": 0.3331071147683992
+        },
+        "start": {
+          "shoulder_pan_joint": 0.0004629830364137888,
+          "shoulder_lift_joint": -1.7456459999084473,
+          "elbow_joint": 1.9034613370895386,
+          "wrist_1_joint": -1.7198225259780884,
+          "wrist_2_joint": -1.5699970722198486,
+          "wrist_3_joint": -4.408818767842604e-06
+        }
+      },
+      {
+        "step": 8672,
+        "joints": {
+          "shoulder_pan_joint": 0.5943704078401627,
+          "shoulder_lift_joint": -0.6008100943562815,
+          "elbow_joint": 0.8072466398297282,
+          "wrist_1_joint": -1.7772331974284745,
+          "wrist_2_joint": -1.5707970325091374,
+          "wrist_3_joint": 0.33310711481504823
+        },
+        "start": {
+          "shoulder_pan_joint": 0.5908308029174805,
+          "shoulder_lift_joint": -0.6311617493629456,
+          "elbow_joint": 0.6639811992645264,
+          "wrist_1_joint": -1.5860835313796997,
+          "wrist_2_joint": -1.570292592048645,
+          "wrist_3_joint": 0.3304164409637451
+        }
+      },
+      {
+        "step": 8699,
+        "joints": {
+          "shoulder_pan_joint": 0.5939999200344989,
+          "shoulder_lift_joint": -0.5821113835745824,
+          "elbow_joint": 0.8054645637070976,
+          "wrist_1_joint": -1.79414983234341,
+          "wrist_2_joint": -1.5707970323892881,
+          "wrist_3_joint": 0.33273662700944756
+        },
+        "start": {
+          "shoulder_pan_joint": 0.5948009490966797,
+          "shoulder_lift_joint": -0.5892332792282104,
+          "elbow_joint": 0.8080877065658569,
+          "wrist_1_joint": -1.771281361579895,
+          "wrist_2_joint": -1.5700933933258057,
+          "wrist_3_joint": 0.33305153250694275
+        }
+      },
+      {
+        "step": 8726,
+        "joints": {
+          "shoulder_pan_joint": 0.5939450366442259,
+          "shoulder_lift_joint": -0.5751125441762955,
+          "elbow_joint": 0.8158817026364893,
+          "wrist_1_joint": -1.8115658107097707,
+          "wrist_2_joint": -1.5707970323714455,
+          "wrist_3_joint": 0.3326817436191725
+        },
+        "start": {
+          "shoulder_pan_joint": 0.5944241285324097,
+          "shoulder_lift_joint": -0.5710126161575317,
+          "elbow_joint": 0.809083878993988,
+          "wrist_1_joint": -1.7915409803390503,
+          "wrist_2_joint": -1.5698304176330566,
+          "wrist_3_joint": 0.33274948596954346
+        }
+      },
+      {
+        "step": 8752,
+        "joints": {
+          "rq_right_outer_joint": 0.2528850578594309
+        },
+        "start": {
+          "rq_right_outer_joint": 0.12053520977497101
+        }
+      },
+      {
+        "step": 8772,
+        "joints": {
+          "rq_right_outer_joint": 0.3152701081873753
+        },
+        "start": {
+          "rq_right_outer_joint": 0.2492186576128006
+        }
+      },
+      {
+        "step": 8787,
+        "joints": {
+          "shoulder_pan_joint": 0.5943704078231045,
+          "shoulder_lift_joint": -0.6325340309831178,
+          "elbow_joint": 0.6845446752749841,
+          "wrist_1_joint": -1.6228072962412812,
+          "wrist_2_joint": -1.5707970325097222,
+          "wrist_3_joint": 0.3331071147980554
+        },
+        "start": {
+          "shoulder_pan_joint": 0.5943384170532227,
+          "shoulder_lift_joint": -0.5641315579414368,
+          "elbow_joint": 0.819135844707489,
+          "wrist_1_joint": -1.8080832958221436,
+          "wrist_2_joint": -1.569153904914856,
+          "wrist_3_joint": 0.3326982855796814
+        }
+      },
+      {
+        "step": 8808,
+        "joints": {
+          "shoulder_pan_joint": 0.0826245572343223,
+          "shoulder_lift_joint": -1.0595197210624132,
+          "elbow_joint": 1.2197779368115336,
+          "wrist_1_joint": -1.7208030316230998,
+          "wrist_2_joint": -1.5862818703933614,
+          "wrist_3_joint": -0.7395415998875345
+        },
+        "start": {
+          "shoulder_pan_joint": 0.5947238206863403,
+          "shoulder_lift_joint": -0.61592698097229,
+          "elbow_joint": 0.7013169527053833,
+          "wrist_1_joint": -1.6386200189590454,
+          "wrist_2_joint": -1.5687488317489624,
+          "wrist_3_joint": 0.33309057354927063
+        }
+      },
+      {
+        "step": 8885,
+        "joints": {
+          "shoulder_pan_joint": 0.08262455723638838,
+          "shoulder_lift_joint": -1.056585072194058,
+          "elbow_joint": 1.2333655108212962,
+          "wrist_1_joint": -1.7373252545011857,
+          "wrist_2_joint": -1.5862818703933408,
+          "wrist_3_joint": -0.7395415998854682
+        },
+        "start": {
+          "shoulder_pan_joint": 0.08879701048135757,
+          "shoulder_lift_joint": -1.045444130897522,
+          "elbow_joint": 1.2169780731201172,
+          "wrist_1_joint": -1.7166988849639893,
+          "wrist_2_joint": -1.590541124343872,
+          "wrist_3_joint": -0.7268738746643066
+        }
+      },
+      {
+        "step": 8906,
+        "joints": {
+          "shoulder_pan_joint": 0.08262455724238665,
+          "shoulder_lift_joint": -1.0467343202041406,
+          "elbow_joint": 1.2701477799227783,
+          "wrist_1_joint": -1.783958275590221,
+          "wrist_2_joint": -1.586281870393627,
+          "wrist_3_joint": -0.7395415998797132
+        },
+        "start": {
+          "shoulder_pan_joint": 0.08409573137760162,
+          "shoulder_lift_joint": -1.046288251876831,
+          "elbow_joint": 1.2348418235778809,
+          "wrist_1_joint": -1.7320410013198853,
+          "wrist_2_joint": -1.5913482904434204,
+          "wrist_3_joint": -0.7378981709480286
+        }
+      },
+      {
+        "step": 8927,
+        "joints": {
+          "shoulder_pan_joint": 0.08262455724951441,
+          "shoulder_lift_joint": -1.0328120381624444,
+          "elbow_joint": 1.3088679717031553,
+          "wrist_1_joint": -1.8366007494038095,
+          "wrist_2_joint": -1.5862818703948862,
+          "wrist_3_joint": -0.7395415998735614
+        },
+        "start": {
+          "shoulder_pan_joint": 0.08362532407045364,
+          "shoulder_lift_joint": -1.0373891592025757,
+          "elbow_joint": 1.2697099447250366,
+          "wrist_1_joint": -1.7753520011901855,
+          "wrist_2_joint": -1.5914418697357178,
+          "wrist_3_joint": -0.7390701174736023
+        }
+      },
+      {
+        "step": 8948,
+        "joints": {
+          "shoulder_pan_joint": 0.08262455725739254,
+          "shoulder_lift_joint": -1.0138755534741006,
+          "elbow_joint": 1.3482463570758552,
+          "wrist_1_joint": -1.8949156194549004,
+          "wrist_2_joint": -1.5862818703961339,
+          "wrist_3_joint": -0.7395415998668614
+        },
+        "start": {
+          "shoulder_pan_joint": 0.0835532620549202,
+          "shoulder_lift_joint": -1.0239951610565186,
+          "elbow_joint": 1.3080378770828247,
+          "wrist_1_joint": -1.827002763748169,
+          "wrist_2_joint": -1.5914499759674072,
+          "wrist_3_joint": -0.7391984462738037
+        }
+      },
+      {
+        "step": 8969,
+        "joints": {
+          "shoulder_pan_joint": 0.08262455726433976,
+          "shoulder_lift_joint": -0.9926039912171019,
+          "elbow_joint": 1.3818887264151747,
+          "wrist_1_joint": -1.9498295510641261,
+          "wrist_2_joint": -1.5862818703939634,
+          "wrist_3_joint": -0.7395415998583373
+        },
+        "start": {
+          "shoulder_pan_joint": 0.0835188776254654,
+          "shoulder_lift_joint": -1.0056642293930054,
+          "elbow_joint": 1.3473063707351685,
+          "wrist_1_joint": -1.8846157789230347,
+          "wrist_2_joint": -1.5914479494094849,
+          "wrist_3_joint": -0.739216685295105
+        }
+      },
+      {
+        "step": 8990,
+        "joints": {
+          "shoulder_pan_joint": 0.08262455727126522,
+          "shoulder_lift_joint": -0.9694777037607057,
+          "elbow_joint": 1.4104100576291836,
+          "wrist_1_joint": -2.001477169739673,
+          "wrist_2_joint": -1.5862818703931694,
+          "wrist_3_joint": -0.7395415998508036
+        },
+        "start": {
+          "shoulder_pan_joint": 0.08348828554153442,
+          "shoulder_lift_joint": -0.9847919940948486,
+          "elbow_joint": 1.3815083503723145,
+          "wrist_1_joint": -1.9398306608200073,
+          "wrist_2_joint": -1.5914459228515625,
+          "wrist_3_joint": -0.739223062992096
+        }
+      },
+      {
+        "step": 9011,
+        "joints": {
+          "shoulder_pan_joint": 0.08257637237975114,
+          "shoulder_lift_joint": -0.952712014255745,
+          "elbow_joint": 1.4275219320335735,
+          "wrist_1_joint": -2.0354607110322367,
+          "wrist_2_joint": -1.5861572500807182,
+          "wrist_3_joint": -0.7395810591426676
+        },
+        "start": {
+          "shoulder_pan_joint": 0.08346179127693176,
+          "shoulder_lift_joint": -0.9619929194450378,
+          "elbow_joint": 1.4105868339538574,
+          "wrist_1_joint": -1.9918779134750366,
+          "wrist_2_joint": -1.5914450883865356,
+          "wrist_3_joint": -0.739228367805481
+        }
+      },
+      {
+        "step": 9032,
+        "joints": {
+          "shoulder_pan_joint": 0.08379371005244418,
+          "shoulder_lift_joint": -0.952023167583867,
+          "elbow_joint": 1.4109218331800553,
+          "wrist_1_joint": -2.019518171756361,
+          "wrist_2_joint": -1.5861509272842853,
+          "wrist_3_joint": -0.7383628257727378
+        },
+        "start": {
+          "shoulder_pan_joint": 0.08339580148458481,
+          "shoulder_lift_joint": -0.9447813630104065,
+          "elbow_joint": 1.4288774728775024,
+          "wrist_1_joint": -2.0278022289276123,
+          "wrist_2_joint": -1.5913368463516235,
+          "wrist_3_joint": -0.7392676472663879
+        }
+      },
+      {
+        "step": 9053,
+        "joints": {
+          "shoulder_pan_joint": 0.08417520688891314,
+          "shoulder_lift_joint": -0.9536343511051218,
+          "elbow_joint": 1.4043153741163257,
+          "wrist_1_joint": -2.0112930157353115,
+          "wrist_2_joint": -1.586151352799006,
+          "wrist_3_joint": -0.7379819735613856
+        },
+        "start": {
+          "shoulder_pan_joint": 0.0844663754105568,
+          "shoulder_lift_joint": -0.942697286605835,
+          "elbow_joint": 1.4157980680465698,
+          "wrist_1_joint": -2.0173721313476562,
+          "wrist_2_joint": -1.5913257598876953,
+          "wrist_3_joint": -0.7381827235221863
+        }
+      },
+      {
+        "step": 9074,
+        "joints": {
+          "shoulder_pan_joint": 0.08415696253505149,
+          "shoulder_lift_joint": -0.9484111388001099,
+          "elbow_joint": 1.4099873755222554,
+          "wrist_1_joint": -2.022188509597968,
+          "wrist_2_joint": -1.5861515385998373,
+          "wrist_3_joint": -0.7380002191200473
+        },
+        "start": {
+          "shoulder_pan_joint": 0.08491943031549454,
+          "shoulder_lift_joint": -0.9438751339912415,
+          "elbow_joint": 1.408532738685608,
+          "wrist_1_joint": -2.008903980255127,
+          "wrist_2_joint": -1.5913236141204834,
+          "wrist_3_joint": -0.7377274036407471
+        }
+      },
+      {
+        "step": 9100,
+        "joints": {
+          "shoulder_pan_joint": 0.08415696253669629,
+          "shoulder_lift_joint": -0.9423962001519438,
+          "elbow_joint": 1.4156997627179493,
+          "wrist_1_joint": -2.0339158354418005,
+          "wrist_2_joint": -1.5861515385998208,
+          "wrist_3_joint": -0.7380002191184025
+        },
+        "start": {
+          "shoulder_pan_joint": 0.08488211780786514,
+          "shoulder_lift_joint": -0.9396827220916748,
+          "elbow_joint": 1.4129478931427002,
+          "wrist_1_joint": -2.0188212394714355,
+          "wrist_2_joint": -1.5907872915267944,
+          "wrist_3_joint": -0.7377270460128784
+        }
+      },
+      {
+        "step": 9132,
+        "joints": {
+          "rq_right_outer_joint": 0.1843290871850275
+        },
+        "start": {
+          "rq_right_outer_joint": 0.2730739414691925
+        }
+      },
+      {
+        "step": 9158,
+        "joints": {
+          "shoulder_pan_joint": 0.0843517760243696,
+          "shoulder_lift_joint": -0.9373652180235397,
+          "elbow_joint": 1.4149803168534318,
+          "wrist_1_joint": -2.025198580315895,
+          "wrist_2_joint": -1.5858696059023967,
+          "wrist_3_joint": -0.7380282796174186
+        },
+        "start": {
+          "shoulder_pan_joint": 0.08467025309801102,
+          "shoulder_lift_joint": -0.9336175322532654,
+          "elbow_joint": 1.4190382957458496,
+          "wrist_1_joint": -2.033597230911255,
+          "wrist_2_joint": -1.5858789682388306,
+          "wrist_3_joint": -0.7380155324935913
+        }
+      },
+      {
+        "step": 9179,
+        "joints": {
+          "shoulder_pan_joint": 0.08435177602260815,
+          "shoulder_lift_joint": -0.943857704029686,
+          "elbow_joint": 1.4089553736931912,
+          "wrist_1_joint": -2.012681151149687,
+          "wrist_2_joint": -1.5858696059024282,
+          "wrist_3_joint": -0.7380282796191864
+        },
+        "start": {
+          "shoulder_pan_joint": 0.08489027619361877,
+          "shoulder_lift_joint": -0.9281949400901794,
+          "elbow_joint": 1.4187692403793335,
+          "wrist_1_joint": -2.0259125232696533,
+          "wrist_2_joint": -1.585592269897461,
+          "wrist_3_joint": -0.7380427718162537
+        }
+      },
+      {
+        "step": 9200,
+        "joints": {
+          "shoulder_pan_joint": 0.08435177602022655,
+          "shoulder_lift_joint": -0.9522743970619895,
+          "elbow_joint": 1.4005719666663028,
+          "wrist_1_joint": -1.995881051091301,
+          "wrist_2_joint": -1.5858696059024309,
+          "wrist_3_joint": -0.7380282796216163
+        },
+        "start": {
+          "shoulder_pan_joint": 0.08490225672721863,
+          "shoulder_lift_joint": -0.9335834383964539,
+          "elbow_joint": 1.4133026599884033,
+          "wrist_1_joint": -2.01399827003479,
+          "wrist_2_joint": -1.5854191780090332,
+          "wrist_3_joint": -0.7380542159080505
+        }
+      },
+      {
+        "step": 9221,
+        "joints": {
+          "shoulder_pan_joint": 0.08435177598063397,
+          "shoulder_lift_joint": -0.9786039916215684,
+          "elbow_joint": 1.3692924744361974,
+          "wrist_1_joint": -1.9382719649509423,
+          "wrist_2_joint": -1.5858696058543968,
+          "wrist_3_joint": -0.7380282796929974
+        },
+        "start": {
+          "shoulder_pan_joint": 0.08490528911352158,
+          "shoulder_lift_joint": -0.9417140483856201,
+          "elbow_joint": 1.4052270650863647,
+          "wrist_1_joint": -1.99772047996521,
+          "wrist_2_joint": -1.5854003429412842,
+          "wrist_3_joint": -0.7380551695823669
+        }
+      },
+      {
+        "step": 9242,
+        "joints": {
+          "shoulder_pan_joint": 0.08435177600062076,
+          "shoulder_lift_joint": -1.011448648543211,
+          "elbow_joint": 1.314269966983647,
+          "wrist_1_joint": -1.8504047999267967,
+          "wrist_2_joint": -1.585869605902948,
+          "wrist_3_joint": -0.7380282796411638
+        },
+        "start": {
+          "shoulder_pan_joint": 0.08490350097417831,
+          "shoulder_lift_joint": -0.9663993716239929,
+          "elbow_joint": 1.3763211965560913,
+          "wrist_1_joint": -1.9445064067840576,
+          "wrist_2_joint": -1.5854077339172363,
+          "wrist_3_joint": -0.7380546927452087
+        }
+      },
+      {
+        "step": 9263,
+        "joints": {
+          "shoulder_pan_joint": 0.08435177598742521,
+          "shoulder_lift_joint": -1.0389869276387105,
+          "elbow_joint": 1.2392850603111274,
+          "wrist_1_joint": -1.7478816141589975,
+          "wrist_2_joint": -1.5858696059032524,
+          "wrist_3_joint": -0.7380282796543587
+        },
+        "start": {
+          "shoulder_pan_joint": 0.084916852414608,
+          "shoulder_lift_joint": -0.99854576587677,
+          "elbow_joint": 1.3240350484848022,
+          "wrist_1_joint": -1.860325813293457,
+          "wrist_2_joint": -1.5854172706604004,
+          "wrist_3_joint": -0.7380543947219849
+        }
+      },
+      {
+        "step": 9345,
+        "joints": {
+          "shoulder_pan_joint": 0.0,
+          "shoulder_lift_joint": -1.75,
+          "elbow_joint": 1.9,
+          "wrist_1_joint": -1.72,
+          "wrist_2_joint": -1.57,
+          "wrist_3_joint": 0.0
+        },
+        "start": {
+          "shoulder_pan_joint": 0.08495945483446121,
+          "shoulder_lift_joint": -1.0298073291778564,
+          "elbow_joint": 1.2429678440093994,
+          "wrist_1_joint": -1.747808814048767,
+          "wrist_2_joint": -1.5854653120040894,
+          "wrist_3_joint": -0.7380529642105103
+        }
+      },
+      {
+        "step": 11492,
+        "joints": {
+          "rq_right_outer_joint": 0.574181687026198
+        },
+        "start": {
+          "rq_right_outer_joint": 0.18408717215061188
+        }
+      },
+      {
+        "step": 11527,
+        "joints": {
+          "shoulder_pan_joint": 0.4762213649686967,
+          "shoulder_lift_joint": -0.5772612812308889,
+          "elbow_joint": 0.4973565790328158,
+          "wrist_1_joint": -1.490891624801955,
+          "wrist_2_joint": -1.5707963265897895,
+          "wrist_3_joint": -0.15613820692975777
+        },
+        "start": {
+          "shoulder_pan_joint": 0.0004758225113619119,
+          "shoulder_lift_joint": -1.7456852197647095,
+          "elbow_joint": 1.9030557870864868,
+          "wrist_1_joint": -1.716835618019104,
+          "wrist_2_joint": -1.570013165473938,
+          "wrist_3_joint": 4.2962306906702e-05
+        }
+      },
+      {
+        "step": 11628,
+        "joints": {
+          "shoulder_pan_joint": 0.48477359890248206,
+          "shoulder_lift_joint": -0.261171877365989,
+          "elbow_joint": 0.08820330446495205,
+          "wrist_1_joint": -1.397827754114572,
+          "wrist_2_joint": -1.5707963265876992,
+          "wrist_3_joint": -0.14758597299598797
+        },
+        "start": {
+          "shoulder_pan_joint": 0.47451889514923096,
+          "shoulder_lift_joint": -0.5720361471176147,
+          "elbow_joint": 0.5094967484474182,
+          "wrist_1_joint": -1.4888564348220825,
+          "wrist_2_joint": -1.5717521905899048,
+          "wrist_3_joint": -0.15506964921951294
+        }
+      },
+      {
+        "step": 11665,
+        "joints": {
+          "shoulder_pan_joint": 0.48417308267899645,
+          "shoulder_lift_joint": -0.222883375258884,
+          "elbow_joint": 0.0387630191526539,
+          "wrist_1_joint": -1.3866759708966825,
+          "wrist_2_joint": -1.5707963265894,
+          "wrist_3_joint": -0.14818648921943642
+        },
+        "start": {
+          "shoulder_pan_joint": 0.48532411456108093,
+          "shoulder_lift_joint": -0.2529914677143097,
+          "elbow_joint": 0.09734055399894714,
+          "wrist_1_joint": -1.395693063735962,
+          "wrist_2_joint": -1.5717896223068237,
+          "wrist_3_joint": -0.14757104218006134
+        }
+      },
+      {
+        "step": 11692,
+        "joints": {
+          "shoulder_pan_joint": 0.4843395746843096,
+          "shoulder_lift_joint": -0.267929798215435,
+          "elbow_joint": 0.15707481541249116,
+          "wrist_1_joint": -1.4599413442012212,
+          "wrist_2_joint": -1.5707963265892413,
+          "wrist_3_joint": -0.1480199972141872
+        },
+        "start": {
+          "shoulder_pan_joint": 0.48480480909347534,
+          "shoulder_lift_joint": -0.21234725415706635,
+          "elbow_joint": 0.04337461665272713,
+          "wrist_1_joint": -1.3835757970809937,
+          "wrist_2_joint": -1.5718008279800415,
+          "wrist_3_joint": -0.14806213974952698
+        }
+      },
+      {
+        "step": 11718,
+        "joints": {
+          "rq_right_outer_joint": 0.7451672100608222
+        },
+        "start": {
+          "rq_right_outer_joint": 0.5658111572265625
+        }
+      },
+      {
+        "step": 11758,
+        "joints": {
+          "shoulder_pan_joint": 0.48477359890429156,
+          "shoulder_lift_joint": -0.27227260862679226,
+          "elbow_joint": 0.11881649837536806,
+          "wrist_1_joint": -1.4173402167487694,
+          "wrist_2_joint": -1.570796326589768,
+          "wrist_3_joint": -0.14758597299416384
+        },
+        "start": {
+          "shoulder_pan_joint": 0.4849317669868469,
+          "shoulder_lift_joint": -0.25660595297813416,
+          "elbow_joint": 0.16009652614593506,
+          "wrist_1_joint": -1.4548121690750122,
+          "wrist_2_joint": -1.5722947120666504,
+          "wrist_3_joint": -0.14785084128379822
+        }
+      },
+      {
+        "step": 11779,
+        "joints": {
+          "shoulder_pan_joint": 0.4777488038025847,
+          "shoulder_lift_joint": -0.5400697391187916,
+          "elbow_joint": 0.4642506513006933,
+          "wrist_1_joint": -1.4949772393792926,
+          "wrist_2_joint": -1.5707963265651177,
+          "wrist_3_joint": -0.15461076809604224
+        },
+        "start": {
+          "shoulder_pan_joint": 0.48539960384368896,
+          "shoulder_lift_joint": -0.2597466707229614,
+          "elbow_joint": 0.12599439918994904,
+          "wrist_1_joint": -1.415945053100586,
+          "wrist_2_joint": -1.5725435018539429,
+          "wrist_3_joint": -0.14742740988731384
+        }
+      },
+      {
+        "step": 11804,
+        "joints": {
+          "shoulder_pan_joint": 0.6446808443393361,
+          "shoulder_lift_joint": -1.2854778335132364,
+          "elbow_joint": 1.4555292876597292,
+          "wrist_1_joint": -1.7204170929275722,
+          "wrist_2_joint": -1.572407377090186,
+          "wrist_3_joint": -0.1540765524180243
+        },
+        "start": {
+          "shoulder_pan_joint": 0.4790230393409729,
+          "shoulder_lift_joint": -0.5046870708465576,
+          "elbow_joint": 0.43591898679733276,
+          "wrist_1_joint": -1.4821875095367432,
+          "wrist_2_joint": -1.5726172924041748,
+          "wrist_3_joint": -0.15374943614006042
+        }
+      },
+      {
+        "step": 11877,
+        "joints": {
+          "shoulder_pan_joint": 0.644680844340938,
+          "shoulder_lift_joint": -1.282533609349921,
+          "elbow_joint": 1.4698049070864763,
+          "wrist_1_joint": -1.7376369365315798,
+          "wrist_2_joint": -1.5724073770884222,
+          "wrist_3_joint": -0.1540765524151279
+        },
+        "start": {
+          "shoulder_pan_joint": 0.6434184908866882,
+          "shoulder_lift_joint": -1.267469882965088,
+          "elbow_joint": 1.4450366497039795,
+          "wrist_1_joint": -1.7135167121887207,
+          "wrist_2_joint": -1.5732874870300293,
+          "wrist_3_joint": -0.15396630764007568
+        }
+      },
+      {
+        "step": 11898,
+        "joints": {
+          "shoulder_pan_joint": 0.6446808443480639,
+          "shoulder_lift_joint": -1.272609616234356,
+          "elbow_joint": 1.5088660206061437,
+          "wrist_1_joint": -1.7866220431622604,
+          "wrist_2_joint": -1.5724073770893892,
+          "wrist_3_joint": -0.1540765524088473
+        },
+        "start": {
+          "shoulder_pan_joint": 0.6452938318252563,
+          "shoulder_lift_joint": -1.2732430696487427,
+          "elbow_joint": 1.4704055786132812,
+          "wrist_1_joint": -1.7314510345458984,
+          "wrist_2_joint": -1.5733776092529297,
+          "wrist_3_joint": -0.15396006405353546
+        }
+      },
+      {
+        "step": 11919,
+        "joints": {
+          "shoulder_pan_joint": 0.644680844356943,
+          "shoulder_lift_joint": -1.2584628768257156,
+          "elbow_joint": 1.55070604952911,
+          "wrist_1_joint": -1.8426088114773203,
+          "wrist_2_joint": -1.5724073770927722,
+          "wrist_3_joint": -0.154076552402618
+        },
+        "start": {
+          "shoulder_pan_joint": 0.645476222038269,
+          "shoulder_lift_joint": -1.2648097276687622,
+          "elbow_joint": 1.5080907344818115,
+          "wrist_1_joint": -1.7771321535110474,
+          "wrist_2_joint": -1.5733871459960938,
+          "wrist_3_joint": -0.15396058559417725
+        }
+      },
+      {
+        "step": 11940,
+        "joints": {
+          "shoulder_pan_joint": 0.6446808443673435,
+          "shoulder_lift_joint": -1.239004292182394,
+          "elbow_joint": 1.5941421511444693,
+          "wrist_1_joint": -1.9055034977074303,
+          "wrist_2_joint": -1.572407377097732,
+          "wrist_3_joint": -0.15407655239628182
+        },
+        "start": {
+          "shoulder_pan_joint": 0.6454828977584839,
+          "shoulder_lift_joint": -1.251259207725525,
+          "elbow_joint": 1.5494998693466187,
+          "wrist_1_joint": -1.8320215940475464,
+          "wrist_2_joint": -1.5733896493911743,
+          "wrist_3_joint": -0.15396222472190857
+        }
+      },
+      {
+        "step": 11961,
+        "joints": {
+          "shoulder_pan_joint": 0.6441513552493722,
+          "shoulder_lift_joint": -1.232454104505477,
+          "elbow_joint": 1.585103955032379,
+          "wrist_1_joint": -1.9030163450414448,
+          "wrist_2_joint": -1.5724181939361446,
+          "wrist_3_joint": -0.15460593169896217
+        },
+        "start": {
+          "shoulder_pan_joint": 0.6454674005508423,
+          "shoulder_lift_joint": -1.2324333190917969,
+          "elbow_joint": 1.5927125215530396,
+          "wrist_1_joint": -1.8940708637237549,
+          "wrist_2_joint": -1.5733916759490967,
+          "wrist_3_joint": -0.15396398305892944
+        }
+      },
+      {
+        "step": 11982,
+        "joints": {
+          "shoulder_pan_joint": 0.6446808443758243,
+          "shoulder_lift_joint": -1.2168821767610731,
+          "elbow_joint": 1.6321160158946861,
+          "wrist_1_joint": -1.9655994778960995,
+          "wrist_2_joint": -1.5724073770954734,
+          "wrist_3_joint": -0.1540765523853432
+        },
+        "start": {
+          "shoulder_pan_joint": 0.6449538469314575,
+          "shoulder_lift_joint": -1.2249493598937988,
+          "elbow_joint": 1.5890083312988281,
+          "wrist_1_joint": -1.8984483480453491,
+          "wrist_2_joint": -1.5734068155288696,
+          "wrist_3_joint": -0.15443752706050873
+        }
+      },
+      {
+        "step": 12003,
+        "joints": {
+          "shoulder_pan_joint": 0.6446808443811465,
+          "shoulder_lift_joint": -1.1925561559131088,
+          "elbow_joint": 1.6651098031014677,
+          "wrist_1_joint": -2.022919285974453,
+          "wrist_2_joint": -1.5724073770887461,
+          "wrist_3_joint": -0.15407655237609852
+        },
+        "start": {
+          "shoulder_pan_joint": 0.6453975439071655,
+          "shoulder_lift_joint": -1.2099761962890625,
+          "elbow_joint": 1.6307926177978516,
+          "wrist_1_joint": -1.9548511505126953,
+          "wrist_2_joint": -1.5733978748321533,
+          "wrist_3_joint": -0.15401574969291687
+        }
+      },
+      {
+        "step": 12024,
+        "joints": {
+          "shoulder_pan_joint": 0.6445616389269674,
+          "shoulder_lift_joint": -1.1731181337275327,
+          "elbow_joint": 1.6815663594798789,
+          "wrist_1_joint": -2.055607458534972,
+          "wrist_2_joint": -1.5721781597638664,
+          "wrist_3_joint": -0.15400126228806577
+        },
+        "start": {
+          "shoulder_pan_joint": 0.6454266905784607,
+          "shoulder_lift_joint": -1.1866743564605713,
+          "elbow_joint": 1.664669394493103,
+          "wrist_1_joint": -2.0120933055877686,
+          "wrist_2_joint": -1.5733988285064697,
+          "wrist_3_joint": -0.1539725810289383
+        }
+      },
+      {
+        "step": 12045,
+        "joints": {
+          "shoulder_pan_joint": 0.6443102044703989,
+          "shoulder_lift_joint": -1.1721515221684067,
+          "elbow_joint": 1.6672176695625578,
+          "wrist_1_joint": -2.0422176939000356,
+          "wrist_2_joint": -1.5721846209925334,
+          "wrist_3_joint": -0.1542528225492788
+        },
+        "start": {
+          "shoulder_pan_joint": 0.6453054547309875,
+          "shoulder_lift_joint": -1.1669799089431763,
+          "elbow_joint": 1.6828693151474,
+          "wrist_1_joint": -2.0474109649658203,
+          "wrist_2_joint": -1.573196291923523,
+          "wrist_3_joint": -0.15390212833881378
+        }
+      },
+      {
+        "step": 12066,
+        "joints": {
+          "shoulder_pan_joint": 0.6446597923031431,
+          "shoulder_lift_joint": -1.1735254801496695,
+          "elbow_joint": 1.6602026252251163,
+          "wrist_1_joint": -2.0333957245427117,
+          "wrist_2_joint": -1.5728746942759573,
+          "wrist_3_joint": -0.15478466688108725
+        },
+        "start": {
+          "shoulder_pan_joint": 0.6450472474098206,
+          "shoulder_lift_joint": -1.164320707321167,
+          "elbow_joint": 1.6718100309371948,
+          "wrist_1_joint": -2.0391464233398438,
+          "wrist_2_joint": -1.5731992721557617,
+          "wrist_3_joint": -0.1541178971529007
+        }
+      },
+      {
+        "step": 12087,
+        "joints": {
+          "shoulder_pan_joint": 0.6442530542318614,
+          "shoulder_lift_joint": -1.1808305705197724,
+          "elbow_joint": 1.677417792222647,
+          "wrist_1_joint": -2.0597571784617035,
+          "wrist_2_joint": -1.5720004213546188,
+          "wrist_3_joint": -0.15520530676422506
+        },
+        "start": {
+          "shoulder_pan_joint": 0.6453388929367065,
+          "shoulder_lift_joint": -1.1652551889419556,
+          "elbow_joint": 1.664375901222229,
+          "wrist_1_joint": -2.030369281768799,
+          "wrist_2_joint": -1.5738214254379272,
+          "wrist_3_joint": -0.15461422502994537
+        }
+      },
+      {
+        "step": 12108,
+        "joints": {
+          "shoulder_pan_joint": 0.644253054234382,
+          "shoulder_lift_joint": -1.172295129577127,
+          "elbow_joint": 1.6865207301612746,
+          "wrist_1_joint": -2.0773955573429705,
+          "wrist_2_joint": -1.5720004213546,
+          "wrist_3_joint": -0.15520530676170477
+        },
+        "start": {
+          "shoulder_pan_joint": 0.6449561715126038,
+          "shoulder_lift_joint": -1.1726430654525757,
+          "elbow_joint": 1.678651213645935,
+          "wrist_1_joint": -2.0533080101013184,
+          "wrist_2_joint": -1.5730129480361938,
+          "wrist_3_joint": -0.1550624519586563
+        }
+      },
+      {
+        "step": 12135,
+        "joints": {
+          "shoulder_pan_joint": 0.6442530542356101,
+          "shoulder_lift_joint": -1.1680329734910135,
+          "elbow_joint": 1.6908400024341024,
+          "wrist_1_joint": -2.08597698570191,
+          "wrist_2_joint": -1.5720004213545906,
+          "wrist_3_joint": -0.15520530676047672
+        },
+        "start": {
+          "shoulder_pan_joint": 0.6449088454246521,
+          "shoulder_lift_joint": -1.1650347709655762,
+          "elbow_joint": 1.6893696784973145,
+          "wrist_1_joint": -2.073350667953491,
+          "wrist_2_joint": -1.572922945022583,
+          "wrist_3_joint": -0.1551087349653244
+        }
+      },
+      {
+        "step": 12162,
+        "joints": {
+          "shoulder_pan_joint": 0.64425305423599,
+          "shoulder_lift_joint": -1.1667005837270097,
+          "elbow_joint": 1.6921609730172105,
+          "wrist_1_joint": -2.088630346049021,
+          "wrist_2_joint": -1.5720004213545875,
+          "wrist_3_joint": -0.15520530676009675
+        },
+        "start": {
+          "shoulder_pan_joint": 0.644905686378479,
+          "shoulder_lift_joint": -1.1607269048690796,
+          "elbow_joint": 1.6937708854675293,
+          "wrist_1_joint": -2.082145929336548,
+          "wrist_2_joint": -1.572923183441162,
+          "wrist_3_joint": -0.15510903298854828
+        }
+      },
+      {
+        "step": 12196,
+        "joints": {
+          "rq_right_outer_joint": 0.6515470416454059
+        },
+        "start": {
+          "rq_right_outer_joint": 0.7303077578544617
+        }
+      },
+      {
+        "step": 12222,
+        "joints": {
+          "shoulder_pan_joint": 0.644253054234636,
+          "shoulder_lift_joint": -1.171416445704608,
+          "elbow_joint": 1.6874230737729816,
+          "wrist_1_joint": -2.079176584827199,
+          "wrist_2_joint": -1.5720004213545973,
+          "wrist_3_joint": -0.1552053067614514
+        },
+        "start": {
+          "shoulder_pan_joint": 0.6449195146560669,
+          "shoulder_lift_joint": -1.15946364402771,
+          "elbow_joint": 1.6950041055679321,
+          "wrist_1_joint": -2.08394193649292,
+          "wrist_2_joint": -1.5732479095458984,
+          "wrist_3_joint": -0.15507660806179047
+        }
+      },
+      {
+        "step": 12243,
+        "joints": {
+          "shoulder_pan_joint": 0.6442530542326089,
+          "shoulder_lift_joint": -1.1783390020183766,
+          "elbow_joint": 1.6801400555193868,
+          "wrist_1_joint": -2.064971010259878,
+          "wrist_2_joint": -1.57200042135461,
+          "wrist_3_joint": -0.155205306763481
+        },
+        "start": {
+          "shoulder_pan_joint": 0.6449261903762817,
+          "shoulder_lift_joint": -1.1637563705444336,
+          "elbow_joint": 1.6906970739364624,
+          "wrist_1_joint": -2.074997901916504,
+          "wrist_2_joint": -1.5733869075775146,
+          "wrist_3_joint": -0.15506024658679962
+        }
+      },
+      {
+        "step": 12264,
+        "joints": {
+          "shoulder_pan_joint": 0.6442530542298891,
+          "shoulder_lift_joint": -1.1872848256548219,
+          "elbow_joint": 1.6701007145663793,
+          "wrist_1_joint": -2.045985845670598,
+          "wrist_2_joint": -1.5720004213546173,
+          "wrist_3_joint": -0.15520530676621222
+        },
+        "start": {
+          "shoulder_pan_joint": 0.6449264287948608,
+          "shoulder_lift_joint": -1.17046320438385,
+          "elbow_joint": 1.6836804151535034,
+          "wrist_1_joint": -2.0612871646881104,
+          "wrist_2_joint": -1.5733861923217773,
+          "wrist_3_joint": -0.15505966544151306
+        }
+      },
+      {
+        "step": 12285,
+        "joints": {
+          "shoulder_pan_joint": 0.6442530542058534,
+          "shoulder_lift_joint": -1.2150445799412657,
+          "elbow_joint": 1.633445449115005,
+          "wrist_1_joint": -1.9815708262039222,
+          "wrist_2_joint": -1.572000421334131,
+          "wrist_3_joint": -0.1552053068022101
+        },
+        "start": {
+          "shoulder_pan_joint": 0.6449281573295593,
+          "shoulder_lift_joint": -1.1792072057724,
+          "elbow_joint": 1.673932433128357,
+          "wrist_1_joint": -2.042797088623047,
+          "wrist_2_joint": -1.573385238647461,
+          "wrist_3_joint": -0.15505892038345337
+        }
+      },
+      {
+        "step": 12306,
+        "joints": {
+          "shoulder_pan_joint": 0.6442530542072259,
+          "shoulder_lift_joint": -1.2491205041066793,
+          "elbow_joint": 1.5712422361266953,
+          "wrist_1_joint": -1.885291688778871,
+          "wrist_2_joint": -1.5720004213548069,
+          "wrist_3_joint": -0.15520530678886016
+        },
+        "start": {
+          "shoulder_pan_joint": 0.6449218392372131,
+          "shoulder_lift_joint": -1.2052162885665894,
+          "elbow_joint": 1.6399966478347778,
+          "wrist_1_joint": -1.9831715822219849,
+          "wrist_2_joint": -1.5733842849731445,
+          "wrist_3_joint": -0.15505677461624146
+        }
+      },
+      {
+        "step": 12327,
+        "joints": {
+          "shoulder_pan_joint": 0.6442530541919973,
+          "shoulder_lift_joint": -1.2771183681510174,
+          "elbow_joint": 1.489747274688877,
+          "wrist_1_joint": -1.775798863296735,
+          "wrist_2_joint": -1.5720004213549228,
+          "wrist_3_joint": -0.15520530680408853
+        },
+        "start": {
+          "shoulder_pan_joint": 0.6449265480041504,
+          "shoulder_lift_joint": -1.238723635673523,
+          "elbow_joint": 1.5804555416107178,
+          "wrist_1_joint": -1.890255093574524,
+          "wrist_2_joint": -1.5733792781829834,
+          "wrist_3_joint": -0.15505334734916687
+        }
+      },
+      {
+        "step": 12408,
+        "joints": {
+          "shoulder_pan_joint": 0.0,
+          "shoulder_lift_joint": -1.75,
+          "elbow_joint": 1.9,
+          "wrist_1_joint": -1.72,
+          "wrist_2_joint": -1.57,
+          "wrist_3_joint": 0.0
+        },
+        "start": {
+          "shoulder_pan_joint": 0.645005464553833,
+          "shoulder_lift_joint": -1.2695462703704834,
+          "elbow_joint": 1.4926981925964355,
+          "wrist_1_joint": -1.7705140113830566,
+          "wrist_2_joint": -1.573366403579712,
+          "wrist_3_joint": -0.1550477296113968
+        }
+      }
+    ],
+    "fer_hand_tcp": [
+      {
+        "step": 105,
+        "joints": {
+          "fer_finger_joint1": 0.0215,
+          "fer_finger_joint2": 0.0215
+        },
+        "start": {
+          "fer_finger_joint1": 0.03500007838010788,
+          "fer_finger_joint2": 0.035000335425138474
+        }
+      },
+      {
+        "step": 137,
+        "joints": {
+          "fer_joint1": 0.30237035198831763,
+          "fer_joint2": -0.33987612707898457,
+          "fer_joint3": -0.024993326734310567,
+          "fer_joint4": -2.112819425505681,
+          "fer_joint5": -0.1910483521468991,
+          "fer_joint6": 2.27113299001785,
+          "fer_joint7": -0.4220441312876297
+        },
+        "start": {
+          "fer_joint1": 0.00014195911353453994,
+          "fer_joint2": -0.783423125743866,
+          "fer_joint3": 0.00011490784527268261,
+          "fer_joint4": -2.3636512756347656,
+          "fer_joint5": 0.00037874432746320963,
+          "fer_joint6": 1.5701305866241455,
+          "fer_joint7": 0.785399317741394
+        }
+      },
+      {
+        "step": 228,
+        "joints": {
+          "fer_joint1": 0.28926053576912897,
+          "fer_joint2": -0.31040234615291334,
+          "fer_joint3": -0.02487846238868599,
+          "fer_joint4": -2.293528155719664,
+          "fer_joint5": -0.22542513526605384,
+          "fer_joint6": 2.4763342488059146,
+          "fer_joint7": -0.3788750083250033
+        },
+        "start": {
+          "fer_joint1": 0.30202174186706543,
+          "fer_joint2": -0.3332270681858063,
+          "fer_joint3": -0.024806290864944458,
+          "fer_joint4": -2.122011423110962,
+          "fer_joint5": -0.18988347053527832,
+          "fer_joint6": 2.267993927001953,
+          "fer_joint7": -0.4181082248687744
+        }
+      },
+      {
+        "step": 253,
+        "joints": {
+          "fer_joint1": 0.2805820651804569,
+          "fer_joint2": -0.28134391733988917,
+          "fer_joint3": -0.023882906244662563,
+          "fer_joint4": -2.3633084183248685,
+          "fer_joint5": -0.2510769559513313,
+          "fer_joint6": 2.5762589175898776,
+          "fer_joint7": -0.3510983910667437
+        },
+        "start": {
+          "fer_joint1": 0.28987812995910645,
+          "fer_joint2": -0.3021335303783417,
+          "fer_joint3": -0.024976124987006187,
+          "fer_joint4": -2.2957088947296143,
+          "fer_joint5": -0.2231556475162506,
+          "fer_joint6": 2.4666640758514404,
+          "fer_joint7": -0.38049954175949097
+        }
+      },
+      {
+        "step": 273,
+        "joints": {
+          "fer_finger_joint1": 0.003,
+          "fer_finger_joint2": 0.003
+        },
+        "start": {
+          "fer_finger_joint1": 0.021501677110791206,
+          "fer_finger_joint2": 0.02150779403746128
+        }
+      },
+      {
+        "step": 317,
+        "joints": {
+          "fer_joint1": 0.23483151618575296,
+          "fer_joint2": -0.3361019156468179,
+          "fer_joint3": 0.031558917883781144,
+          "fer_joint4": -2.1480779666698373,
+          "fer_joint5": -0.16597409559359041,
+          "fer_joint6": 2.3129853562354348,
+          "fer_joint7": -0.43703547138654475
+        },
+        "start": {
+          "fer_joint1": 0.28068822622299194,
+          "fer_joint2": -0.273851215839386,
+          "fer_joint3": -0.02391052432358265,
+          "fer_joint4": -2.3708438873291016,
+          "fer_joint5": -0.25067323446273804,
+          "fer_joint6": 2.576211452484131,
+          "fer_joint7": -0.3510412573814392
+        }
+      },
+      {
+        "step": 337,
+        "joints": {
+          "fer_joint1": 0,
+          "fer_joint2": -0.785398,
+          "fer_joint3": 0,
+          "fer_joint4": -2.356194,
+          "fer_joint5": 0,
+          "fer_joint6": 1.570796,
+          "fer_joint7": 0.785398
+        },
+        "start": {
+          "fer_joint1": 0.24152772128582,
+          "fer_joint2": -0.3202456831932068,
+          "fer_joint3": 0.0235818549990654,
+          "fer_joint4": -2.1874263286590576,
+          "fer_joint5": -0.17789141833782196,
+          "fer_joint6": 2.351099729537964,
+          "fer_joint7": -0.4245555102825165
+        }
+      },
+      {
+        "step": 3633,
+        "joints": {
+          "fer_joint1": -0.5444797719200533,
+          "fer_joint2": 0.1514023508052541,
+          "fer_joint3": -0.16697787741743772,
+          "fer_joint4": -1.518539423715649,
+          "fer_joint5": 0.3846124524670295,
+          "fer_joint6": 2.042026753724918,
+          "fer_joint7": -1.5989805992351962
+        },
+        "start": {
+          "fer_joint1": 0.00015394327056128532,
+          "fer_joint2": -0.7833685278892517,
+          "fer_joint3": 0.00011341260687913746,
+          "fer_joint4": -2.363701343536377,
+          "fer_joint5": -0.0005197787540964782,
+          "fer_joint6": 1.5699244737625122,
+          "fer_joint7": 0.7851526737213135
+        }
+      },
+      {
+        "step": 3803,
+        "joints": {
+          "fer_joint1": -0.5419365732995,
+          "fer_joint2": 0.14909361059605125,
+          "fer_joint3": -0.16427828886139031,
+          "fer_joint4": -1.5712964957494568,
+          "fer_joint5": 0.393183947421319,
+          "fer_joint6": 2.0901775209124773,
+          "fer_joint7": -1.6167846162773336
+        },
+        "start": {
+          "fer_joint1": -0.5443922877311707,
+          "fer_joint2": 0.16419751942157745,
+          "fer_joint3": -0.1671278476715088,
+          "fer_joint4": -1.5296847820281982,
+          "fer_joint5": 0.3853089213371277,
+          "fer_joint6": 2.0408754348754883,
+          "fer_joint7": -1.5937557220458984
+        }
+      },
+      {
+        "step": 3824,
+        "joints": {
+          "fer_joint1": -0.5396954274275815,
+          "fer_joint2": 0.1467712659212219,
+          "fer_joint3": -0.16235646616338112,
+          "fer_joint4": -1.623797130699242,
+          "fer_joint5": 0.4026830679883196,
+          "fer_joint6": 2.1380060753453605,
+          "fer_joint7": -1.63504506737831
+        },
+        "start": {
+          "fer_joint1": -0.5422366261482239,
+          "fer_joint2": 0.16573813557624817,
+          "fer_joint3": -0.16479846835136414,
+          "fer_joint4": -1.5757209062576294,
+          "fer_joint5": 0.394037663936615,
+          "fer_joint6": 2.084557294845581,
+          "fer_joint7": -1.6147407293319702
+        }
+      },
+      {
+        "step": 3845,
+        "joints": {
+          "fer_joint1": -0.5378442605004147,
+          "fer_joint2": 0.14849230461958668,
+          "fer_joint3": -0.16013505715033585,
+          "fer_joint4": -1.670895832593538,
+          "fer_joint5": 0.41404129517107774,
+          "fer_joint6": 2.1843406754066437,
+          "fer_joint7": -1.6539076893897258
+        },
+        "start": {
+          "fer_joint1": -0.5400764346122742,
+          "fer_joint2": 0.16371218860149384,
+          "fer_joint3": -0.16278447210788727,
+          "fer_joint4": -1.6274724006652832,
+          "fer_joint5": 0.40355542302131653,
+          "fer_joint6": 2.131901741027832,
+          "fer_joint7": -1.633338451385498
+        }
+      },
+      {
+        "step": 3866,
+        "joints": {
+          "fer_joint1": -0.5365315510505795,
+          "fer_joint2": 0.15300366639338991,
+          "fer_joint3": -0.15774258812540312,
+          "fer_joint4": -1.7142510319113373,
+          "fer_joint5": 0.42735889702113933,
+          "fer_joint6": 2.2294602408380415,
+          "fer_joint7": -1.673982363205442
+        },
+        "start": {
+          "fer_joint1": -0.5379806756973267,
+          "fer_joint2": 0.16509076952934265,
+          "fer_joint3": -0.16047683358192444,
+          "fer_joint4": -1.6751304864883423,
+          "fer_joint5": 0.4148116707801819,
+          "fer_joint6": 2.178325653076172,
+          "fer_joint7": -1.6521973609924316
+        }
+      },
+      {
+        "step": 3887,
+        "joints": {
+          "fer_joint1": -0.5356161801775813,
+          "fer_joint2": 0.16088377528503675,
+          "fer_joint3": -0.15475672598930487,
+          "fer_joint4": -1.7531759404567853,
+          "fer_joint5": 0.4426435340948842,
+          "fer_joint6": 2.2733068674417787,
+          "fer_joint7": -1.695147556698114
+        },
+        "start": {
+          "fer_joint1": -0.5367095470428467,
+          "fer_joint2": 0.16915252804756165,
+          "fer_joint3": -0.1580493003129959,
+          "fer_joint4": -1.7188801765441895,
+          "fer_joint5": 0.4279745817184448,
+          "fer_joint6": 2.2235779762268066,
+          "fer_joint7": -1.672155499458313
+        }
+      },
+      {
+        "step": 3914,
+        "joints": {
+          "fer_finger_joint1": 0.0375,
+          "fer_finger_joint2": 0.0375
+        },
+        "start": {
+          "fer_finger_joint1": 0.005917231552302837,
+          "fer_finger_joint2": 0.006017583422362804
+        }
+      },
+      {
+        "step": 3971,
+        "joints": {
+          "fer_joint1": -0.5738246503829767,
+          "fer_joint2": 0.15543649122174588,
+          "fer_joint3": -0.13339068518904,
+          "fer_joint4": -1.5126994739520174,
+          "fer_joint5": 0.379247441954622,
+          "fer_joint6": 2.04211680856131,
+          "fer_joint7": -1.5955056677284902
+        },
+        "start": {
+          "fer_joint1": -0.5365850925445557,
+          "fer_joint2": 0.19218240678310394,
+          "fer_joint3": -0.1558317244052887,
+          "fer_joint4": -1.760482907295227,
+          "fer_joint5": 0.4416464865207672,
+          "fer_joint6": 2.257948637008667,
+          "fer_joint7": -1.6890757083892822
+        }
+      },
+      {
+        "step": 4036,
+        "joints": {
+          "fer_joint1": 0,
+          "fer_joint2": -0.785398,
+          "fer_joint3": 0,
+          "fer_joint4": -2.356194,
+          "fer_joint5": 0,
+          "fer_joint6": 1.570796,
+          "fer_joint7": 0.785398
+        },
+        "start": {
+          "fer_joint1": -0.5738996267318726,
+          "fer_joint2": 0.17026570439338684,
+          "fer_joint3": -0.13387568295001984,
+          "fer_joint4": -1.5214868783950806,
+          "fer_joint5": 0.3801168203353882,
+          "fer_joint6": 2.041313409805298,
+          "fer_joint7": -1.5954927206039429
+        }
+      },
+      {
+        "step": 6787,
+        "joints": {
+          "fer_finger_joint1": 0.0215,
+          "fer_finger_joint2": 0.0215
+        },
+        "start": {
+          "fer_finger_joint1": 0.03750009834766388,
+          "fer_finger_joint2": 0.03750036656856537
+        }
+      },
+      {
+        "step": 6819,
+        "joints": {
+          "fer_joint1": 0.2832834821794731,
+          "fer_joint2": -0.3467590178514208,
+          "fer_joint3": -0.24133789490751636,
+          "fer_joint4": -2.1147544883645764,
+          "fer_joint5": -0.12906961170536707,
+          "fer_joint6": 2.2985352752133794,
+          "fer_joint7": -0.6956758031070481
+        },
+        "start": {
+          "fer_joint1": 0.00014450217713601887,
+          "fer_joint2": -0.7834233641624451,
+          "fer_joint3": 0.00011639724107226357,
+          "fer_joint4": -2.363651752471924,
+          "fer_joint5": 0.00038031311123631895,
+          "fer_joint6": 1.5701310634613037,
+          "fer_joint7": 0.7853991985321045
+        }
+      },
+      {
+        "step": 6927,
+        "joints": {
+          "fer_joint1": 0.2673067338864087,
+          "fer_joint2": -0.3140560997806252,
+          "fer_joint3": -0.2466731347749128,
+          "fer_joint4": -2.295021888971542,
+          "fer_joint5": -0.13303988489673885,
+          "fer_joint6": 2.5069148985538248,
+          "fer_joint7": -0.6924213557594117
+        },
+        "start": {
+          "fer_joint1": 0.2820538878440857,
+          "fer_joint2": -0.34074297547340393,
+          "fer_joint3": -0.24179388582706451,
+          "fer_joint4": -2.124140739440918,
+          "fer_joint5": -0.12790824472904205,
+          "fer_joint6": 2.294795513153076,
+          "fer_joint7": -0.6898533701896667
+        }
+      },
+      {
+        "step": 6951,
+        "joints": {
+          "fer_joint1": 0.2622324742354907,
+          "fer_joint2": -0.28259797236507234,
+          "fer_joint3": -0.250823091825899,
+          "fer_joint4": -2.3633135622857884,
+          "fer_joint5": -0.1331273790578088,
+          "fer_joint6": 2.6065313769527116,
+          "fer_joint7": -0.6917677911824264
+        },
+        "start": {
+          "fer_joint1": 0.2678053677082062,
+          "fer_joint2": -0.30642759799957275,
+          "fer_joint3": -0.2479417473077774,
+          "fer_joint4": -2.2953522205352783,
+          "fer_joint5": -0.13180004060268402,
+          "fer_joint6": 2.4945485591888428,
+          "fer_joint7": -0.692270815372467
+        }
+      },
+      {
+        "step": 6971,
+        "joints": {
+          "fer_finger_joint1": 0.003,
+          "fer_finger_joint2": 0.003
+        },
+        "start": {
+          "fer_finger_joint1": 0.02150208316743374,
+          "fer_finger_joint2": 0.021508226171135902
+        }
+      },
+      {
+        "step": 7015,
+        "joints": {
+          "fer_joint1": 0.27587940972273706,
+          "fer_joint2": -0.34225304838961834,
+          "fer_joint3": -0.238725059982618,
+          "fer_joint4": -2.149401840579033,
+          "fer_joint5": -0.12715575947164323,
+          "fer_joint6": 2.3375232760812077,
+          "fer_joint7": -0.6974539797529636
+        },
+        "start": {
+          "fer_joint1": 0.2618815302848816,
+          "fer_joint2": -0.2754910886287689,
+          "fer_joint3": -0.25199460983276367,
+          "fer_joint4": -2.3706843852996826,
+          "fer_joint5": -0.13239899277687073,
+          "fer_joint6": 2.60632586479187,
+          "fer_joint7": -0.6918522715568542
+        }
+      },
+      {
+        "step": 7035,
+        "joints": {
+          "fer_joint1": 0,
+          "fer_joint2": -0.785398,
+          "fer_joint3": 0,
+          "fer_joint4": -2.356194,
+          "fer_joint5": 0,
+          "fer_joint6": 1.570796,
+          "fer_joint7": 0.785398
+        },
+        "start": {
+          "fer_joint1": 0.2736388146877289,
+          "fer_joint2": -0.3259963393211365,
+          "fer_joint3": -0.24180203676223755,
+          "fer_joint4": -2.1885812282562256,
+          "fer_joint5": -0.12722072005271912,
+          "fer_joint6": 2.37617564201355,
+          "fer_joint7": -0.6967248916625977
+        }
+      },
+      {
+        "step": 10572,
+        "joints": {
+          "fer_joint1": -0.5393960646912298,
+          "fer_joint2": 0.1476571444767176,
+          "fer_joint3": -0.17162338319312648,
+          "fer_joint4": -1.5208434184087734,
+          "fer_joint5": 0.3812753032331076,
+          "fer_joint6": 2.041261370588987,
+          "fer_joint7": -1.5863254704350103
+        },
+        "start": {
+          "fer_joint1": 0.00013330377987585962,
+          "fer_joint2": -0.7831776738166809,
+          "fer_joint3": 9.862415754469112e-05,
+          "fer_joint4": -2.363812208175659,
+          "fer_joint5": -0.00010880994523176923,
+          "fer_joint6": 1.5700031518936157,
+          "fer_joint7": 0.7852605581283569
+        }
+      },
+      {
+        "step": 10741,
+        "joints": {
+          "fer_joint1": -0.5372494243731573,
+          "fer_joint2": 0.14471493862919976,
+          "fer_joint3": -0.16883313424298418,
+          "fer_joint4": -1.5742916457562957,
+          "fer_joint5": 0.38979617768530683,
+          "fer_joint6": 2.089672215877107,
+          "fer_joint7": -1.604051583595462
+        },
+        "start": {
+          "fer_joint1": -0.5388495326042175,
+          "fer_joint2": 0.16061866283416748,
+          "fer_joint3": -0.17170841991901398,
+          "fer_joint4": -1.5321043729782104,
+          "fer_joint5": 0.3816174566745758,
+          "fer_joint6": 2.039701461791992,
+          "fer_joint7": -1.580662488937378
+        }
+      },
+      {
+        "step": 10762,
+        "joints": {
+          "fer_joint1": -0.5343185050771523,
+          "fer_joint2": 0.1459027894230847,
+          "fer_joint3": -0.16656637141632225,
+          "fer_joint4": -1.6231176173501942,
+          "fer_joint5": 0.3982311707172974,
+          "fer_joint6": 2.1369312793070074,
+          "fer_joint7": -1.6203620819271374
+        },
+        "start": {
+          "fer_joint1": -0.5374913215637207,
+          "fer_joint2": 0.16137363016605377,
+          "fer_joint3": -0.16941982507705688,
+          "fer_joint4": -1.5786160230636597,
+          "fer_joint5": 0.3902777433395386,
+          "fer_joint6": 2.083627939224243,
+          "fer_joint7": -1.6017123460769653
+        }
+      },
+      {
+        "step": 10783,
+        "joints": {
+          "fer_joint1": -0.5325576626312506,
+          "fer_joint2": 0.14710732026469178,
+          "fer_joint3": -0.16436849031971945,
+          "fer_joint4": -1.6708936459562735,
+          "fer_joint5": 0.4094503360747059,
+          "fer_joint6": 2.183460806700604,
+          "fer_joint7": -1.6391743496563478
+        },
+        "start": {
+          "fer_joint1": -0.5347408056259155,
+          "fer_joint2": 0.16247983276844025,
+          "fer_joint3": -0.1670885682106018,
+          "fer_joint4": -1.627179503440857,
+          "fer_joint5": 0.39883774518966675,
+          "fer_joint6": 2.1305036544799805,
+          "fer_joint7": -1.6185742616653442
+        }
+      },
+      {
+        "step": 10804,
+        "joints": {
+          "fer_joint1": -0.5313290193101203,
+          "fer_joint2": 0.15122944367610522,
+          "fer_joint3": -0.1618906062325653,
+          "fer_joint4": -1.7147835605513004,
+          "fer_joint5": 0.42262329007358124,
+          "fer_joint6": 2.2287483864812723,
+          "fer_joint7": -1.6591897470691184
+        },
+        "start": {
+          "fer_joint1": -0.5329030752182007,
+          "fer_joint2": 0.16360700130462646,
+          "fer_joint3": -0.1648208051919937,
+          "fer_joint4": -1.6750057935714722,
+          "fer_joint5": 0.4098493456840515,
+          "fer_joint6": 2.1770668029785156,
+          "fer_joint7": -1.6371800899505615
+        }
+      },
+      {
+        "step": 10825,
+        "joints": {
+          "fer_joint1": -0.530605150237715,
+          "fer_joint2": 0.15843051043335288,
+          "fer_joint3": -0.158923734293085,
+          "fer_joint4": -1.7545164669062523,
+          "fer_joint5": 0.4379399947083542,
+          "fer_joint6": 2.2728425025564385,
+          "fer_joint7": -1.6804526449906507
+        },
+        "start": {
+          "fer_joint1": -0.5315770506858826,
+          "fer_joint2": 0.16736532747745514,
+          "fer_joint3": -0.16229510307312012,
+          "fer_joint4": -1.7193011045455933,
+          "fer_joint5": 0.4228629469871521,
+          "fer_joint6": 2.2224884033203125,
+          "fer_joint7": -1.6570485830307007
+        }
+      },
+      {
+        "step": 10852,
+        "joints": {
+          "fer_finger_joint1": 0.0375,
+          "fer_finger_joint2": 0.0375
+        },
+        "start": {
+          "fer_finger_joint1": 0.004640321247279644,
+          "fer_finger_joint2": 0.0046958643943071365
+        }
+      },
+      {
+        "step": 10910,
+        "joints": {
+          "fer_joint1": -0.5336913567761492,
+          "fer_joint2": 0.16900521103942112,
+          "fer_joint3": -0.16968853944036197,
+          "fer_joint4": -1.6229813921222358,
+          "fer_joint5": 0.3935746968733146,
+          "fer_joint6": 2.106245080024868,
+          "fer_joint7": -1.6087411962154798
+        },
+        "start": {
+          "fer_joint1": -0.5310424566268921,
+          "fer_joint2": 0.19018852710723877,
+          "fer_joint3": -0.1599588543176651,
+          "fer_joint4": -1.7617058753967285,
+          "fer_joint5": 0.436506450176239,
+          "fer_joint6": 2.2569682598114014,
+          "fer_joint7": -1.6739709377288818
+        }
+      },
+      {
+        "step": 10975,
+        "joints": {
+          "fer_finger_joint1": 0.016,
+          "fer_finger_joint2": 0.016
+        },
+        "start": {
+          "fer_finger_joint1": 0.03750089555978775,
+          "fer_finger_joint2": 0.037505920976400375
+        }
+      },
+      {
+        "step": 11039,
+        "joints": {
+          "fer_joint1": -0.26977527550932473,
+          "fer_joint2": -0.12814676379704884,
+          "fer_joint3": 0.2757033277442044,
+          "fer_joint4": -1.6910066592311765,
+          "fer_joint5": 0.030471126643656803,
+          "fer_joint6": 2.0912328010564596,
+          "fer_joint7": -0.7762731097239234
+        },
+        "start": {
+          "fer_joint1": -0.53374183177948,
+          "fer_joint2": 0.18374848365783691,
+          "fer_joint3": -0.1698717176914215,
+          "fer_joint4": -1.6317538022994995,
+          "fer_joint5": 0.3945728838443756,
+          "fer_joint6": 2.1054553985595703,
+          "fer_joint7": -1.608727216720581
+        }
+      },
+      {
+        "step": 11099,
+        "joints": {
+          "fer_joint1": -0.2712018311862967,
+          "fer_joint2": -0.1571041930884159,
+          "fer_joint3": 0.2807532325669829,
+          "fer_joint4": -1.939342188449981,
+          "fer_joint5": 0.0436795897583338,
+          "fer_joint6": 2.311687171600114,
+          "fer_joint7": -0.7839715302491742
+        },
+        "start": {
+          "fer_joint1": -0.26717284321784973,
+          "fer_joint2": -0.1127624660730362,
+          "fer_joint3": 0.2688353359699249,
+          "fer_joint4": -1.6976667642593384,
+          "fer_joint5": 0.03838462755084038,
+          "fer_joint6": 2.0906827449798584,
+          "fer_joint7": -0.7930719256401062
+        }
+      },
+      {
+        "step": 11127,
+        "joints": {
+          "fer_joint1": -0.2573834138943498,
+          "fer_joint2": -0.14836328050740855,
+          "fer_joint3": 0.27216064914666727,
+          "fer_joint4": -2.017250638087432,
+          "fer_joint5": 0.03797492932815153,
+          "fer_joint6": 2.3940037570467405,
+          "fer_joint7": -0.7793098162581387
+        },
+        "start": {
+          "fer_joint1": -0.2704784870147705,
+          "fer_joint2": -0.14563536643981934,
+          "fer_joint3": 0.28138139843940735,
+          "fer_joint4": -1.9438353776931763,
+          "fer_joint5": 0.044433873146772385,
+          "fer_joint6": 2.3063533306121826,
+          "fer_joint7": -0.7841395735740662
+        }
+      },
+      {
+        "step": 11153,
+        "joints": {
+          "fer_finger_joint1": 0.003,
+          "fer_finger_joint2": 0.003
+        },
+        "start": {
+          "fer_finger_joint1": 0.016001630574464798,
+          "fer_finger_joint2": 0.01600637286901474
+        }
+      },
+      {
+        "step": 11188,
+        "joints": {
+          "fer_joint1": -0.1808429172671479,
+          "fer_joint2": -0.13507528381423156,
+          "fer_joint3": 0.19437505769823366,
+          "fer_joint4": -1.7404364037103024,
+          "fer_joint5": 0.017073183922378606,
+          "fer_joint6": 2.1313936066695662,
+          "fer_joint7": -0.7675182504775874
+        },
+        "start": {
+          "fer_joint1": -0.25707414746284485,
+          "fer_joint2": -0.1386302262544632,
+          "fer_joint3": 0.2728331983089447,
+          "fer_joint4": -2.0263752937316895,
+          "fer_joint5": 0.039210859686136246,
+          "fer_joint6": 2.3938348293304443,
+          "fer_joint7": -0.7795678377151489
+        }
+      },
+      {
+        "step": 11211,
+        "joints": {
+          "fer_joint1": 0.40009017669260016,
+          "fer_joint2": -1.2094472557632847,
+          "fer_joint3": -0.003235534510427012,
+          "fer_joint4": -1.9764019930434875,
+          "fer_joint5": -0.20106515557517077,
+          "fer_joint6": 1.2426249110285301,
+          "fer_joint7": -0.49431708959915643
+        },
+        "start": {
+          "fer_joint1": -0.18700812757015228,
+          "fer_joint2": -0.12649768590927124,
+          "fer_joint3": 0.2011294662952423,
+          "fer_joint4": -1.771356463432312,
+          "fer_joint5": 0.01974359154701233,
+          "fer_joint6": 2.153019666671753,
+          "fer_joint7": -0.7687399983406067
+        }
+      },
+      {
+        "step": 19366,
+        "joints": {
+          "fer_joint1": 0.30393697094409705,
+          "fer_joint2": 0.021245214727997383,
+          "fer_joint3": -0.11608767655946511,
+          "fer_joint4": -1.570337842209468,
+          "fer_joint5": -0.09487398467401123,
+          "fer_joint6": 2.084464592623411,
+          "fer_joint7": -0.5764918872912493
+        },
+        "start": {
+          "fer_joint1": 0.40010130405426025,
+          "fer_joint2": -1.2144405841827393,
+          "fer_joint3": -0.0033260530326515436,
+          "fer_joint4": -1.9815112352371216,
+          "fer_joint5": -0.20104937255382538,
+          "fer_joint6": 1.2424513101577759,
+          "fer_joint7": -0.4945247173309326
+        }
+      },
+      {
+        "step": 19455,
+        "joints": {
+          "fer_joint1": 0.2918786566037567,
+          "fer_joint2": 0.0023532169769379207,
+          "fer_joint3": -0.1071038390382751,
+          "fer_joint4": -1.810215059087352,
+          "fer_joint5": -0.11197670011866565,
+          "fer_joint6": 2.3047110359053185,
+          "fer_joint7": -0.5518332290624083
+        },
+        "start": {
+          "fer_joint1": 0.30383801460266113,
+          "fer_joint2": 0.026711588725447655,
+          "fer_joint3": -0.11602745950222015,
+          "fer_joint4": -1.584370732307434,
+          "fer_joint5": -0.09516321122646332,
+          "fer_joint6": 2.077141284942627,
+          "fer_joint7": -0.5759313702583313
+        }
+      },
+      {
+        "step": 19476,
+        "joints": {
+          "fer_joint1": 0.28482706366980504,
+          "fer_joint2": 0.015604882569714039,
+          "fer_joint3": -0.10253550054203917,
+          "fer_joint4": -1.8788696194247907,
+          "fer_joint5": -0.11705630621656818,
+          "fer_joint6": 2.3802681100531817,
+          "fer_joint7": -0.5431712641097395
+        },
+        "start": {
+          "fer_joint1": 0.29280856251716614,
+          "fer_joint2": 0.02027300000190735,
+          "fer_joint3": -0.10879842191934586,
+          "fer_joint4": -1.7955844402313232,
+          "fer_joint5": -0.1091545820236206,
+          "fer_joint6": 2.2786498069763184,
+          "fer_joint7": -0.5546516180038452
+        }
+      },
+      {
+        "step": 19499,
+        "joints": {
+          "fer_joint1": 0.2911885537982603,
+          "fer_joint2": 0.0069207698137226485,
+          "fer_joint3": -0.10420948849959791,
+          "fer_joint4": -1.8242997379325465,
+          "fer_joint5": -0.11381678910011157,
+          "fer_joint6": 2.277561273136189,
+          "fer_joint7": -0.5492499888098218,
+          "fer_finger_joint1": 0.011,
+          "fer_finger_joint2": 0.011
+        },
+        "start": {
+          "fer_joint1": 0.2898373305797577,
+          "fer_joint2": 0.037071552127599716,
+          "fer_joint3": -0.10753943026065826,
+          "fer_joint4": -1.8339488506317139,
+          "fer_joint5": -0.11076723784208298,
+          "fer_joint6": 2.311936140060425,
+          "fer_joint7": -0.5510703921318054,
+          "fer_finger_joint1": 0.005188593175262213,
+          "fer_finger_joint2": 0.0052617690525949
+        }
+      },
+      {
+        "step": 19520,
+        "joints": {
+          "fer_joint1": 0.2917063978526613,
+          "fer_joint2": -0.031499875504539636,
+          "fer_joint3": -0.09761945618157937,
+          "fer_joint4": -1.8087597131006166,
+          "fer_joint5": -0.11720920759356908,
+          "fer_joint6": 2.2236881936142447,
+          "fer_joint7": -0.5471292206386621,
+          "fer_finger_joint1": 0.016,
+          "fer_finger_joint2": 0.016
+        },
+        "start": {
+          "fer_joint1": 0.2908945679664612,
+          "fer_joint2": 0.022310560569167137,
+          "fer_joint3": -0.10498551279306412,
+          "fer_joint4": -1.8336559534072876,
+          "fer_joint5": -0.11286553740501404,
+          "fer_joint6": 2.2806007862091064,
+          "fer_joint7": -0.5494473576545715,
+          "fer_finger_joint1": 0.01100342720746994,
+          "fer_finger_joint2": 0.011007708497345448
+        }
+      },
+      {
+        "step": 19544,
+        "joints": {
+          "fer_joint1": 0.2783496139142358,
+          "fer_joint2": 0.01885889590281883,
+          "fer_joint3": -0.09025785488626611,
+          "fer_joint4": -1.5788316224278105,
+          "fer_joint5": -0.09647544140029364,
+          "fer_joint6": 2.0975736418119197,
+          "fer_joint7": -0.5755198165910087
+        },
+        "start": {
+          "fer_joint1": 0.29179441928863525,
+          "fer_joint2": -0.017780307680368423,
+          "fer_joint3": -0.09840977936983109,
+          "fer_joint4": -1.8179597854614258,
+          "fer_joint5": -0.11645565927028656,
+          "fer_joint6": 2.2259361743927,
+          "fer_joint7": -0.5472446084022522
+        }
+      },
+      {
+        "step": 19564,
+        "joints": {
+          "fer_finger_joint1": 0.0375,
+          "fer_finger_joint2": 0.0375
+        },
+        "start": {
+          "fer_finger_joint1": 0.016001498326659203,
+          "fer_finger_joint2": 0.016001921147108078
+        }
+      },
+      {
+        "step": 19646,
+        "joints": {
+          "fer_joint1": 0,
+          "fer_joint2": -0.785398,
+          "fer_joint3": 0,
+          "fer_joint4": -2.356194,
+          "fer_joint5": 0,
+          "fer_joint6": 1.570796,
+          "fer_joint7": 0.785398
+        },
+        "start": {
+          "fer_joint1": 0.2781211733818054,
+          "fer_joint2": 0.031612295657396317,
+          "fer_joint3": -0.09081242978572845,
+          "fer_joint4": -1.5873281955718994,
+          "fer_joint5": -0.09600571542978287,
+          "fer_joint6": 2.0966947078704834,
+          "fer_joint7": -0.5755099654197693
+        }
+      }
+    ]
+  },
+  "reservations": [
+    {
+      "step": 431,
+      "itinerary": [
+        [
+          "husky_table1"
+        ],
+        []
+      ]
+    },
+    {
+      "step": 519,
+      "itinerary": [
+        [
+          "husky_table1"
+        ],
+        [
+          "jackal_direct"
+        ]
+      ]
+    },
+    {
+      "step": 4239,
+      "itinerary": [
+        [
+          "husky_table2"
+        ],
+        [
+          "jackal_direct"
+        ]
+      ]
+    },
+    {
+      "step": 7163,
+      "itinerary": [
+        [
+          "husky_table1"
+        ],
+        [
+          "jackal_direct"
+        ]
+      ]
+    },
+    {
+      "step": 11299,
+      "itinerary": [
+        [
+          "husky_final"
+        ],
+        []
+      ]
+    },
+    {
+      "step": 12919,
+      "itinerary": [
+        [
+          "husky_final"
+        ],
+        [
+          "jackal_final"
+        ]
+      ]
+    },
+    {
+      "step": 19391,
+      "itinerary": [
+        [],
+        [
+          "jackal_final"
+        ]
+      ]
+    }
+  ]
+}

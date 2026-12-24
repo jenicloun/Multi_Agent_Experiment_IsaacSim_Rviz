@@ -1,0 +1,43 @@
+model: jackal_j100
+laser_in_base:
+- - 1.0
+  - 0.0
+  - 0.0
+  - 0.12
+- - 0.0
+  - 1.0
+  - 0.0
+  - 0.0
+- - 0.0
+  - 0.0
+  - 1.0
+  - 0.2314
+- - 0.0
+  - 0.0
+  - 0.0
+  - 1.0
+wheel_joints:
+- front_left_wheel_joint
+- front_right_wheel_joint
+- rear_left_wheel_joint
+- rear_right_wheel_joint
+wheel_radius_m: 0.098
+track_m: 0.37559
+body_bounds_m:
+- - -0.25531886175313245
+  - -0.21500003337860107
+  - -0.06533081456138824
+- - 0.2552989423274994
+  - 0.21502368681842488
+  - 0.2540066313147545
+footprint:
+- - 0.26
+  - 0.22
+- - 0.26
+  - -0.22
+- - -0.26
+  - -0.22
+- - -0.26
+  - 0.22
+linear_limit_m_s: 0.2
+angular_limit_rad_s: 0.65

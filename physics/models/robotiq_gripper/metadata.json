@@ -1,0 +1,225 @@
+{
+  "source": "Robotiq 2F-85 (Isaac Sim 6.0.1)",
+  "joints": {
+    "finger_joint": [
+      0.0,
+      -0.03060000017285347,
+      0.054659999907016754
+    ],
+    "right_outer_knuckle_joint": [
+      0.0,
+      0.03060000017285347,
+      0.054659999907016754
+    ],
+    "right_inner_finger_joint": [
+      0.0,
+      0.06775999814271927,
+      0.09809000045061111
+    ],
+    "right_inner_finger_knuckle_joint": [
+      0.0,
+      0.04986000061035156,
+      0.10459999740123749
+    ],
+    "left_inner_finger_knuckle_joint": [
+      0.0,
+      -0.04986000061035156,
+      0.10459999740123749
+    ],
+    "left_inner_finger_joint": [
+      0.0,
+      -0.06775999814271927,
+      0.09809000045061111
+    ]
+  },
+  "meshes": {
+    "base_link": {
+      "bounds": [
+        [
+          -0.03750000149011612,
+          -0.042443349957466125,
+          -0.003356433939188719
+        ],
+        [
+          0.03750000149011612,
+          0.042443353682756424,
+          0.09000010788440704
+        ]
+      ],
+      "triangles": 62230,
+      "prim": "/Robotiq_2F_85/base_link/visuals/Defeatured_2F_85_PAD_OPEN_basestep_01/Defeatured_2F_85_PAD_OPEN_basestep/Defeatured_2F_85_PAD_OPEN_basestep"
+    },
+    "left_outer_knuckle": {
+      "bounds": [
+        [
+          -0.008249999955296516,
+          -0.06801494210958481,
+          0.04437371343374252
+        ],
+        [
+          0.008249999955296516,
+          -0.023032475262880325,
+          0.06453051418066025
+        ]
+      ],
+      "triangles": 1516,
+      "prim": "/Robotiq_2F_85/left_outer_knuckle/visuals/Defeatured_2F_85_PAD_OPEN_Finger1step_01/Defeatured_2F_85_PAD_OPEN_Finger1step/Defeatured_2F_85_PAD_OPEN_Finger1step"
+    },
+    "left_outer_finger": {
+      "bounds": [
+        [
+          -0.01360000018030405,
+          -0.07724162936210632,
+          0.044057540595531464
+        ],
+        [
+          0.01360000018030405,
+          -0.04765946790575981,
+          0.10338588804006577
+        ]
+      ],
+      "triangles": 4340,
+      "prim": "/Robotiq_2F_85/left_outer_finger/visuals/Defeatured_2F_85_PAD_OPEN_finger2step_01/Defeatured_2F_85_PAD_OPEN_finger2step/Defeatured_2F_85_PAD_OPEN_finger2step"
+    },
+    "left_inner_finger": {
+      "bounds": [
+        [
+          -0.013500000350177288,
+          -0.07480880618095398,
+          0.09144018590450287
+        ],
+        [
+          0.013500000350177288,
+          -0.04490762576460838,
+          0.11942079663276672
+        ]
+      ],
+      "triangles": 2590,
+      "prim": "/Robotiq_2F_85/left_inner_finger/visuals/Defeatured_2F_85_PAD_OPEN_finger4step_01/Defeatured_2F_85_PAD_OPEN_finger4step/Defeatured_2F_85_PAD_OPEN_finger4step"
+    },
+    "left_pad": {
+      "bounds": [
+        [
+          -0.010999999940395355,
+          -0.06270762532949448,
+          0.11041999608278275
+        ],
+        [
+          0.010999999940395355,
+          -0.043548423796892166,
+          0.14842018485069275
+        ]
+      ],
+      "triangles": 742,
+      "prim": "/Robotiq_2F_85/left_inner_finger/visuals/Defeatured_2F_85_PAD_OPEN_fingertipsstep_01/Defeatured_2F_85_PAD_OPEN_fingertipsstep/Defeatured_2F_85_PAD_OPEN_fingertipsstep"
+    },
+    "left_inner_knuckle": {
+      "bounds": [
+        [
+          -0.017500000074505806,
+          -0.05690775811672211,
+          0.05542846769094467
+        ],
+        [
+          0.017500000074505806,
+          -0.006708467844873667,
+          0.10991185903549194
+        ]
+      ],
+      "triangles": 2690,
+      "prim": "/Robotiq_2F_85/left_inner_knuckle/visuals/Defeatured_2F_85_PAD_OPEN_finger3step_01/Defeatured_2F_85_PAD_OPEN_finger3step/Defeatured_2F_85_PAD_OPEN_finger3step"
+    },
+    "right_outer_knuckle": {
+      "bounds": [
+        [
+          -0.008249999955296516,
+          0.023032475262880325,
+          0.04437371343374252
+        ],
+        [
+          0.008249999955296516,
+          0.06801494210958481,
+          0.06453051418066025
+        ]
+      ],
+      "triangles": 1516,
+      "prim": "/Robotiq_2F_85/right_outer_knuckle/visuals/Defeatured_2F_85_PAD_OPEN_Finger1step_01/Defeatured_2F_85_PAD_OPEN_Finger1step/Defeatured_2F_85_PAD_OPEN_Finger1step"
+    },
+    "right_outer_finger": {
+      "bounds": [
+        [
+          -0.01360000018030405,
+          0.04765946790575981,
+          0.044057540595531464
+        ],
+        [
+          0.01360000018030405,
+          0.07724162936210632,
+          0.10338588804006577
+        ]
+      ],
+      "triangles": 4340,
+      "prim": "/Robotiq_2F_85/right_outer_finger/visuals/Defeatured_2F_85_PAD_OPEN_finger2step_01/Defeatured_2F_85_PAD_OPEN_finger2step/Defeatured_2F_85_PAD_OPEN_finger2step"
+    },
+    "right_inner_finger": {
+      "bounds": [
+        [
+          -0.013500000350177288,
+          0.04490762576460838,
+          0.09144018590450287
+        ],
+        [
+          0.013500000350177288,
+          0.07480880618095398,
+          0.11942079663276672
+        ]
+      ],
+      "triangles": 2590,
+      "prim": "/Robotiq_2F_85/right_inner_finger/visuals/Defeatured_2F_85_PAD_OPEN_finger4step_01/Defeatured_2F_85_PAD_OPEN_finger4step/Defeatured_2F_85_PAD_OPEN_finger4step"
+    },
+    "right_pad": {
+      "bounds": [
+        [
+          -0.010999999940395355,
+          0.043548423796892166,
+          0.11041999608278275
+        ],
+        [
+          0.010999999940395355,
+          0.06270762532949448,
+          0.14842018485069275
+        ]
+      ],
+      "triangles": 742,
+      "prim": "/Robotiq_2F_85/right_inner_finger/visuals/Defeatured_2F_85_PAD_OPEN_fingertipsstep_01/Defeatured_2F_85_PAD_OPEN_fingertipsstep/Defeatured_2F_85_PAD_OPEN_fingertipsstep"
+    },
+    "right_inner_knuckle": {
+      "bounds": [
+        [
+          -0.017500000074505806,
+          0.006708467844873667,
+          0.05542846769094467
+        ],
+        [
+          0.017500000074505806,
+          0.05690775811672211,
+          0.10991185903549194
+        ]
+      ],
+      "triangles": 2690,
+      "prim": "/Robotiq_2F_85/right_inner_knuckle/visuals/Defeatured_2F_85_PAD_OPEN_finger3step_01/Defeatured_2F_85_PAD_OPEN_finger3step/Defeatured_2F_85_PAD_OPEN_finger3step"
+    }
+  },
+  "sha256": {
+    "Robotiq_2F_85.usda": "0d7c486ba7b50d52a42fb0f2e7e5d670c96cba8d023aaa2c4d297decf897e4a4",
+    "payloads/Physics/None.usda": "0970f19ce089677c9489067ceb5895c48b1ef0bebcc496a1422f837bb0bef458",
+    "payloads/Physics/Physics.usda": "ab91b97a73bf3468e5a60f9bca77e825ca0707e5809cb5d742eb34d6239050a0",
+    "payloads/Physics/Physx_Loop.usda": "86a273db96109c19c6d2bdc74df5e2850f9e532cfe9ef41cf71d3bb299259438",
+    "payloads/Physics/Physx_Mimic.usda": "b7bb9741f1a9fe36df301f284abd7b8341ab5bf46ffbffbc3d654561c62ad9c6",
+    "payloads/base.usda": "dde9c06d339b3afa365edd19ab1566b3fa00b161ad56207c9d0a5363f677d3b6",
+    "payloads/geometries.usd": "9ddf85096d5b9a02d36b21bb2b849e99546ae15c181349f6af91a9995a99717a",
+    "payloads/instances.usda": "3bc178836fac2b08e88694dcdaf3b59faca04ed668130693ea7f8d96d80e8c0c",
+    "payloads/materials.usda": "ff3e3959dd61ca8814a305c77e97af994cd9fe3fee85e1b394fcb89367a8b9ad",
+    "payloads/robot.usda": "91ec4acc9f040120e52d50bb91c503d3a5e4e7407ed7d834a91a35b590607ed2"
+  }
+}

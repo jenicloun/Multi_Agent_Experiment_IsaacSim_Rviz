@@ -1,0 +1,825 @@
+#usda 1.0
+(
+    defaultPrim = "World"
+    metersPerUnit = 1
+    upAxis = "Z"
+)
+
+def Xform "World"
+{
+    def DomeLight "Sky"
+    {
+        float inputs:intensity = 650
+    }
+
+    def "Looks"
+    {
+        def Material "stop_wall"
+        {
+            token outputs:surface.connect = </World/Looks/stop_wall/Surface.outputs:surface>
+
+            def Shader "Surface"
+            {
+                uniform token info:id = "UsdPreviewSurface"
+                color3f inputs:diffuseColor = (0.55, 0.34, 0.2)
+                float inputs:roughness = 0.8
+                token outputs:surface
+            }
+        }
+
+        def Material "floor"
+        {
+            token outputs:surface.connect = </World/Looks/floor/Surface.outputs:surface>
+
+            def Shader "Surface"
+            {
+                uniform token info:id = "UsdPreviewSurface"
+                color3f inputs:diffuseColor = (0.67, 0.67, 0.65)
+                float inputs:roughness = 0.8
+                token outputs:surface
+            }
+        }
+
+        def Material "gray"
+        {
+            token outputs:surface.connect = </World/Looks/gray/Surface.outputs:surface>
+
+            def Shader "Surface"
+            {
+                uniform token info:id = "UsdPreviewSurface"
+                color3f inputs:diffuseColor = (0.47, 0.46, 0.43)
+                float inputs:roughness = 0.8
+                token outputs:surface
+            }
+        }
+
+        def Material "white"
+        {
+            token outputs:surface.connect = </World/Looks/white/Surface.outputs:surface>
+
+            def Shader "Surface"
+            {
+                uniform token info:id = "UsdPreviewSurface"
+                color3f inputs:diffuseColor = (0.9, 0.89, 0.86)
+                float inputs:roughness = 0.8
+                token outputs:surface
+            }
+        }
+
+        def Material "blue"
+        {
+            token outputs:surface.connect = </World/Looks/blue/Surface.outputs:surface>
+
+            def Shader "Surface"
+            {
+                uniform token info:id = "UsdPreviewSurface"
+                color3f inputs:diffuseColor = (0.035, 0.16, 0.37)
+                float inputs:roughness = 0.8
+                token outputs:surface
+            }
+        }
+
+        def Material "metal"
+        {
+            token outputs:surface.connect = </World/Looks/metal/Surface.outputs:surface>
+
+            def Shader "Surface"
+            {
+                uniform token info:id = "UsdPreviewSurface"
+                color3f inputs:diffuseColor = (0.67, 0.67, 0.62)
+                float inputs:roughness = 0.8
+                token outputs:surface
+            }
+        }
+
+        def Material "cream"
+        {
+            token outputs:surface.connect = </World/Looks/cream/Surface.outputs:surface>
+
+            def Shader "Surface"
+            {
+                uniform token info:id = "UsdPreviewSurface"
+                color3f inputs:diffuseColor = (0.83, 0.82, 0.75)
+                float inputs:roughness = 0.8
+                token outputs:surface
+            }
+        }
+
+        def Material "red"
+        {
+            token outputs:surface.connect = </World/Looks/red/Surface.outputs:surface>
+
+            def Shader "Surface"
+            {
+                uniform token info:id = "UsdPreviewSurface"
+                color3f inputs:diffuseColor = (0.61, 0.055, 0.035)
+                float inputs:roughness = 0.8
+                token outputs:surface
+            }
+        }
+
+        def Material "trim"
+        {
+            token outputs:surface.connect = </World/Looks/trim/Surface.outputs:surface>
+
+            def Shader "Surface"
+            {
+                uniform token info:id = "UsdPreviewSurface"
+                color3f inputs:diffuseColor = (0.14, 0.14, 0.13)
+                float inputs:roughness = 0.8
+                token outputs:surface
+            }
+        }
+
+        def Material "rod"
+        {
+            token outputs:surface.connect = </World/Looks/rod/Surface.outputs:surface>
+
+            def Shader "Surface"
+            {
+                uniform token info:id = "UsdPreviewSurface"
+                color3f inputs:diffuseColor = (0.87, 0.87, 0.84)
+                float inputs:roughness = 0.8
+                token outputs:surface
+            }
+        }
+    }
+
+    def "Corridor"
+    {
+        def Mesh "floor_0" (
+            prepend apiSchemas = ["MaterialBindingAPI", "PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+        )
+        {
+            float3[] extent = [(0, -0.11, -0.08), (0.205, 2.8624039, 0)]
+            int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+            int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+            rel material:binding = </World/Looks/floor>
+            uniform token physics:approximation = "none"
+            bool physics:collisionEnabled = 1
+            point3f[] points = [(0, -0.11, -0.08), (0.205, -0.11, -0.08), (0.205, 2.8624039, -0.08), (0, 2.86, -0.08), (0, -0.11, 0), (0.205, -0.11, 0), (0.205, 2.8624039, 0), (0, 2.86, 0)]
+            color3f[] primvars:displayColor = [(0.67, 0.67, 0.65)]
+            uniform token subdivisionScheme = "none"
+            token visibility = "inherited"
+        }
+
+        def Mesh "gray_0" (
+            prepend apiSchemas = ["MaterialBindingAPI", "PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+        )
+        {
+            float3[] extent = [(0, -0.11, 0), (0.205, 0, 2.55)]
+            int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+            int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+            rel material:binding = </World/Looks/gray>
+            uniform token physics:approximation = "none"
+            bool physics:collisionEnabled = 1
+            point3f[] points = [(0, -0.11, 0), (0.205, -0.11, 0), (0.205, 0, 0), (0, 0, 0), (0, -0.11, 2.55), (0.205, -0.11, 2.55), (0.205, 0, 2.55), (0, 0, 2.55)]
+            color3f[] primvars:displayColor = [(0.47, 0.46, 0.43)]
+            uniform token subdivisionScheme = "none"
+            token visibility = "inherited"
+        }
+
+        def Mesh "white_0" (
+            prepend apiSchemas = ["MaterialBindingAPI", "PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+        )
+        {
+            float3[] extent = [(0, 2.75, 0), (0.205, 2.8624039, 2.55)]
+            int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+            int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+            rel material:binding = </World/Looks/white>
+            uniform token physics:approximation = "none"
+            bool physics:collisionEnabled = 1
+            point3f[] points = [(0, 2.75, 0), (0.205, 2.7524037, 0), (0.205, 2.8624039, 0), (0, 2.86, 0), (0, 2.75, 2.55), (0.205, 2.7524037, 2.55), (0.205, 2.8624039, 2.55), (0, 2.86, 2.55)]
+            color3f[] primvars:displayColor = [(0.9, 0.89, 0.86)]
+            uniform token subdivisionScheme = "none"
+            token visibility = "inherited"
+        }
+
+        def Mesh "trim_0" (
+            prepend apiSchemas = ["MaterialBindingAPI", "PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+        )
+        {
+            float3[] extent = [(0, 2.742, 0.005), (0.205, 2.7524037, 0.075)]
+            int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+            int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+            rel material:binding = </World/Looks/trim>
+            uniform token physics:approximation = "none"
+            bool physics:collisionEnabled = 1
+            point3f[] points = [(0, 2.742, 0.005), (0.205, 2.7444038, 0.005), (0.205, 2.7524037, 0.005), (0, 2.75, 0.005), (0, 2.742, 0.075), (0.205, 2.7444038, 0.075), (0.205, 2.7524037, 0.075), (0, 2.75, 0.075)]
+            color3f[] primvars:displayColor = [(0.14, 0.14, 0.13)]
+            uniform token subdivisionScheme = "none"
+            token visibility = "inherited"
+        }
+
+        def Mesh "floor_1" (
+            prepend apiSchemas = ["MaterialBindingAPI", "PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+        )
+        {
+            float3[] extent = [(0.205, -0.11, -0.08), (1.148, 2.9584615, 0)]
+            int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+            int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+            rel material:binding = </World/Looks/floor>
+            uniform token physics:approximation = "none"
+            bool physics:collisionEnabled = 1
+            point3f[] points = [(0.205, -0.11, -0.08), (1.148, -0.11, -0.08), (1.148, 2.9584615, -0.08), (0.205, 2.947404, -0.08), (0.205, -0.11, 0), (1.148, -0.11, 0), (1.148, 2.9584615, 0), (0.205, 2.947404, 0)]
+            color3f[] primvars:displayColor = [(0.67, 0.67, 0.65)]
+            uniform token subdivisionScheme = "none"
+            token visibility = "inherited"
+        }
+
+        def Mesh "gray_1" (
+            prepend apiSchemas = ["MaterialBindingAPI", "PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+        )
+        {
+            float3[] extent = [(0.205, -0.11, 0), (1.148, 0, 2.55)]
+            int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+            int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+            rel material:binding = </World/Looks/gray>
+            uniform token physics:approximation = "none"
+            bool physics:collisionEnabled = 1
+            point3f[] points = [(0.205, -0.11, 0), (1.148, -0.11, 0), (1.148, 0, 0), (0.205, 0, 0), (0.205, -0.11, 2.55), (1.148, -0.11, 2.55), (1.148, 0, 2.55), (0.205, 0, 2.55)]
+            color3f[] primvars:displayColor = [(0.47, 0.46, 0.43)]
+            uniform token subdivisionScheme = "none"
+            token visibility = "inherited"
+        }
+
+        def Mesh "panel_a" (
+            prepend apiSchemas = ["MaterialBindingAPI", "PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+        )
+        {
+            float3[] extent = [(0.205, 2.8374038, 0), (1.148, 2.9584615, 2.1)]
+            int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+            int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+            rel material:binding = </World/Looks/blue>
+            uniform token physics:approximation = "none"
+            bool physics:collisionEnabled = 1
+            point3f[] points = [(0.205, 2.8374038, 0), (1.148, 2.8484616, 0), (1.148, 2.9584615, 0), (0.205, 2.947404, 0), (0.205, 2.8374038, 2.1), (1.148, 2.8484616, 2.1), (1.148, 2.9584615, 2.1), (0.205, 2.947404, 2.1)]
+            color3f[] primvars:displayColor = [(0.035, 0.16, 0.37)]
+            uniform token subdivisionScheme = "none"
+            token visibility = "inherited"
+        }
+
+        def Mesh "lintel_1" (
+            prepend apiSchemas = ["MaterialBindingAPI", "PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+        )
+        {
+            float3[] extent = [(0.205, 2.7524037, 2.1), (1.148, 2.9584615, 2.55)]
+            int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+            int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+            rel material:binding = </World/Looks/white>
+            uniform token physics:approximation = "none"
+            bool physics:collisionEnabled = 1
+            point3f[] points = [(0.205, 2.7524037, 2.1), (1.148, 2.7634616, 2.1), (1.148, 2.9584615, 2.1), (0.205, 2.947404, 2.1), (0.205, 2.7524037, 2.55), (1.148, 2.7634616, 2.55), (1.148, 2.9584615, 2.55), (0.205, 2.947404, 2.55)]
+            color3f[] primvars:displayColor = [(0.9, 0.89, 0.86)]
+            uniform token subdivisionScheme = "none"
+            token visibility = "inherited"
+        }
+
+        def Mesh "floor_2" (
+            prepend apiSchemas = ["MaterialBindingAPI", "PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+        )
+        {
+            float3[] extent = [(1.148, -0.11, -0.08), (2.132, 2.885, 0)]
+            int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+            int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+            rel material:binding = </World/Looks/floor>
+            uniform token physics:approximation = "none"
+            bool physics:collisionEnabled = 1
+            point3f[] points = [(1.148, -0.11, -0.08), (2.132, -0.11, -0.08), (2.132, 2.885, -0.08), (1.148, 2.8734615, -0.08), (1.148, -0.11, 0), (2.132, -0.11, 0), (2.132, 2.885, 0), (1.148, 2.8734615, 0)]
+            color3f[] primvars:displayColor = [(0.67, 0.67, 0.65)]
+            uniform token subdivisionScheme = "none"
+            token visibility = "inherited"
+        }
+
+        def Mesh "gray_2" (
+            prepend apiSchemas = ["MaterialBindingAPI", "PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+        )
+        {
+            float3[] extent = [(1.148, -0.11, 0), (2.132, 0, 2.55)]
+            int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+            int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+            rel material:binding = </World/Looks/gray>
+            uniform token physics:approximation = "none"
+            bool physics:collisionEnabled = 1
+            point3f[] points = [(1.148, -0.11, 0), (2.132, -0.11, 0), (2.132, 0, 0), (1.148, 0, 0), (1.148, -0.11, 2.55), (2.132, -0.11, 2.55), (2.132, 0, 2.55), (1.148, 0, 2.55)]
+            color3f[] primvars:displayColor = [(0.47, 0.46, 0.43)]
+            uniform token subdivisionScheme = "none"
+            token visibility = "inherited"
+        }
+
+        def Mesh "white_2" (
+            prepend apiSchemas = ["MaterialBindingAPI", "PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+        )
+        {
+            float3[] extent = [(1.148, 2.7634616, 0), (2.132, 2.885, 2.55)]
+            int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+            int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+            rel material:binding = </World/Looks/white>
+            uniform token physics:approximation = "none"
+            bool physics:collisionEnabled = 1
+            point3f[] points = [(1.148, 2.7634616, 0), (2.132, 2.775, 0), (2.132, 2.885, 0), (1.148, 2.8734615, 0), (1.148, 2.7634616, 2.55), (2.132, 2.775, 2.55), (2.132, 2.885, 2.55), (1.148, 2.8734615, 2.55)]
+            color3f[] primvars:displayColor = [(0.9, 0.89, 0.86)]
+            uniform token subdivisionScheme = "none"
+            token visibility = "inherited"
+        }
+
+        def Mesh "trim_2" (
+            prepend apiSchemas = ["MaterialBindingAPI", "PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+        )
+        {
+            float3[] extent = [(1.148, 2.7554615, 0.005), (2.132, 2.775, 0.075)]
+            int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+            int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+            rel material:binding = </World/Looks/trim>
+            uniform token physics:approximation = "none"
+            bool physics:collisionEnabled = 1
+            point3f[] points = [(1.148, 2.7554615, 0.005), (2.132, 2.767, 0.005), (2.132, 2.775, 0.005), (1.148, 2.7634616, 0.005), (1.148, 2.7554615, 0.075), (2.132, 2.767, 0.075), (2.132, 2.775, 0.075), (1.148, 2.7634616, 0.075)]
+            color3f[] primvars:displayColor = [(0.14, 0.14, 0.13)]
+            uniform token subdivisionScheme = "none"
+            token visibility = "inherited"
+        }
+
+        def Mesh "floor_3" (
+            prepend apiSchemas = ["MaterialBindingAPI", "PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+        )
+        {
+            float3[] extent = [(2.132, -0.11, -0.08), (4.51, 2.895, 0)]
+            int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+            int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+            rel material:binding = </World/Looks/floor>
+            uniform token physics:approximation = "none"
+            bool physics:collisionEnabled = 1
+            point3f[] points = [(2.132, -0.11, -0.08), (4.51, -0.105, -0.08), (4.51, 2.895, -0.08), (2.132, 2.885, -0.08), (2.132, -0.11, 0), (4.51, -0.105, 0), (4.51, 2.895, 0), (2.132, 2.885, 0)]
+            color3f[] primvars:displayColor = [(0.67, 0.67, 0.65)]
+            uniform token subdivisionScheme = "none"
+            token visibility = "inherited"
+        }
+
+        def Mesh "gray_3" (
+            prepend apiSchemas = ["MaterialBindingAPI", "PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+        )
+        {
+            float3[] extent = [(2.132, -0.11, 0), (4.51, 0.005, 2.55)]
+            int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+            int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+            rel material:binding = </World/Looks/gray>
+            uniform token physics:approximation = "none"
+            bool physics:collisionEnabled = 1
+            point3f[] points = [(2.132, -0.11, 0), (4.51, -0.105, 0), (4.51, 0.005, 0), (2.132, 0, 0), (2.132, -0.11, 2.55), (4.51, -0.105, 2.55), (4.51, 0.005, 2.55), (2.132, 0, 2.55)]
+            color3f[] primvars:displayColor = [(0.47, 0.46, 0.43)]
+            uniform token subdivisionScheme = "none"
+            token visibility = "inherited"
+        }
+
+        def Mesh "white_3" (
+            prepend apiSchemas = ["MaterialBindingAPI", "PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+        )
+        {
+            float3[] extent = [(2.132, 2.775, 0), (4.51, 2.895, 2.55)]
+            int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+            int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+            rel material:binding = </World/Looks/white>
+            uniform token physics:approximation = "none"
+            bool physics:collisionEnabled = 1
+            point3f[] points = [(2.132, 2.775, 0), (4.51, 2.785, 0), (4.51, 2.895, 0), (2.132, 2.885, 0), (2.132, 2.775, 2.55), (4.51, 2.785, 2.55), (4.51, 2.895, 2.55), (2.132, 2.885, 2.55)]
+            color3f[] primvars:displayColor = [(0.9, 0.89, 0.86)]
+            uniform token subdivisionScheme = "none"
+            token visibility = "inherited"
+        }
+
+        def Mesh "trim_3" (
+            prepend apiSchemas = ["MaterialBindingAPI", "PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+        )
+        {
+            float3[] extent = [(2.132, 2.767, 0.005), (4.51, 2.785, 0.075)]
+            int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+            int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+            rel material:binding = </World/Looks/trim>
+            uniform token physics:approximation = "none"
+            bool physics:collisionEnabled = 1
+            point3f[] points = [(2.132, 2.767, 0.005), (4.51, 2.777, 0.005), (4.51, 2.785, 0.005), (2.132, 2.775, 0.005), (2.132, 2.767, 0.075), (4.51, 2.777, 0.075), (4.51, 2.785, 0.075), (2.132, 2.775, 0.075)]
+            color3f[] primvars:displayColor = [(0.14, 0.14, 0.13)]
+            uniform token subdivisionScheme = "none"
+            token visibility = "inherited"
+        }
+
+        def Mesh "floor_4" (
+            prepend apiSchemas = ["MaterialBindingAPI", "PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+        )
+        {
+            float3[] extent = [(4.51, -0.105, -0.08), (4.838, 2.895, 0)]
+            int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+            int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+            rel material:binding = </World/Looks/floor>
+            uniform token physics:approximation = "none"
+            bool physics:collisionEnabled = 1
+            point3f[] points = [(4.51, -0.105, -0.08), (4.838, -0.10372727, -0.08), (4.838, 2.8868182, -0.08), (4.51, 2.895, -0.08), (4.51, -0.105, 0), (4.838, -0.10372727, 0), (4.838, 2.8868182, 0), (4.51, 2.895, 0)]
+            color3f[] primvars:displayColor = [(0.67, 0.67, 0.65)]
+            uniform token subdivisionScheme = "none"
+            token visibility = "inherited"
+        }
+
+        def Mesh "gray_4" (
+            prepend apiSchemas = ["MaterialBindingAPI", "PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+        )
+        {
+            float3[] extent = [(4.51, -0.105, 0), (4.838, 0.006272727, 2.55)]
+            int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+            int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+            rel material:binding = </World/Looks/gray>
+            uniform token physics:approximation = "none"
+            bool physics:collisionEnabled = 1
+            point3f[] points = [(4.51, -0.105, 0), (4.838, -0.10372727, 0), (4.838, 0.006272727, 0), (4.51, 0.005, 0), (4.51, -0.105, 2.55), (4.838, -0.10372727, 2.55), (4.838, 0.006272727, 2.55), (4.51, 0.005, 2.55)]
+            color3f[] primvars:displayColor = [(0.47, 0.46, 0.43)]
+            uniform token subdivisionScheme = "none"
+            token visibility = "inherited"
+        }
+
+        def Mesh "white_4" (
+            prepend apiSchemas = ["MaterialBindingAPI", "PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+        )
+        {
+            float3[] extent = [(4.51, 2.7768183, 0), (4.838, 2.895, 2.55)]
+            int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+            int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+            rel material:binding = </World/Looks/white>
+            uniform token physics:approximation = "none"
+            bool physics:collisionEnabled = 1
+            point3f[] points = [(4.51, 2.785, 0), (4.838, 2.7768183, 0), (4.838, 2.8868182, 0), (4.51, 2.895, 0), (4.51, 2.785, 2.55), (4.838, 2.7768183, 2.55), (4.838, 2.8868182, 2.55), (4.51, 2.895, 2.55)]
+            color3f[] primvars:displayColor = [(0.9, 0.89, 0.86)]
+            uniform token subdivisionScheme = "none"
+            token visibility = "inherited"
+        }
+
+        def Mesh "trim_4" (
+            prepend apiSchemas = ["MaterialBindingAPI", "PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+        )
+        {
+            float3[] extent = [(4.51, 2.7688181, 0.005), (4.838, 2.785, 0.075)]
+            int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+            int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+            rel material:binding = </World/Looks/trim>
+            uniform token physics:approximation = "none"
+            bool physics:collisionEnabled = 1
+            point3f[] points = [(4.51, 2.777, 0.005), (4.838, 2.7688181, 0.005), (4.838, 2.7768183, 0.005), (4.51, 2.785, 0.005), (4.51, 2.777, 0.075), (4.838, 2.7688181, 0.075), (4.838, 2.7768183, 0.075), (4.51, 2.785, 0.075)]
+            color3f[] primvars:displayColor = [(0.14, 0.14, 0.13)]
+            uniform token subdivisionScheme = "none"
+            token visibility = "inherited"
+        }
+
+        def Mesh "floor_5" (
+            prepend apiSchemas = ["MaterialBindingAPI", "PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+        )
+        {
+            float3[] extent = [(4.838, -0.10372727, -0.08), (5.781, 2.996818, 0)]
+            int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+            int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+            rel material:binding = </World/Looks/floor>
+            uniform token physics:approximation = "none"
+            bool physics:collisionEnabled = 1
+            point3f[] points = [(4.838, -0.10372727, -0.08), (5.781, -0.10006818, -0.08), (5.781, 2.9732955, -0.08), (4.838, 2.996818, -0.08), (4.838, -0.10372727, 0), (5.781, -0.10006818, 0), (5.781, 2.9732955, 0), (4.838, 2.996818, 0)]
+            color3f[] primvars:displayColor = [(0.67, 0.67, 0.65)]
+            uniform token subdivisionScheme = "none"
+            token visibility = "inherited"
+        }
+
+        def Mesh "gray_5" (
+            prepend apiSchemas = ["MaterialBindingAPI", "PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+        )
+        {
+            float3[] extent = [(4.838, -0.10372727, 0), (5.781, 0.009931819, 2.55)]
+            int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+            int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+            rel material:binding = </World/Looks/gray>
+            uniform token physics:approximation = "none"
+            bool physics:collisionEnabled = 1
+            point3f[] points = [(4.838, -0.10372727, 0), (5.781, -0.10006818, 0), (5.781, 0.009931819, 0), (4.838, 0.006272727, 0), (4.838, -0.10372727, 2.55), (5.781, -0.10006818, 2.55), (5.781, 0.009931819, 2.55), (4.838, 0.006272727, 2.55)]
+            color3f[] primvars:displayColor = [(0.47, 0.46, 0.43)]
+            uniform token subdivisionScheme = "none"
+            token visibility = "inherited"
+        }
+
+        def Mesh "panel_b" (
+            prepend apiSchemas = ["MaterialBindingAPI", "PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+        )
+        {
+            float3[] extent = [(4.838, 2.8632956, 0), (5.781, 2.996818, 2.1)]
+            int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+            int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+            rel material:binding = </World/Looks/blue>
+            uniform token physics:approximation = "none"
+            bool physics:collisionEnabled = 1
+            point3f[] points = [(4.838, 2.8868182, 0), (5.781, 2.8632956, 0), (5.781, 2.9732955, 0), (4.838, 2.996818, 0), (4.838, 2.8868182, 2.1), (5.781, 2.8632956, 2.1), (5.781, 2.9732955, 2.1), (4.838, 2.996818, 2.1)]
+            color3f[] primvars:displayColor = [(0.035, 0.16, 0.37)]
+            uniform token subdivisionScheme = "none"
+            token visibility = "inherited"
+        }
+
+        def Mesh "lintel_5" (
+            prepend apiSchemas = ["MaterialBindingAPI", "PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+        )
+        {
+            float3[] extent = [(4.838, 2.7532954, 2.1), (5.781, 2.996818, 2.55)]
+            int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+            int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+            rel material:binding = </World/Looks/white>
+            uniform token physics:approximation = "none"
+            bool physics:collisionEnabled = 1
+            point3f[] points = [(4.838, 2.7768183, 2.1), (5.781, 2.7532954, 2.1), (5.781, 2.9732955, 2.1), (4.838, 2.996818, 2.1), (4.838, 2.7768183, 2.55), (5.781, 2.7532954, 2.55), (5.781, 2.9732955, 2.55), (4.838, 2.996818, 2.55)]
+            color3f[] primvars:displayColor = [(0.9, 0.89, 0.86)]
+            uniform token subdivisionScheme = "none"
+            token visibility = "inherited"
+        }
+
+        def Mesh "floor_6" (
+            prepend apiSchemas = ["MaterialBindingAPI", "PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+        )
+        {
+            float3[] extent = [(5.781, -0.10006818, -0.08), (6.314, 2.8632956, 0)]
+            int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+            int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+            rel material:binding = </World/Looks/floor>
+            uniform token physics:approximation = "none"
+            bool physics:collisionEnabled = 1
+            point3f[] points = [(5.781, -0.10006818, -0.08), (6.314, -0.098, -0.08), (6.314, 2.85, -0.08), (5.781, 2.8632956, -0.08), (5.781, -0.10006818, 0), (6.314, -0.098, 0), (6.314, 2.85, 0), (5.781, 2.8632956, 0)]
+            color3f[] primvars:displayColor = [(0.67, 0.67, 0.65)]
+            uniform token subdivisionScheme = "none"
+            token visibility = "inherited"
+        }
+
+        def Mesh "gray_6" (
+            prepend apiSchemas = ["MaterialBindingAPI", "PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+        )
+        {
+            float3[] extent = [(5.781, -0.10006818, 0), (6.314, 0.012, 2.55)]
+            int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+            int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+            rel material:binding = </World/Looks/gray>
+            uniform token physics:approximation = "none"
+            bool physics:collisionEnabled = 1
+            point3f[] points = [(5.781, -0.10006818, 0), (6.314, -0.098, 0), (6.314, 0.012, 0), (5.781, 0.009931819, 0), (5.781, -0.10006818, 2.55), (6.314, -0.098, 2.55), (6.314, 0.012, 2.55), (5.781, 0.009931819, 2.55)]
+            color3f[] primvars:displayColor = [(0.47, 0.46, 0.43)]
+            uniform token subdivisionScheme = "none"
+            token visibility = "inherited"
+        }
+
+        def Mesh "white_6" (
+            prepend apiSchemas = ["MaterialBindingAPI", "PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+        )
+        {
+            float3[] extent = [(5.781, 2.74, 0), (6.314, 2.8632956, 2.55)]
+            int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+            int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+            rel material:binding = </World/Looks/white>
+            uniform token physics:approximation = "none"
+            bool physics:collisionEnabled = 1
+            point3f[] points = [(5.781, 2.7532954, 0), (6.314, 2.74, 0), (6.314, 2.85, 0), (5.781, 2.8632956, 0), (5.781, 2.7532954, 2.55), (6.314, 2.74, 2.55), (6.314, 2.85, 2.55), (5.781, 2.8632956, 2.55)]
+            color3f[] primvars:displayColor = [(0.9, 0.89, 0.86)]
+            uniform token subdivisionScheme = "none"
+            token visibility = "inherited"
+        }
+
+        def Mesh "trim_6" (
+            prepend apiSchemas = ["MaterialBindingAPI", "PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+        )
+        {
+            float3[] extent = [(5.781, 2.732, 0.005), (6.314, 2.7532954, 0.075)]
+            int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+            int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+            rel material:binding = </World/Looks/trim>
+            uniform token physics:approximation = "none"
+            bool physics:collisionEnabled = 1
+            point3f[] points = [(5.781, 2.7452955, 0.005), (6.314, 2.732, 0.005), (6.314, 2.74, 0.005), (5.781, 2.7532954, 0.005), (5.781, 2.7452955, 0.075), (6.314, 2.732, 0.075), (6.314, 2.74, 0.075), (5.781, 2.7532954, 0.075)]
+            color3f[] primvars:displayColor = [(0.14, 0.14, 0.13)]
+            uniform token subdivisionScheme = "none"
+            token visibility = "inherited"
+        }
+
+        def Mesh "floor_7" (
+            prepend apiSchemas = ["MaterialBindingAPI", "PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+        )
+        {
+            float3[] extent = [(6.314, -0.098, -0.08), (8.2, 2.85, 0)]
+            int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+            int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+            rel material:binding = </World/Looks/floor>
+            uniform token physics:approximation = "none"
+            bool physics:collisionEnabled = 1
+            point3f[] points = [(6.314, -0.098, -0.08), (8.2, -0.085, -0.08), (8.2, 2.785, -0.08), (6.314, 2.85, -0.08), (6.314, -0.098, 0), (8.2, -0.085, 0), (8.2, 2.785, 0), (6.314, 2.85, 0)]
+            color3f[] primvars:displayColor = [(0.67, 0.67, 0.65)]
+            uniform token subdivisionScheme = "none"
+            token visibility = "inherited"
+        }
+
+        def Mesh "gray_7" (
+            prepend apiSchemas = ["MaterialBindingAPI", "PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+        )
+        {
+            float3[] extent = [(6.314, -0.098, 0), (8.2, 0.025, 2.55)]
+            int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+            int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+            rel material:binding = </World/Looks/gray>
+            uniform token physics:approximation = "none"
+            bool physics:collisionEnabled = 1
+            point3f[] points = [(6.314, -0.098, 0), (8.2, -0.085, 0), (8.2, 0.025, 0), (6.314, 0.012, 0), (6.314, -0.098, 2.55), (8.2, -0.085, 2.55), (8.2, 0.025, 2.55), (6.314, 0.012, 2.55)]
+            color3f[] primvars:displayColor = [(0.47, 0.46, 0.43)]
+            uniform token subdivisionScheme = "none"
+            token visibility = "inherited"
+        }
+
+        def Mesh "white_7" (
+            prepend apiSchemas = ["MaterialBindingAPI", "PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+        )
+        {
+            float3[] extent = [(6.314, 2.675, 0), (8.2, 2.85, 2.55)]
+            int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+            int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+            rel material:binding = </World/Looks/white>
+            uniform token physics:approximation = "none"
+            bool physics:collisionEnabled = 1
+            point3f[] points = [(6.314, 2.74, 0), (8.2, 2.675, 0), (8.2, 2.785, 0), (6.314, 2.85, 0), (6.314, 2.74, 2.55), (8.2, 2.675, 2.55), (8.2, 2.785, 2.55), (6.314, 2.85, 2.55)]
+            color3f[] primvars:displayColor = [(0.9, 0.89, 0.86)]
+            uniform token subdivisionScheme = "none"
+            token visibility = "inherited"
+        }
+
+        def Mesh "trim_7" (
+            prepend apiSchemas = ["MaterialBindingAPI", "PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+        )
+        {
+            float3[] extent = [(6.314, 2.667, 0.005), (8.2, 2.74, 0.075)]
+            int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+            int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+            rel material:binding = </World/Looks/trim>
+            uniform token physics:approximation = "none"
+            bool physics:collisionEnabled = 1
+            point3f[] points = [(6.314, 2.732, 0.005), (8.2, 2.667, 0.005), (8.2, 2.675, 0.005), (6.314, 2.74, 0.005), (6.314, 2.732, 0.075), (8.2, 2.667, 0.075), (8.2, 2.675, 0.075), (6.314, 2.74, 0.075)]
+            color3f[] primvars:displayColor = [(0.14, 0.14, 0.13)]
+            uniform token subdivisionScheme = "none"
+            token visibility = "inherited"
+        }
+
+        def Mesh "panel_a_start" (
+            prepend apiSchemas = ["MaterialBindingAPI", "PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+        )
+        {
+            float3[] extent = [(0.205, 2.7344038, 0), (0.24, 2.8378143, 2.1)]
+            int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+            int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+            rel material:binding = </World/Looks/blue>
+            uniform token physics:approximation = "none"
+            bool physics:collisionEnabled = 1
+            point3f[] points = [(0.205, 2.7344038, 0), (0.24, 2.7348142, 0), (0.24, 2.8378143, 0), (0.205, 2.8374038, 0), (0.205, 2.7344038, 2.1), (0.24, 2.7348142, 2.1), (0.24, 2.8378143, 2.1), (0.205, 2.8374038, 2.1)]
+            color3f[] primvars:displayColor = [(0.035, 0.16, 0.37)]
+            uniform token subdivisionScheme = "none"
+            token visibility = "inherited"
+        }
+
+        def Mesh "panel_a_end" (
+            prepend apiSchemas = ["MaterialBindingAPI", "PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+        )
+        {
+            float3[] extent = [(1.113, 2.7450511, 0), (1.148, 2.8484616, 2.1)]
+            int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+            int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+            rel material:binding = </World/Looks/blue>
+            uniform token physics:approximation = "none"
+            bool physics:collisionEnabled = 1
+            point3f[] points = [(1.113, 2.7450511, 0), (1.148, 2.7454615, 0), (1.148, 2.8484616, 0), (1.113, 2.848051, 0), (1.113, 2.7450511, 2.1), (1.148, 2.7454615, 2.1), (1.148, 2.8484616, 2.1), (1.113, 2.848051, 2.1)]
+            color3f[] primvars:displayColor = [(0.035, 0.16, 0.37)]
+            uniform token subdivisionScheme = "none"
+            token visibility = "inherited"
+        }
+
+        def Mesh "panel_b_start" (
+            prepend apiSchemas = ["MaterialBindingAPI", "PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+        )
+        {
+            float3[] extent = [(4.838, 2.757945, 0), (4.873, 2.8868182, 2.1)]
+            int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+            int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+            rel material:binding = </World/Looks/blue>
+            uniform token physics:approximation = "none"
+            bool physics:collisionEnabled = 1
+            point3f[] points = [(4.838, 2.7588181, 0), (4.873, 2.757945, 0), (4.873, 2.885945, 0), (4.838, 2.8868182, 0), (4.838, 2.7588181, 2.1), (4.873, 2.757945, 2.1), (4.873, 2.885945, 2.1), (4.838, 2.8868182, 2.1)]
+            color3f[] primvars:displayColor = [(0.035, 0.16, 0.37)]
+            uniform token subdivisionScheme = "none"
+            token visibility = "inherited"
+        }
+
+        def Mesh "panel_b_end" (
+            prepend apiSchemas = ["MaterialBindingAPI", "PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+        )
+        {
+            float3[] extent = [(5.746, 2.7352955, 0), (5.781, 2.8641684, 2.1)]
+            int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+            int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+            rel material:binding = </World/Looks/blue>
+            uniform token physics:approximation = "none"
+            bool physics:collisionEnabled = 1
+            point3f[] points = [(5.746, 2.7361686, 0), (5.781, 2.7352955, 0), (5.781, 2.8632956, 0), (5.746, 2.8641684, 0), (5.746, 2.7361686, 2.1), (5.781, 2.7352955, 2.1), (5.781, 2.8632956, 2.1), (5.746, 2.8641684, 2.1)]
+            color3f[] primvars:displayColor = [(0.035, 0.16, 0.37)]
+            uniform token subdivisionScheme = "none"
+            token visibility = "inherited"
+        }
+
+        def Mesh "fixture_a" (
+            prepend apiSchemas = ["MaterialBindingAPI", "PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+        )
+        {
+            float3[] extent = [(0.615, 0, 0.34), (1.3448, 0.026, 1.36)]
+            int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+            int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+            rel material:binding = </World/Looks/metal>
+            uniform token physics:approximation = "none"
+            bool physics:collisionEnabled = 1
+            point3f[] points = [(0.615, 0, 0.34), (1.3448, 0, 0.34), (1.3448, 0.026, 0.34), (0.615, 0.026, 0.34), (0.615, 0, 1.36), (1.3448, 0, 1.36), (1.3448, 0.026, 1.36), (0.615, 0.026, 1.36)]
+            color3f[] primvars:displayColor = [(0.67, 0.67, 0.62)]
+            uniform token subdivisionScheme = "none"
+            token visibility = "inherited"
+        }
+
+        def Mesh "fixture_b" (
+            prepend apiSchemas = ["MaterialBindingAPI", "PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+        )
+        {
+            float3[] extent = [(3.608, 0.0031034483, 0.3), (4.182, 0.017310346, 1.93)]
+            int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+            int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+            rel material:binding = </World/Looks/cream>
+            uniform token physics:approximation = "none"
+            bool physics:collisionEnabled = 1
+            point3f[] points = [(3.608, 0.0031034483, 0.3), (4.182, 0.004310345, 0.3), (4.182, 0.017310346, 0.3), (3.608, 0.016103448, 0.3), (3.608, 0.0031034483, 1.93), (4.182, 0.004310345, 1.93), (4.182, 0.017310346, 1.93), (3.608, 0.016103448, 1.93)]
+            color3f[] primvars:displayColor = [(0.83, 0.82, 0.75)]
+            uniform token subdivisionScheme = "none"
+            token visibility = "inherited"
+        }
+
+        def Mesh "fixture_c" (
+            prepend apiSchemas = ["MaterialBindingAPI", "PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+        )
+        {
+            float3[] extent = [(6.232, 0.011681818, 0.3), (6.806, 0.028391303, 1.93)]
+            int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+            int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+            rel material:binding = </World/Looks/cream>
+            uniform token physics:approximation = "none"
+            bool physics:collisionEnabled = 1
+            point3f[] points = [(6.232, 0.011681818, 0.3), (6.806, 0.015391304, 0.3), (6.806, 0.028391303, 0.3), (6.232, 0.024681818, 0.3), (6.232, 0.011681818, 1.93), (6.806, 0.015391304, 1.93), (6.806, 0.028391303, 1.93), (6.232, 0.024681818, 1.93)]
+            color3f[] primvars:displayColor = [(0.83, 0.82, 0.75)]
+            uniform token subdivisionScheme = "none"
+            token visibility = "inherited"
+        }
+
+        def Mesh "fixture_d" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            float3[] extent = [(0.8282, 0.026, 1.16), (0.9594, 0.03, 1.26)]
+            int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+            int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+            rel material:binding = </World/Looks/red>
+            point3f[] points = [(0.8282, 0.026, 1.16), (0.9594, 0.026, 1.16), (0.9594, 0.03, 1.16), (0.8282, 0.03, 1.16), (0.8282, 0.026, 1.26), (0.9594, 0.026, 1.26), (0.9594, 0.03, 1.26), (0.8282, 0.03, 1.26)]
+            color3f[] primvars:displayColor = [(0.61, 0.055, 0.035)]
+            uniform token subdivisionScheme = "none"
+            token visibility = "inherited"
+        }
+
+        def Mesh "barrier_B02" (
+            prepend apiSchemas = ["MaterialBindingAPI", "PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+        )
+        {
+            float3[] extent = [(-0.1, -0.11, 0), (0, 2.86, 2.55)]
+            int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+            int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+            rel material:binding = </World/Looks/stop_wall>
+            uniform token physics:approximation = "none"
+            bool physics:collisionEnabled = 1
+            point3f[] points = [(-0.1, -0.11, 0), (0, -0.11, 0), (0, 2.86, 0), (-0.1, 2.86, 0), (-0.1, -0.11, 2.55), (0, -0.11, 2.55), (0, 2.86, 2.55), (-0.1, 2.86, 2.55)]
+            color3f[] primvars:displayColor = [(0.55, 0.34, 0.2)]
+            uniform token subdivisionScheme = "none"
+            token visibility = "inherited"
+        }
+
+        def Mesh "barrier_B01" (
+            prepend apiSchemas = ["MaterialBindingAPI", "PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+        )
+        {
+            float3[] extent = [(8.2, -0.085, 0), (8.3, 2.785, 2.55)]
+            int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+            int[] faceVertexIndices = [3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]
+            rel material:binding = </World/Looks/stop_wall>
+            uniform token physics:approximation = "none"
+            bool physics:collisionEnabled = 1
+            point3f[] points = [(8.2, -0.085, 0), (8.3, -0.085, 0), (8.3, 2.785, 0), (8.2, 2.785, 0), (8.2, -0.085, 2.55), (8.3, -0.085, 2.55), (8.3, 2.785, 2.55), (8.2, 2.785, 2.55)]
+            color3f[] primvars:displayColor = [(0.55, 0.34, 0.2)]
+            uniform token subdivisionScheme = "none"
+            token visibility = "inherited"
+        }
+    }
+}
+
+def PhysicsScene "PhysicsScene"
+{
+    vector3f physics:gravityDirection = (0, 0, -1)
+}

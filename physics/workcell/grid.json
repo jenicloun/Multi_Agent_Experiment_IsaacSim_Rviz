@@ -1,0 +1,34 @@
+{
+  "frame": "map",
+  "origin_xy_yaw": [
+    -0.5,
+    -0.55,
+    0.0
+  ],
+  "resolution_m": 0.05,
+  "width": 184,
+  "height": 79,
+  "origin_convention": "lower_left_outer_corner",
+  "cell_center": "origin.xy + R(origin.yaw) @ ((i+0.5,j+0.5) * resolution)",
+  "image_row": "height - 1 - j",
+  "heading_zero": "positive_grid_x",
+  "world_to_map": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "map_sha256": "16659be216c19706730deef1f9d9f0301e4926b049fc3d5b2d77793b784a94c7",
+  "map_yaml_sha256": "539e25d1bbf4235448ea8aab2c71c64585a16180aa3d1ee0572a9ecaee7c2fa6",
+  "starts": {
+    "husky_panda": [
+      87,
+      21,
+      0
+    ],
+    "jackal_piper": [
+      150,
+      23,
+      2
+    ]
+  }
+}

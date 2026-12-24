@@ -1,0 +1,2 @@
+# 시뮬레이션에 사용되는 거리 센서 설정. 실제 지지대는 robot_assembly.usdc에 포함됩니다.
+scan: {fov_deg: 270.0, intervals: 810, frequency_hz: 15, min_m: 0.05, max_m: 25.0}

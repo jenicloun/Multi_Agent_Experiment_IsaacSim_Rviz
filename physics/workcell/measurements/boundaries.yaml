@@ -1,0 +1,7 @@
+B01:
+  station: 1.0
+  collision_prim: /World/Corridor/barrier_B01
+B02:
+  station: 0.0
+  collision_prim: /World/Corridor/barrier_B02
+policy: 로봇의 주행 영역은 두 가상 차단벽 사이로 제한한다.

@@ -1,0 +1,62 @@
+{
+  "map": "corridor-v1.0.0",
+  "motion": {
+    "sha256": "4ffdfd1d9a167e5e48efb73575233db85db1085dcf7995c0e2f9672b9cc71e81",
+    "samples": 9961,
+    "duration": 715.8
+  },
+  "check": {
+    "paired_release": 127.183,
+    "locations": {
+      "camera": "box1",
+      "driver": "box1",
+      "little_box": "box1",
+      "tape_1": "box2",
+      "tape_2_a": "box2",
+      "tape_2_b": "box2",
+      "box1": "table3",
+      "box2": "table3"
+    },
+    "boxes": {
+      "box1": {
+        "carrier": "husky_panda",
+        "released": 327.43333333333334,
+        "retracted": 329.05
+      },
+      "box2": {
+        "carrier": "jackal_piper",
+        "released": 331.71666666666664,
+        "retracted": 332.18333333333334
+      }
+    },
+    "unsafe_contacts": 0,
+    "active_grips": 0,
+    "simulation_seconds": 354.48333333333335
+  },
+  "legs": [
+    {
+      "robot": "husky_panda",
+      "dock": "husky_table1"
+    },
+    {
+      "robot": "jackal_piper",
+      "dock": "jackal_direct"
+    },
+    {
+      "robot": "husky_panda",
+      "dock": "husky_table2"
+    },
+    {
+      "robot": "husky_panda",
+      "dock": "husky_table1"
+    },
+    {
+      "robot": "husky_panda",
+      "dock": "husky_final"
+    },
+    {
+      "robot": "jackal_piper",
+      "dock": "jackal_final"
+    }
+  ]
+}

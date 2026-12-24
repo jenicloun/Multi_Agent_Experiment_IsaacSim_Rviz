@@ -1,0 +1,1422 @@
+<?xml version='1.0' encoding='utf-8'?>
+<COLLADA xmlns="http://www.collada.org/2005/11/COLLADASchema" version="1.4.1">
+  <asset>
+    <created>1970-01-01T00:00:00Z</created>
+    <modified>1970-01-01T00:00:00Z</modified>
+    <unit name="meter" meter="1" />
+    <up_axis>Z_UP</up_axis>
+  </asset>
+  <library_effects>
+    <effect id="stop_wall-effect">
+      <profile_COMMON>
+        <technique sid="common">
+          <lambert>
+            <diffuse>
+              <color>0.55 0.34 0.2 1</color>
+            </diffuse>
+          </lambert>
+        </technique>
+      </profile_COMMON>
+    </effect>
+    <effect id="floor-effect">
+      <profile_COMMON>
+        <technique sid="common">
+          <lambert>
+            <diffuse>
+              <color>0.67 0.67 0.65 1</color>
+            </diffuse>
+          </lambert>
+        </technique>
+      </profile_COMMON>
+    </effect>
+    <effect id="gray-effect">
+      <profile_COMMON>
+        <technique sid="common">
+          <lambert>
+            <diffuse>
+              <color>0.47 0.46 0.43 1</color>
+            </diffuse>
+          </lambert>
+        </technique>
+      </profile_COMMON>
+    </effect>
+    <effect id="white-effect">
+      <profile_COMMON>
+        <technique sid="common">
+          <lambert>
+            <diffuse>
+              <color>0.9 0.89 0.86 1</color>
+            </diffuse>
+          </lambert>
+        </technique>
+      </profile_COMMON>
+    </effect>
+    <effect id="blue-effect">
+      <profile_COMMON>
+        <technique sid="common">
+          <lambert>
+            <diffuse>
+              <color>0.035 0.16 0.37 1</color>
+            </diffuse>
+          </lambert>
+        </technique>
+      </profile_COMMON>
+    </effect>
+    <effect id="metal-effect">
+      <profile_COMMON>
+        <technique sid="common">
+          <lambert>
+            <diffuse>
+              <color>0.67 0.67 0.62 1</color>
+            </diffuse>
+          </lambert>
+        </technique>
+      </profile_COMMON>
+    </effect>
+    <effect id="cream-effect">
+      <profile_COMMON>
+        <technique sid="common">
+          <lambert>
+            <diffuse>
+              <color>0.83 0.82 0.75 1</color>
+            </diffuse>
+          </lambert>
+        </technique>
+      </profile_COMMON>
+    </effect>
+    <effect id="red-effect">
+      <profile_COMMON>
+        <technique sid="common">
+          <lambert>
+            <diffuse>
+              <color>0.61 0.055 0.035 1</color>
+            </diffuse>
+          </lambert>
+        </technique>
+      </profile_COMMON>
+    </effect>
+    <effect id="trim-effect">
+      <profile_COMMON>
+        <technique sid="common">
+          <lambert>
+            <diffuse>
+              <color>0.14 0.14 0.13 1</color>
+            </diffuse>
+          </lambert>
+        </technique>
+      </profile_COMMON>
+    </effect>
+    <effect id="rod-effect">
+      <profile_COMMON>
+        <technique sid="common">
+          <lambert>
+            <diffuse>
+              <color>0.87 0.87 0.84 1</color>
+            </diffuse>
+          </lambert>
+        </technique>
+      </profile_COMMON>
+    </effect>
+  </library_effects>
+  <library_materials>
+    <material id="stop_wall-mat" name="stop_wall">
+      <instance_effect url="#stop_wall-effect" />
+    </material>
+    <material id="floor-mat" name="floor">
+      <instance_effect url="#floor-effect" />
+    </material>
+    <material id="gray-mat" name="gray">
+      <instance_effect url="#gray-effect" />
+    </material>
+    <material id="white-mat" name="white">
+      <instance_effect url="#white-effect" />
+    </material>
+    <material id="blue-mat" name="blue">
+      <instance_effect url="#blue-effect" />
+    </material>
+    <material id="metal-mat" name="metal">
+      <instance_effect url="#metal-effect" />
+    </material>
+    <material id="cream-mat" name="cream">
+      <instance_effect url="#cream-effect" />
+    </material>
+    <material id="red-mat" name="red">
+      <instance_effect url="#red-effect" />
+    </material>
+    <material id="trim-mat" name="trim">
+      <instance_effect url="#trim-effect" />
+    </material>
+    <material id="rod-mat" name="rod">
+      <instance_effect url="#rod-effect" />
+    </material>
+  </library_materials>
+  <library_geometries>
+    <geometry id="floor_0" name="floor_0">
+      <mesh>
+        <source id="floor_0-pos">
+          <float_array id="floor_0-arr" count="24">0 -0.11 -0.08 0.205 -0.11 -0.08 0.205 2.86240385 -0.08 0 2.86 -0.08 0 -0.11 0 0.205 -0.11 0 0.205 2.86240385 0 0 2.86 0</float_array>
+          <technique_common>
+            <accessor source="#floor_0-arr" count="8" stride="3">
+              <param name="X" type="float" />
+              <param name="Y" type="float" />
+              <param name="Z" type="float" />
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="floor_0-verts">
+          <input semantic="POSITION" source="#floor_0-pos" />
+        </vertices>
+        <triangles count="12" material="surface">
+          <input semantic="VERTEX" source="#floor_0-verts" offset="0" />
+          <p>3 2 1 3 1 0 4 5 6 4 6 7 0 1 5 0 5 4 1 2 6 1 6 5 2 3 7 2 7 6 3 0 4 3 4 7</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="gray_0" name="gray_0">
+      <mesh>
+        <source id="gray_0-pos">
+          <float_array id="gray_0-arr" count="24">0 -0.11 0 0.205 -0.11 0 0.205 0 0 0 0 0 0 -0.11 2.55 0.205 -0.11 2.55 0.205 0 2.55 0 0 2.55</float_array>
+          <technique_common>
+            <accessor source="#gray_0-arr" count="8" stride="3">
+              <param name="X" type="float" />
+              <param name="Y" type="float" />
+              <param name="Z" type="float" />
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="gray_0-verts">
+          <input semantic="POSITION" source="#gray_0-pos" />
+        </vertices>
+        <triangles count="12" material="surface">
+          <input semantic="VERTEX" source="#gray_0-verts" offset="0" />
+          <p>3 2 1 3 1 0 4 5 6 4 6 7 0 1 5 0 5 4 1 2 6 1 6 5 2 3 7 2 7 6 3 0 4 3 4 7</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="white_0" name="white_0">
+      <mesh>
+        <source id="white_0-pos">
+          <float_array id="white_0-arr" count="24">0 2.75 0 0.205 2.75240385 0 0.205 2.86240385 0 0 2.86 0 0 2.75 2.55 0.205 2.75240385 2.55 0.205 2.86240385 2.55 0 2.86 2.55</float_array>
+          <technique_common>
+            <accessor source="#white_0-arr" count="8" stride="3">
+              <param name="X" type="float" />
+              <param name="Y" type="float" />
+              <param name="Z" type="float" />
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="white_0-verts">
+          <input semantic="POSITION" source="#white_0-pos" />
+        </vertices>
+        <triangles count="12" material="surface">
+          <input semantic="VERTEX" source="#white_0-verts" offset="0" />
+          <p>3 2 1 3 1 0 4 5 6 4 6 7 0 1 5 0 5 4 1 2 6 1 6 5 2 3 7 2 7 6 3 0 4 3 4 7</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="trim_0" name="trim_0">
+      <mesh>
+        <source id="trim_0-pos">
+          <float_array id="trim_0-arr" count="24">0 2.742 0.005 0.205 2.74440385 0.005 0.205 2.75240385 0.005 0 2.75 0.005 0 2.742 0.075 0.205 2.74440385 0.075 0.205 2.75240385 0.075 0 2.75 0.075</float_array>
+          <technique_common>
+            <accessor source="#trim_0-arr" count="8" stride="3">
+              <param name="X" type="float" />
+              <param name="Y" type="float" />
+              <param name="Z" type="float" />
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="trim_0-verts">
+          <input semantic="POSITION" source="#trim_0-pos" />
+        </vertices>
+        <triangles count="12" material="surface">
+          <input semantic="VERTEX" source="#trim_0-verts" offset="0" />
+          <p>3 2 1 3 1 0 4 5 6 4 6 7 0 1 5 0 5 4 1 2 6 1 6 5 2 3 7 2 7 6 3 0 4 3 4 7</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="floor_1" name="floor_1">
+      <mesh>
+        <source id="floor_1-pos">
+          <float_array id="floor_1-arr" count="24">0.205 -0.11 -0.08 1.148 -0.11 -0.08 1.148 2.95846154 -0.08 0.205 2.94740385 -0.08 0.205 -0.11 0 1.148 -0.11 0 1.148 2.95846154 0 0.205 2.94740385 0</float_array>
+          <technique_common>
+            <accessor source="#floor_1-arr" count="8" stride="3">
+              <param name="X" type="float" />
+              <param name="Y" type="float" />
+              <param name="Z" type="float" />
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="floor_1-verts">
+          <input semantic="POSITION" source="#floor_1-pos" />
+        </vertices>
+        <triangles count="12" material="surface">
+          <input semantic="VERTEX" source="#floor_1-verts" offset="0" />
+          <p>3 2 1 3 1 0 4 5 6 4 6 7 0 1 5 0 5 4 1 2 6 1 6 5 2 3 7 2 7 6 3 0 4 3 4 7</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="gray_1" name="gray_1">
+      <mesh>
+        <source id="gray_1-pos">
+          <float_array id="gray_1-arr" count="24">0.205 -0.11 0 1.148 -0.11 0 1.148 0 0 0.205 0 0 0.205 -0.11 2.55 1.148 -0.11 2.55 1.148 0 2.55 0.205 0 2.55</float_array>
+          <technique_common>
+            <accessor source="#gray_1-arr" count="8" stride="3">
+              <param name="X" type="float" />
+              <param name="Y" type="float" />
+              <param name="Z" type="float" />
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="gray_1-verts">
+          <input semantic="POSITION" source="#gray_1-pos" />
+        </vertices>
+        <triangles count="12" material="surface">
+          <input semantic="VERTEX" source="#gray_1-verts" offset="0" />
+          <p>3 2 1 3 1 0 4 5 6 4 6 7 0 1 5 0 5 4 1 2 6 1 6 5 2 3 7 2 7 6 3 0 4 3 4 7</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="panel_a" name="panel_a">
+      <mesh>
+        <source id="panel_a-pos">
+          <float_array id="panel_a-arr" count="24">0.205 2.83740385 0 1.148 2.84846154 0 1.148 2.95846154 0 0.205 2.94740385 0 0.205 2.83740385 2.1 1.148 2.84846154 2.1 1.148 2.95846154 2.1 0.205 2.94740385 2.1</float_array>
+          <technique_common>
+            <accessor source="#panel_a-arr" count="8" stride="3">
+              <param name="X" type="float" />
+              <param name="Y" type="float" />
+              <param name="Z" type="float" />
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="panel_a-verts">
+          <input semantic="POSITION" source="#panel_a-pos" />
+        </vertices>
+        <triangles count="12" material="surface">
+          <input semantic="VERTEX" source="#panel_a-verts" offset="0" />
+          <p>3 2 1 3 1 0 4 5 6 4 6 7 0 1 5 0 5 4 1 2 6 1 6 5 2 3 7 2 7 6 3 0 4 3 4 7</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="lintel_1" name="lintel_1">
+      <mesh>
+        <source id="lintel_1-pos">
+          <float_array id="lintel_1-arr" count="24">0.205 2.75240385 2.1 1.148 2.76346154 2.1 1.148 2.95846154 2.1 0.205 2.94740385 2.1 0.205 2.75240385 2.55 1.148 2.76346154 2.55 1.148 2.95846154 2.55 0.205 2.94740385 2.55</float_array>
+          <technique_common>
+            <accessor source="#lintel_1-arr" count="8" stride="3">
+              <param name="X" type="float" />
+              <param name="Y" type="float" />
+              <param name="Z" type="float" />
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="lintel_1-verts">
+          <input semantic="POSITION" source="#lintel_1-pos" />
+        </vertices>
+        <triangles count="12" material="surface">
+          <input semantic="VERTEX" source="#lintel_1-verts" offset="0" />
+          <p>3 2 1 3 1 0 4 5 6 4 6 7 0 1 5 0 5 4 1 2 6 1 6 5 2 3 7 2 7 6 3 0 4 3 4 7</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="floor_2" name="floor_2">
+      <mesh>
+        <source id="floor_2-pos">
+          <float_array id="floor_2-arr" count="24">1.148 -0.11 -0.08 2.132 -0.11 -0.08 2.132 2.885 -0.08 1.148 2.87346154 -0.08 1.148 -0.11 0 2.132 -0.11 0 2.132 2.885 0 1.148 2.87346154 0</float_array>
+          <technique_common>
+            <accessor source="#floor_2-arr" count="8" stride="3">
+              <param name="X" type="float" />
+              <param name="Y" type="float" />
+              <param name="Z" type="float" />
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="floor_2-verts">
+          <input semantic="POSITION" source="#floor_2-pos" />
+        </vertices>
+        <triangles count="12" material="surface">
+          <input semantic="VERTEX" source="#floor_2-verts" offset="0" />
+          <p>3 2 1 3 1 0 4 5 6 4 6 7 0 1 5 0 5 4 1 2 6 1 6 5 2 3 7 2 7 6 3 0 4 3 4 7</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="gray_2" name="gray_2">
+      <mesh>
+        <source id="gray_2-pos">
+          <float_array id="gray_2-arr" count="24">1.148 -0.11 0 2.132 -0.11 0 2.132 0 0 1.148 0 0 1.148 -0.11 2.55 2.132 -0.11 2.55 2.132 0 2.55 1.148 0 2.55</float_array>
+          <technique_common>
+            <accessor source="#gray_2-arr" count="8" stride="3">
+              <param name="X" type="float" />
+              <param name="Y" type="float" />
+              <param name="Z" type="float" />
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="gray_2-verts">
+          <input semantic="POSITION" source="#gray_2-pos" />
+        </vertices>
+        <triangles count="12" material="surface">
+          <input semantic="VERTEX" source="#gray_2-verts" offset="0" />
+          <p>3 2 1 3 1 0 4 5 6 4 6 7 0 1 5 0 5 4 1 2 6 1 6 5 2 3 7 2 7 6 3 0 4 3 4 7</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="white_2" name="white_2">
+      <mesh>
+        <source id="white_2-pos">
+          <float_array id="white_2-arr" count="24">1.148 2.76346154 0 2.132 2.775 0 2.132 2.885 0 1.148 2.87346154 0 1.148 2.76346154 2.55 2.132 2.775 2.55 2.132 2.885 2.55 1.148 2.87346154 2.55</float_array>
+          <technique_common>
+            <accessor source="#white_2-arr" count="8" stride="3">
+              <param name="X" type="float" />
+              <param name="Y" type="float" />
+              <param name="Z" type="float" />
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="white_2-verts">
+          <input semantic="POSITION" source="#white_2-pos" />
+        </vertices>
+        <triangles count="12" material="surface">
+          <input semantic="VERTEX" source="#white_2-verts" offset="0" />
+          <p>3 2 1 3 1 0 4 5 6 4 6 7 0 1 5 0 5 4 1 2 6 1 6 5 2 3 7 2 7 6 3 0 4 3 4 7</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="trim_2" name="trim_2">
+      <mesh>
+        <source id="trim_2-pos">
+          <float_array id="trim_2-arr" count="24">1.148 2.75546154 0.005 2.132 2.767 0.005 2.132 2.775 0.005 1.148 2.76346154 0.005 1.148 2.75546154 0.075 2.132 2.767 0.075 2.132 2.775 0.075 1.148 2.76346154 0.075</float_array>
+          <technique_common>
+            <accessor source="#trim_2-arr" count="8" stride="3">
+              <param name="X" type="float" />
+              <param name="Y" type="float" />
+              <param name="Z" type="float" />
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="trim_2-verts">
+          <input semantic="POSITION" source="#trim_2-pos" />
+        </vertices>
+        <triangles count="12" material="surface">
+          <input semantic="VERTEX" source="#trim_2-verts" offset="0" />
+          <p>3 2 1 3 1 0 4 5 6 4 6 7 0 1 5 0 5 4 1 2 6 1 6 5 2 3 7 2 7 6 3 0 4 3 4 7</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="floor_3" name="floor_3">
+      <mesh>
+        <source id="floor_3-pos">
+          <float_array id="floor_3-arr" count="24">2.132 -0.11 -0.08 4.51 -0.105 -0.08 4.51 2.895 -0.08 2.132 2.885 -0.08 2.132 -0.11 0 4.51 -0.105 0 4.51 2.895 0 2.132 2.885 0</float_array>
+          <technique_common>
+            <accessor source="#floor_3-arr" count="8" stride="3">
+              <param name="X" type="float" />
+              <param name="Y" type="float" />
+              <param name="Z" type="float" />
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="floor_3-verts">
+          <input semantic="POSITION" source="#floor_3-pos" />
+        </vertices>
+        <triangles count="12" material="surface">
+          <input semantic="VERTEX" source="#floor_3-verts" offset="0" />
+          <p>3 2 1 3 1 0 4 5 6 4 6 7 0 1 5 0 5 4 1 2 6 1 6 5 2 3 7 2 7 6 3 0 4 3 4 7</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="gray_3" name="gray_3">
+      <mesh>
+        <source id="gray_3-pos">
+          <float_array id="gray_3-arr" count="24">2.132 -0.11 0 4.51 -0.105 0 4.51 0.005 0 2.132 0 0 2.132 -0.11 2.55 4.51 -0.105 2.55 4.51 0.005 2.55 2.132 0 2.55</float_array>
+          <technique_common>
+            <accessor source="#gray_3-arr" count="8" stride="3">
+              <param name="X" type="float" />
+              <param name="Y" type="float" />
+              <param name="Z" type="float" />
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="gray_3-verts">
+          <input semantic="POSITION" source="#gray_3-pos" />
+        </vertices>
+        <triangles count="12" material="surface">
+          <input semantic="VERTEX" source="#gray_3-verts" offset="0" />
+          <p>3 2 1 3 1 0 4 5 6 4 6 7 0 1 5 0 5 4 1 2 6 1 6 5 2 3 7 2 7 6 3 0 4 3 4 7</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="white_3" name="white_3">
+      <mesh>
+        <source id="white_3-pos">
+          <float_array id="white_3-arr" count="24">2.132 2.775 0 4.51 2.785 0 4.51 2.895 0 2.132 2.885 0 2.132 2.775 2.55 4.51 2.785 2.55 4.51 2.895 2.55 2.132 2.885 2.55</float_array>
+          <technique_common>
+            <accessor source="#white_3-arr" count="8" stride="3">
+              <param name="X" type="float" />
+              <param name="Y" type="float" />
+              <param name="Z" type="float" />
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="white_3-verts">
+          <input semantic="POSITION" source="#white_3-pos" />
+        </vertices>
+        <triangles count="12" material="surface">
+          <input semantic="VERTEX" source="#white_3-verts" offset="0" />
+          <p>3 2 1 3 1 0 4 5 6 4 6 7 0 1 5 0 5 4 1 2 6 1 6 5 2 3 7 2 7 6 3 0 4 3 4 7</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="trim_3" name="trim_3">
+      <mesh>
+        <source id="trim_3-pos">
+          <float_array id="trim_3-arr" count="24">2.132 2.767 0.005 4.51 2.777 0.005 4.51 2.785 0.005 2.132 2.775 0.005 2.132 2.767 0.075 4.51 2.777 0.075 4.51 2.785 0.075 2.132 2.775 0.075</float_array>
+          <technique_common>
+            <accessor source="#trim_3-arr" count="8" stride="3">
+              <param name="X" type="float" />
+              <param name="Y" type="float" />
+              <param name="Z" type="float" />
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="trim_3-verts">
+          <input semantic="POSITION" source="#trim_3-pos" />
+        </vertices>
+        <triangles count="12" material="surface">
+          <input semantic="VERTEX" source="#trim_3-verts" offset="0" />
+          <p>3 2 1 3 1 0 4 5 6 4 6 7 0 1 5 0 5 4 1 2 6 1 6 5 2 3 7 2 7 6 3 0 4 3 4 7</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="floor_4" name="floor_4">
+      <mesh>
+        <source id="floor_4-pos">
+          <float_array id="floor_4-arr" count="24">4.51 -0.105 -0.08 4.838 -0.103727273 -0.08 4.838 2.88681818 -0.08 4.51 2.895 -0.08 4.51 -0.105 0 4.838 -0.103727273 0 4.838 2.88681818 0 4.51 2.895 0</float_array>
+          <technique_common>
+            <accessor source="#floor_4-arr" count="8" stride="3">
+              <param name="X" type="float" />
+              <param name="Y" type="float" />
+              <param name="Z" type="float" />
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="floor_4-verts">
+          <input semantic="POSITION" source="#floor_4-pos" />
+        </vertices>
+        <triangles count="12" material="surface">
+          <input semantic="VERTEX" source="#floor_4-verts" offset="0" />
+          <p>3 2 1 3 1 0 4 5 6 4 6 7 0 1 5 0 5 4 1 2 6 1 6 5 2 3 7 2 7 6 3 0 4 3 4 7</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="gray_4" name="gray_4">
+      <mesh>
+        <source id="gray_4-pos">
+          <float_array id="gray_4-arr" count="24">4.51 -0.105 0 4.838 -0.103727273 0 4.838 0.00627272727 0 4.51 0.005 0 4.51 -0.105 2.55 4.838 -0.103727273 2.55 4.838 0.00627272727 2.55 4.51 0.005 2.55</float_array>
+          <technique_common>
+            <accessor source="#gray_4-arr" count="8" stride="3">
+              <param name="X" type="float" />
+              <param name="Y" type="float" />
+              <param name="Z" type="float" />
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="gray_4-verts">
+          <input semantic="POSITION" source="#gray_4-pos" />
+        </vertices>
+        <triangles count="12" material="surface">
+          <input semantic="VERTEX" source="#gray_4-verts" offset="0" />
+          <p>3 2 1 3 1 0 4 5 6 4 6 7 0 1 5 0 5 4 1 2 6 1 6 5 2 3 7 2 7 6 3 0 4 3 4 7</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="white_4" name="white_4">
+      <mesh>
+        <source id="white_4-pos">
+          <float_array id="white_4-arr" count="24">4.51 2.785 0 4.838 2.77681818 0 4.838 2.88681818 0 4.51 2.895 0 4.51 2.785 2.55 4.838 2.77681818 2.55 4.838 2.88681818 2.55 4.51 2.895 2.55</float_array>
+          <technique_common>
+            <accessor source="#white_4-arr" count="8" stride="3">
+              <param name="X" type="float" />
+              <param name="Y" type="float" />
+              <param name="Z" type="float" />
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="white_4-verts">
+          <input semantic="POSITION" source="#white_4-pos" />
+        </vertices>
+        <triangles count="12" material="surface">
+          <input semantic="VERTEX" source="#white_4-verts" offset="0" />
+          <p>3 2 1 3 1 0 4 5 6 4 6 7 0 1 5 0 5 4 1 2 6 1 6 5 2 3 7 2 7 6 3 0 4 3 4 7</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="trim_4" name="trim_4">
+      <mesh>
+        <source id="trim_4-pos">
+          <float_array id="trim_4-arr" count="24">4.51 2.777 0.005 4.838 2.76881818 0.005 4.838 2.77681818 0.005 4.51 2.785 0.005 4.51 2.777 0.075 4.838 2.76881818 0.075 4.838 2.77681818 0.075 4.51 2.785 0.075</float_array>
+          <technique_common>
+            <accessor source="#trim_4-arr" count="8" stride="3">
+              <param name="X" type="float" />
+              <param name="Y" type="float" />
+              <param name="Z" type="float" />
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="trim_4-verts">
+          <input semantic="POSITION" source="#trim_4-pos" />
+        </vertices>
+        <triangles count="12" material="surface">
+          <input semantic="VERTEX" source="#trim_4-verts" offset="0" />
+          <p>3 2 1 3 1 0 4 5 6 4 6 7 0 1 5 0 5 4 1 2 6 1 6 5 2 3 7 2 7 6 3 0 4 3 4 7</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="floor_5" name="floor_5">
+      <mesh>
+        <source id="floor_5-pos">
+          <float_array id="floor_5-arr" count="24">4.838 -0.103727273 -0.08 5.781 -0.100068182 -0.08 5.781 2.97329545 -0.08 4.838 2.99681818 -0.08 4.838 -0.103727273 0 5.781 -0.100068182 0 5.781 2.97329545 0 4.838 2.99681818 0</float_array>
+          <technique_common>
+            <accessor source="#floor_5-arr" count="8" stride="3">
+              <param name="X" type="float" />
+              <param name="Y" type="float" />
+              <param name="Z" type="float" />
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="floor_5-verts">
+          <input semantic="POSITION" source="#floor_5-pos" />
+        </vertices>
+        <triangles count="12" material="surface">
+          <input semantic="VERTEX" source="#floor_5-verts" offset="0" />
+          <p>3 2 1 3 1 0 4 5 6 4 6 7 0 1 5 0 5 4 1 2 6 1 6 5 2 3 7 2 7 6 3 0 4 3 4 7</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="gray_5" name="gray_5">
+      <mesh>
+        <source id="gray_5-pos">
+          <float_array id="gray_5-arr" count="24">4.838 -0.103727273 0 5.781 -0.100068182 0 5.781 0.00993181818 0 4.838 0.00627272727 0 4.838 -0.103727273 2.55 5.781 -0.100068182 2.55 5.781 0.00993181818 2.55 4.838 0.00627272727 2.55</float_array>
+          <technique_common>
+            <accessor source="#gray_5-arr" count="8" stride="3">
+              <param name="X" type="float" />
+              <param name="Y" type="float" />
+              <param name="Z" type="float" />
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="gray_5-verts">
+          <input semantic="POSITION" source="#gray_5-pos" />
+        </vertices>
+        <triangles count="12" material="surface">
+          <input semantic="VERTEX" source="#gray_5-verts" offset="0" />
+          <p>3 2 1 3 1 0 4 5 6 4 6 7 0 1 5 0 5 4 1 2 6 1 6 5 2 3 7 2 7 6 3 0 4 3 4 7</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="panel_b" name="panel_b">
+      <mesh>
+        <source id="panel_b-pos">
+          <float_array id="panel_b-arr" count="24">4.838 2.88681818 0 5.781 2.86329545 0 5.781 2.97329545 0 4.838 2.99681818 0 4.838 2.88681818 2.1 5.781 2.86329545 2.1 5.781 2.97329545 2.1 4.838 2.99681818 2.1</float_array>
+          <technique_common>
+            <accessor source="#panel_b-arr" count="8" stride="3">
+              <param name="X" type="float" />
+              <param name="Y" type="float" />
+              <param name="Z" type="float" />
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="panel_b-verts">
+          <input semantic="POSITION" source="#panel_b-pos" />
+        </vertices>
+        <triangles count="12" material="surface">
+          <input semantic="VERTEX" source="#panel_b-verts" offset="0" />
+          <p>3 2 1 3 1 0 4 5 6 4 6 7 0 1 5 0 5 4 1 2 6 1 6 5 2 3 7 2 7 6 3 0 4 3 4 7</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="lintel_5" name="lintel_5">
+      <mesh>
+        <source id="lintel_5-pos">
+          <float_array id="lintel_5-arr" count="24">4.838 2.77681818 2.1 5.781 2.75329545 2.1 5.781 2.97329545 2.1 4.838 2.99681818 2.1 4.838 2.77681818 2.55 5.781 2.75329545 2.55 5.781 2.97329545 2.55 4.838 2.99681818 2.55</float_array>
+          <technique_common>
+            <accessor source="#lintel_5-arr" count="8" stride="3">
+              <param name="X" type="float" />
+              <param name="Y" type="float" />
+              <param name="Z" type="float" />
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="lintel_5-verts">
+          <input semantic="POSITION" source="#lintel_5-pos" />
+        </vertices>
+        <triangles count="12" material="surface">
+          <input semantic="VERTEX" source="#lintel_5-verts" offset="0" />
+          <p>3 2 1 3 1 0 4 5 6 4 6 7 0 1 5 0 5 4 1 2 6 1 6 5 2 3 7 2 7 6 3 0 4 3 4 7</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="floor_6" name="floor_6">
+      <mesh>
+        <source id="floor_6-pos">
+          <float_array id="floor_6-arr" count="24">5.781 -0.100068182 -0.08 6.314 -0.098 -0.08 6.314 2.85 -0.08 5.781 2.86329545 -0.08 5.781 -0.100068182 0 6.314 -0.098 0 6.314 2.85 0 5.781 2.86329545 0</float_array>
+          <technique_common>
+            <accessor source="#floor_6-arr" count="8" stride="3">
+              <param name="X" type="float" />
+              <param name="Y" type="float" />
+              <param name="Z" type="float" />
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="floor_6-verts">
+          <input semantic="POSITION" source="#floor_6-pos" />
+        </vertices>
+        <triangles count="12" material="surface">
+          <input semantic="VERTEX" source="#floor_6-verts" offset="0" />
+          <p>3 2 1 3 1 0 4 5 6 4 6 7 0 1 5 0 5 4 1 2 6 1 6 5 2 3 7 2 7 6 3 0 4 3 4 7</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="gray_6" name="gray_6">
+      <mesh>
+        <source id="gray_6-pos">
+          <float_array id="gray_6-arr" count="24">5.781 -0.100068182 0 6.314 -0.098 0 6.314 0.012 0 5.781 0.00993181818 0 5.781 -0.100068182 2.55 6.314 -0.098 2.55 6.314 0.012 2.55 5.781 0.00993181818 2.55</float_array>
+          <technique_common>
+            <accessor source="#gray_6-arr" count="8" stride="3">
+              <param name="X" type="float" />
+              <param name="Y" type="float" />
+              <param name="Z" type="float" />
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="gray_6-verts">
+          <input semantic="POSITION" source="#gray_6-pos" />
+        </vertices>
+        <triangles count="12" material="surface">
+          <input semantic="VERTEX" source="#gray_6-verts" offset="0" />
+          <p>3 2 1 3 1 0 4 5 6 4 6 7 0 1 5 0 5 4 1 2 6 1 6 5 2 3 7 2 7 6 3 0 4 3 4 7</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="white_6" name="white_6">
+      <mesh>
+        <source id="white_6-pos">
+          <float_array id="white_6-arr" count="24">5.781 2.75329545 0 6.314 2.74 0 6.314 2.85 0 5.781 2.86329545 0 5.781 2.75329545 2.55 6.314 2.74 2.55 6.314 2.85 2.55 5.781 2.86329545 2.55</float_array>
+          <technique_common>
+            <accessor source="#white_6-arr" count="8" stride="3">
+              <param name="X" type="float" />
+              <param name="Y" type="float" />
+              <param name="Z" type="float" />
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="white_6-verts">
+          <input semantic="POSITION" source="#white_6-pos" />
+        </vertices>
+        <triangles count="12" material="surface">
+          <input semantic="VERTEX" source="#white_6-verts" offset="0" />
+          <p>3 2 1 3 1 0 4 5 6 4 6 7 0 1 5 0 5 4 1 2 6 1 6 5 2 3 7 2 7 6 3 0 4 3 4 7</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="trim_6" name="trim_6">
+      <mesh>
+        <source id="trim_6-pos">
+          <float_array id="trim_6-arr" count="24">5.781 2.74529545 0.005 6.314 2.732 0.005 6.314 2.74 0.005 5.781 2.75329545 0.005 5.781 2.74529545 0.075 6.314 2.732 0.075 6.314 2.74 0.075 5.781 2.75329545 0.075</float_array>
+          <technique_common>
+            <accessor source="#trim_6-arr" count="8" stride="3">
+              <param name="X" type="float" />
+              <param name="Y" type="float" />
+              <param name="Z" type="float" />
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="trim_6-verts">
+          <input semantic="POSITION" source="#trim_6-pos" />
+        </vertices>
+        <triangles count="12" material="surface">
+          <input semantic="VERTEX" source="#trim_6-verts" offset="0" />
+          <p>3 2 1 3 1 0 4 5 6 4 6 7 0 1 5 0 5 4 1 2 6 1 6 5 2 3 7 2 7 6 3 0 4 3 4 7</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="floor_7" name="floor_7">
+      <mesh>
+        <source id="floor_7-pos">
+          <float_array id="floor_7-arr" count="24">6.314 -0.098 -0.08 8.2 -0.085 -0.08 8.2 2.785 -0.08 6.314 2.85 -0.08 6.314 -0.098 0 8.2 -0.085 0 8.2 2.785 0 6.314 2.85 0</float_array>
+          <technique_common>
+            <accessor source="#floor_7-arr" count="8" stride="3">
+              <param name="X" type="float" />
+              <param name="Y" type="float" />
+              <param name="Z" type="float" />
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="floor_7-verts">
+          <input semantic="POSITION" source="#floor_7-pos" />
+        </vertices>
+        <triangles count="12" material="surface">
+          <input semantic="VERTEX" source="#floor_7-verts" offset="0" />
+          <p>3 2 1 3 1 0 4 5 6 4 6 7 0 1 5 0 5 4 1 2 6 1 6 5 2 3 7 2 7 6 3 0 4 3 4 7</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="gray_7" name="gray_7">
+      <mesh>
+        <source id="gray_7-pos">
+          <float_array id="gray_7-arr" count="24">6.314 -0.098 0 8.2 -0.085 0 8.2 0.025 0 6.314 0.012 0 6.314 -0.098 2.55 8.2 -0.085 2.55 8.2 0.025 2.55 6.314 0.012 2.55</float_array>
+          <technique_common>
+            <accessor source="#gray_7-arr" count="8" stride="3">
+              <param name="X" type="float" />
+              <param name="Y" type="float" />
+              <param name="Z" type="float" />
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="gray_7-verts">
+          <input semantic="POSITION" source="#gray_7-pos" />
+        </vertices>
+        <triangles count="12" material="surface">
+          <input semantic="VERTEX" source="#gray_7-verts" offset="0" />
+          <p>3 2 1 3 1 0 4 5 6 4 6 7 0 1 5 0 5 4 1 2 6 1 6 5 2 3 7 2 7 6 3 0 4 3 4 7</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="white_7" name="white_7">
+      <mesh>
+        <source id="white_7-pos">
+          <float_array id="white_7-arr" count="24">6.314 2.74 0 8.2 2.675 0 8.2 2.785 0 6.314 2.85 0 6.314 2.74 2.55 8.2 2.675 2.55 8.2 2.785 2.55 6.314 2.85 2.55</float_array>
+          <technique_common>
+            <accessor source="#white_7-arr" count="8" stride="3">
+              <param name="X" type="float" />
+              <param name="Y" type="float" />
+              <param name="Z" type="float" />
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="white_7-verts">
+          <input semantic="POSITION" source="#white_7-pos" />
+        </vertices>
+        <triangles count="12" material="surface">
+          <input semantic="VERTEX" source="#white_7-verts" offset="0" />
+          <p>3 2 1 3 1 0 4 5 6 4 6 7 0 1 5 0 5 4 1 2 6 1 6 5 2 3 7 2 7 6 3 0 4 3 4 7</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="trim_7" name="trim_7">
+      <mesh>
+        <source id="trim_7-pos">
+          <float_array id="trim_7-arr" count="24">6.314 2.732 0.005 8.2 2.667 0.005 8.2 2.675 0.005 6.314 2.74 0.005 6.314 2.732 0.075 8.2 2.667 0.075 8.2 2.675 0.075 6.314 2.74 0.075</float_array>
+          <technique_common>
+            <accessor source="#trim_7-arr" count="8" stride="3">
+              <param name="X" type="float" />
+              <param name="Y" type="float" />
+              <param name="Z" type="float" />
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="trim_7-verts">
+          <input semantic="POSITION" source="#trim_7-pos" />
+        </vertices>
+        <triangles count="12" material="surface">
+          <input semantic="VERTEX" source="#trim_7-verts" offset="0" />
+          <p>3 2 1 3 1 0 4 5 6 4 6 7 0 1 5 0 5 4 1 2 6 1 6 5 2 3 7 2 7 6 3 0 4 3 4 7</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="panel_a_start" name="panel_a_start">
+      <mesh>
+        <source id="panel_a_start-pos">
+          <float_array id="panel_a_start-arr" count="24">0.205 2.73440385 0 0.24 2.73481426 0 0.24 2.83781426 0 0.205 2.83740385 0 0.205 2.73440385 2.1 0.24 2.73481426 2.1 0.24 2.83781426 2.1 0.205 2.83740385 2.1</float_array>
+          <technique_common>
+            <accessor source="#panel_a_start-arr" count="8" stride="3">
+              <param name="X" type="float" />
+              <param name="Y" type="float" />
+              <param name="Z" type="float" />
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="panel_a_start-verts">
+          <input semantic="POSITION" source="#panel_a_start-pos" />
+        </vertices>
+        <triangles count="12" material="surface">
+          <input semantic="VERTEX" source="#panel_a_start-verts" offset="0" />
+          <p>3 2 1 3 1 0 4 5 6 4 6 7 0 1 5 0 5 4 1 2 6 1 6 5 2 3 7 2 7 6 3 0 4 3 4 7</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="panel_a_end" name="panel_a_end">
+      <mesh>
+        <source id="panel_a_end-pos">
+          <float_array id="panel_a_end-arr" count="24">1.113 2.74505113 0 1.148 2.74546154 0 1.148 2.84846154 0 1.113 2.84805113 0 1.113 2.74505113 2.1 1.148 2.74546154 2.1 1.148 2.84846154 2.1 1.113 2.84805113 2.1</float_array>
+          <technique_common>
+            <accessor source="#panel_a_end-arr" count="8" stride="3">
+              <param name="X" type="float" />
+              <param name="Y" type="float" />
+              <param name="Z" type="float" />
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="panel_a_end-verts">
+          <input semantic="POSITION" source="#panel_a_end-pos" />
+        </vertices>
+        <triangles count="12" material="surface">
+          <input semantic="VERTEX" source="#panel_a_end-verts" offset="0" />
+          <p>3 2 1 3 1 0 4 5 6 4 6 7 0 1 5 0 5 4 1 2 6 1 6 5 2 3 7 2 7 6 3 0 4 3 4 7</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="panel_b_start" name="panel_b_start">
+      <mesh>
+        <source id="panel_b_start-pos">
+          <float_array id="panel_b_start-arr" count="24">4.838 2.75881818 0 4.873 2.75794512 0 4.873 2.88594512 0 4.838 2.88681818 0 4.838 2.75881818 2.1 4.873 2.75794512 2.1 4.873 2.88594512 2.1 4.838 2.88681818 2.1</float_array>
+          <technique_common>
+            <accessor source="#panel_b_start-arr" count="8" stride="3">
+              <param name="X" type="float" />
+              <param name="Y" type="float" />
+              <param name="Z" type="float" />
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="panel_b_start-verts">
+          <input semantic="POSITION" source="#panel_b_start-pos" />
+        </vertices>
+        <triangles count="12" material="surface">
+          <input semantic="VERTEX" source="#panel_b_start-verts" offset="0" />
+          <p>3 2 1 3 1 0 4 5 6 4 6 7 0 1 5 0 5 4 1 2 6 1 6 5 2 3 7 2 7 6 3 0 4 3 4 7</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="panel_b_end" name="panel_b_end">
+      <mesh>
+        <source id="panel_b_end-pos">
+          <float_array id="panel_b_end-arr" count="24">5.746 2.73616851 0 5.781 2.73529545 0 5.781 2.86329545 0 5.746 2.86416851 0 5.746 2.73616851 2.1 5.781 2.73529545 2.1 5.781 2.86329545 2.1 5.746 2.86416851 2.1</float_array>
+          <technique_common>
+            <accessor source="#panel_b_end-arr" count="8" stride="3">
+              <param name="X" type="float" />
+              <param name="Y" type="float" />
+              <param name="Z" type="float" />
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="panel_b_end-verts">
+          <input semantic="POSITION" source="#panel_b_end-pos" />
+        </vertices>
+        <triangles count="12" material="surface">
+          <input semantic="VERTEX" source="#panel_b_end-verts" offset="0" />
+          <p>3 2 1 3 1 0 4 5 6 4 6 7 0 1 5 0 5 4 1 2 6 1 6 5 2 3 7 2 7 6 3 0 4 3 4 7</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="fixture_a" name="fixture_a">
+      <mesh>
+        <source id="fixture_a-pos">
+          <float_array id="fixture_a-arr" count="24">0.615 0 0.34 1.3448 0 0.34 1.3448 0.026 0.34 0.615 0.026 0.34 0.615 0 1.36 1.3448 0 1.36 1.3448 0.026 1.36 0.615 0.026 1.36</float_array>
+          <technique_common>
+            <accessor source="#fixture_a-arr" count="8" stride="3">
+              <param name="X" type="float" />
+              <param name="Y" type="float" />
+              <param name="Z" type="float" />
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="fixture_a-verts">
+          <input semantic="POSITION" source="#fixture_a-pos" />
+        </vertices>
+        <triangles count="12" material="surface">
+          <input semantic="VERTEX" source="#fixture_a-verts" offset="0" />
+          <p>3 2 1 3 1 0 4 5 6 4 6 7 0 1 5 0 5 4 1 2 6 1 6 5 2 3 7 2 7 6 3 0 4 3 4 7</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="fixture_b" name="fixture_b">
+      <mesh>
+        <source id="fixture_b-pos">
+          <float_array id="fixture_b-arr" count="24">3.608 0.00310344828 0.3 4.182 0.00431034483 0.3 4.182 0.0173103448 0.3 3.608 0.0161034483 0.3 3.608 0.00310344828 1.93 4.182 0.00431034483 1.93 4.182 0.0173103448 1.93 3.608 0.0161034483 1.93</float_array>
+          <technique_common>
+            <accessor source="#fixture_b-arr" count="8" stride="3">
+              <param name="X" type="float" />
+              <param name="Y" type="float" />
+              <param name="Z" type="float" />
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="fixture_b-verts">
+          <input semantic="POSITION" source="#fixture_b-pos" />
+        </vertices>
+        <triangles count="12" material="surface">
+          <input semantic="VERTEX" source="#fixture_b-verts" offset="0" />
+          <p>3 2 1 3 1 0 4 5 6 4 6 7 0 1 5 0 5 4 1 2 6 1 6 5 2 3 7 2 7 6 3 0 4 3 4 7</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="fixture_c" name="fixture_c">
+      <mesh>
+        <source id="fixture_c-pos">
+          <float_array id="fixture_c-arr" count="24">6.232 0.0116818182 0.3 6.806 0.0153913043 0.3 6.806 0.0283913043 0.3 6.232 0.0246818182 0.3 6.232 0.0116818182 1.93 6.806 0.0153913043 1.93 6.806 0.0283913043 1.93 6.232 0.0246818182 1.93</float_array>
+          <technique_common>
+            <accessor source="#fixture_c-arr" count="8" stride="3">
+              <param name="X" type="float" />
+              <param name="Y" type="float" />
+              <param name="Z" type="float" />
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="fixture_c-verts">
+          <input semantic="POSITION" source="#fixture_c-pos" />
+        </vertices>
+        <triangles count="12" material="surface">
+          <input semantic="VERTEX" source="#fixture_c-verts" offset="0" />
+          <p>3 2 1 3 1 0 4 5 6 4 6 7 0 1 5 0 5 4 1 2 6 1 6 5 2 3 7 2 7 6 3 0 4 3 4 7</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="fixture_d" name="fixture_d">
+      <mesh>
+        <source id="fixture_d-pos">
+          <float_array id="fixture_d-arr" count="24">0.8282 0.026 1.16 0.9594 0.026 1.16 0.9594 0.03 1.16 0.8282 0.03 1.16 0.8282 0.026 1.26 0.9594 0.026 1.26 0.9594 0.03 1.26 0.8282 0.03 1.26</float_array>
+          <technique_common>
+            <accessor source="#fixture_d-arr" count="8" stride="3">
+              <param name="X" type="float" />
+              <param name="Y" type="float" />
+              <param name="Z" type="float" />
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="fixture_d-verts">
+          <input semantic="POSITION" source="#fixture_d-pos" />
+        </vertices>
+        <triangles count="12" material="surface">
+          <input semantic="VERTEX" source="#fixture_d-verts" offset="0" />
+          <p>3 2 1 3 1 0 4 5 6 4 6 7 0 1 5 0 5 4 1 2 6 1 6 5 2 3 7 2 7 6 3 0 4 3 4 7</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="barrier_B02" name="barrier_B02">
+      <mesh>
+        <source id="barrier_B02-pos">
+          <float_array id="barrier_B02-arr" count="24">-0.1 -0.11 0 0 -0.11 0 0 2.86 0 -0.1 2.86 0 -0.1 -0.11 2.55 0 -0.11 2.55 0 2.86 2.55 -0.1 2.86 2.55</float_array>
+          <technique_common>
+            <accessor source="#barrier_B02-arr" count="8" stride="3">
+              <param name="X" type="float" />
+              <param name="Y" type="float" />
+              <param name="Z" type="float" />
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="barrier_B02-verts">
+          <input semantic="POSITION" source="#barrier_B02-pos" />
+        </vertices>
+        <triangles count="12" material="surface">
+          <input semantic="VERTEX" source="#barrier_B02-verts" offset="0" />
+          <p>3 2 1 3 1 0 4 5 6 4 6 7 0 1 5 0 5 4 1 2 6 1 6 5 2 3 7 2 7 6 3 0 4 3 4 7</p>
+        </triangles>
+      </mesh>
+    </geometry>
+    <geometry id="barrier_B01" name="barrier_B01">
+      <mesh>
+        <source id="barrier_B01-pos">
+          <float_array id="barrier_B01-arr" count="24">8.2 -0.085 0 8.3 -0.085 0 8.3 2.785 0 8.2 2.785 0 8.2 -0.085 2.55 8.3 -0.085 2.55 8.3 2.785 2.55 8.2 2.785 2.55</float_array>
+          <technique_common>
+            <accessor source="#barrier_B01-arr" count="8" stride="3">
+              <param name="X" type="float" />
+              <param name="Y" type="float" />
+              <param name="Z" type="float" />
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="barrier_B01-verts">
+          <input semantic="POSITION" source="#barrier_B01-pos" />
+        </vertices>
+        <triangles count="12" material="surface">
+          <input semantic="VERTEX" source="#barrier_B01-verts" offset="0" />
+          <p>3 2 1 3 1 0 4 5 6 4 6 7 0 1 5 0 5 4 1 2 6 1 6 5 2 3 7 2 7 6 3 0 4 3 4 7</p>
+        </triangles>
+      </mesh>
+    </geometry>
+  </library_geometries>
+  <library_visual_scenes>
+    <visual_scene id="Corridor">
+      <node id="floor_0-node" name="floor_0">
+        <instance_geometry url="#floor_0">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="surface" target="#floor-mat" />
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="gray_0-node" name="gray_0">
+        <instance_geometry url="#gray_0">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="surface" target="#gray-mat" />
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="white_0-node" name="white_0">
+        <instance_geometry url="#white_0">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="surface" target="#white-mat" />
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="trim_0-node" name="trim_0">
+        <instance_geometry url="#trim_0">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="surface" target="#trim-mat" />
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="floor_1-node" name="floor_1">
+        <instance_geometry url="#floor_1">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="surface" target="#floor-mat" />
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="gray_1-node" name="gray_1">
+        <instance_geometry url="#gray_1">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="surface" target="#gray-mat" />
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="panel_a-node" name="panel_a">
+        <instance_geometry url="#panel_a">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="surface" target="#blue-mat" />
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="lintel_1-node" name="lintel_1">
+        <instance_geometry url="#lintel_1">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="surface" target="#white-mat" />
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="floor_2-node" name="floor_2">
+        <instance_geometry url="#floor_2">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="surface" target="#floor-mat" />
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="gray_2-node" name="gray_2">
+        <instance_geometry url="#gray_2">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="surface" target="#gray-mat" />
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="white_2-node" name="white_2">
+        <instance_geometry url="#white_2">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="surface" target="#white-mat" />
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="trim_2-node" name="trim_2">
+        <instance_geometry url="#trim_2">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="surface" target="#trim-mat" />
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="floor_3-node" name="floor_3">
+        <instance_geometry url="#floor_3">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="surface" target="#floor-mat" />
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="gray_3-node" name="gray_3">
+        <instance_geometry url="#gray_3">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="surface" target="#gray-mat" />
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="white_3-node" name="white_3">
+        <instance_geometry url="#white_3">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="surface" target="#white-mat" />
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="trim_3-node" name="trim_3">
+        <instance_geometry url="#trim_3">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="surface" target="#trim-mat" />
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="floor_4-node" name="floor_4">
+        <instance_geometry url="#floor_4">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="surface" target="#floor-mat" />
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="gray_4-node" name="gray_4">
+        <instance_geometry url="#gray_4">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="surface" target="#gray-mat" />
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="white_4-node" name="white_4">
+        <instance_geometry url="#white_4">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="surface" target="#white-mat" />
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="trim_4-node" name="trim_4">
+        <instance_geometry url="#trim_4">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="surface" target="#trim-mat" />
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="floor_5-node" name="floor_5">
+        <instance_geometry url="#floor_5">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="surface" target="#floor-mat" />
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="gray_5-node" name="gray_5">
+        <instance_geometry url="#gray_5">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="surface" target="#gray-mat" />
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="panel_b-node" name="panel_b">
+        <instance_geometry url="#panel_b">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="surface" target="#blue-mat" />
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="lintel_5-node" name="lintel_5">
+        <instance_geometry url="#lintel_5">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="surface" target="#white-mat" />
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="floor_6-node" name="floor_6">
+        <instance_geometry url="#floor_6">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="surface" target="#floor-mat" />
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="gray_6-node" name="gray_6">
+        <instance_geometry url="#gray_6">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="surface" target="#gray-mat" />
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="white_6-node" name="white_6">
+        <instance_geometry url="#white_6">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="surface" target="#white-mat" />
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="trim_6-node" name="trim_6">
+        <instance_geometry url="#trim_6">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="surface" target="#trim-mat" />
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="floor_7-node" name="floor_7">
+        <instance_geometry url="#floor_7">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="surface" target="#floor-mat" />
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="gray_7-node" name="gray_7">
+        <instance_geometry url="#gray_7">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="surface" target="#gray-mat" />
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="white_7-node" name="white_7">
+        <instance_geometry url="#white_7">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="surface" target="#white-mat" />
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="trim_7-node" name="trim_7">
+        <instance_geometry url="#trim_7">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="surface" target="#trim-mat" />
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="panel_a_start-node" name="panel_a_start">
+        <instance_geometry url="#panel_a_start">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="surface" target="#blue-mat" />
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="panel_a_end-node" name="panel_a_end">
+        <instance_geometry url="#panel_a_end">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="surface" target="#blue-mat" />
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="panel_b_start-node" name="panel_b_start">
+        <instance_geometry url="#panel_b_start">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="surface" target="#blue-mat" />
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="panel_b_end-node" name="panel_b_end">
+        <instance_geometry url="#panel_b_end">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="surface" target="#blue-mat" />
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="fixture_a-node" name="fixture_a">
+        <instance_geometry url="#fixture_a">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="surface" target="#metal-mat" />
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="fixture_b-node" name="fixture_b">
+        <instance_geometry url="#fixture_b">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="surface" target="#cream-mat" />
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="fixture_c-node" name="fixture_c">
+        <instance_geometry url="#fixture_c">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="surface" target="#cream-mat" />
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="fixture_d-node" name="fixture_d">
+        <instance_geometry url="#fixture_d">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="surface" target="#red-mat" />
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="barrier_B02-node" name="barrier_B02">
+        <instance_geometry url="#barrier_B02">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="surface" target="#stop_wall-mat" />
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+      <node id="barrier_B01-node" name="barrier_B01">
+        <instance_geometry url="#barrier_B01">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="surface" target="#stop_wall-mat" />
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+    </visual_scene>
+  </library_visual_scenes>
+  <scene>
+    <instance_visual_scene url="#Corridor" />
+  </scene>
+</COLLADA>

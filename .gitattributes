@@ -1,0 +1,9 @@
+# 내려받은 뒤에도 파일 검사값이 같도록 줄바꿈을 유지합니다.
+* text=auto eol=lf
+*.bin binary
+*.usdc binary
+*.npz binary
+*.zip binary
+*.png binary
+*.gif binary
+*.tar.gz binary
