@@ -12,9 +12,16 @@ Both clips show the same **dual-arm handoff, sorting, transport, and delivery** 
 
 Use RViz to replay the recorded run on a Linux x86_64 desktop. You need Docker Engine, Bash, `xauth`, and a local X11 or XWayland session. RViz can run without Isaac Sim or an NVIDIA GPU.
 
-1. Clone the repository or choose **Code → Download ZIP** on GitHub and extract the archive.
-2. Open a terminal in the folder containing `README.md` and `run_rviz.sh`.
-3. Run the commands below. The first run downloads the ROS 2 Jazzy base image and builds the RViz image.
+Clone the repository and enter the project folder.
+
+```bash
+git clone https://github.com/jenicloun/Multi_Agent_Experiment_IsaacSim_Rviz.git
+cd Multi_Agent_Experiment_IsaacSim_Rviz
+```
+
+If you used **Code → Download ZIP**, extract the archive and open a terminal in the folder containing `run_rviz.sh`.
+
+Check the files and start playback. The first run downloads the ROS 2 Jazzy base image and builds the RViz image.
 
 ```bash
 bash check.sh &&
